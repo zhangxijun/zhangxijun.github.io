@@ -1,0 +1,287 @@
+# Sports Research brand page product cards (English).
+# Rendered by {{< product-grid data="sports-research" item="N" >}}
+# Prices and ratings checked on Amazon US on 2026-11-22 (from existing verified data).
+- name: Sports Research Omega-3 Fish Oil, 180 Softgels
+  badge: Best one-pill omega-3
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-omega-3-fish-oil-180-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 softgels (180 servings)
+    - ~$54 on Amazon (about $0.30 per serving)
+    - 950 mg EPA + DHA per single softgel, IFOS 5-star, MSC certified
+  tip: "Best-selling fish oil on Amazon with 61,973 ratings at 4.8; one a day."
+  note: "Single softgel delivers the full daily omega-3 dose most experts recommend; IFOS purity certification."
+  url: https://www.amazon.com/dp/B01BTBZWBU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01BTBZWBU?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-omega-3-fish-oil-180-softgels/113871?rcode=RZK388
+
+- name: Sports Research Omega-3 Minis, 120 Mini Softgels
+  badge: Smallest softgel omega-3
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-omega-3-minis-120-mini-softgels.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 120 mini softgels (120 servings)
+    - ~$26.60 on Amazon (about $0.22 per serving)
+    - 345 mg EPA + 130 mg DHA per mini softgel, MSC certified
+  tip: "4.8 stars from 47,522 iHerb ratings; rice-grain size for pill-averse users."
+  note: "Mini softgels for people who struggle with standard fish oil pills; you need 2–3 per day for a full dose."
+  url: https://www.amazon.com/dp/B0CHN9X9S2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CHN9X9S2?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-alaskan-omega-3-fish-oil-mini-gels-120-softgels/138418?rcode=RZK388
+
+- name: Sports Research Collagen Peptides, Unflavored, 16 oz (454 g)
+  badge: Best mid-dose bovine collagen
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-collagen-peptides-unflavored-16-oz-454-g.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 454 g (about 41 servings)
+    - ~$32.95 on Amazon (about $0.80 per serving)
+    - 11 g hydrolyzed bovine collagen per scoop
+  tip: "#4 in Amazon Collagen Supplements with 129,641 ratings."
+  note: "11 g per serving for moderate collagen support; compare to Garden of Life's 20 g dose at 1.17 per serving."
+  url: https://www.amazon.com/dp/B00XQ2XGAA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00XQ2XGAA?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-collagen-peptides-unflavored-16-oz-454-g/71106?rcode=RZK388
+
+- name: Sports Research D3 + K2, 60 Veggie Softgels
+  badge: #1 Amazon D3 + K2 combo
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-d3-k2-60-veggie-softgels.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 60 veggie softgels (60 servings)
+    - ~$23.95 on Amazon (about $0.40 per serving)
+    - 5,000 IU D3 + 100 mcg MK-7 per softgel, vegan lichen D3
+  tip: "#1 in Amazon Vitamin D3 & K2 Combinations with 56,497 ratings."
+  note: "Vegan D3 from lichen + MK-7 from chickpea; one a day. CGN sells a similar formula at 9 cents a serving but CGN's D3 is fish gelatin."
+  url: https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-d3-k2-plant-based-62-5-mcg-100-mcg-60-veggie-softgels/79975?rcode=RZK388
+
+- name: Sports Research CoQ10 with BioPerine, 120 Plantgels
+  badge: Vegan USP-grade CoQ10 with BioPerine
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-coq10-with-bioperine-120-plantgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 120 plant-based softgels (120 servings)
+    - ~$28 on Amazon (about $0.23 per serving)
+    - 100 mg CoQ10 (USP grade) + BioPerine per plantgel
+  tip: "4.7 stars; USP-grade CoQ10, vegan softgel (no carrageenan, no animal byproducts)."
+  note: "USP-grade CoQ10 with BioPerine for better absorption; plant-based softgel means vegan."
+  url: https://www.amazon.com/dp/B07LC4VQTH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07LC4VQTH?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-coq10-100-mg-bioavailable-with-bioperine-120-plantgels/120739?rcode=RZK388
+
+- name: Sports Research Alaskan Omega-3 Fish Oil, 90 Softgels
+  badge: Single-origin Alaskan omega-3
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-alaskan-omega-3-fish-oil-90-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 softgels (90 servings)
+    - ~$39.74 on iHerb (about $0.44 per serving)
+    - Single-origin wild Alaska cod, rTG form
+  tip: "4.7 stars from 52,385 iHerb ratings; single-origin from Alaska cod."
+  note: "Single-origin fish oil from wild Alaska cod; rTG form for better absorption. More expensive than the standard Omega-3 because of the single-origin sourcing story."
+  url: https://www.iherb.com/pr/sports-research-alaskan-omega-3-fish-oil-90-softgels/90284?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Alaskan+Omega-3+Fish+Oil+90&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-alaskan-omega-3-fish-oil-90-softgels/90284?rcode=RZK388
+
+- name: Sports Research Vegan Omega-3 (Algae Oil), 60 Veggie Softgels
+  badge: Vegan algae-based omega-3
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-vegan-omega-3-algae-oil-60-veggie-softgels.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 60 veggie softgels (60 servings)
+    - ~$30.90 on iHerb (about $0.52 per serving)
+    - 250 mg EPA + 500 mg DHA per 2 softgels (from algae)
+  tip: "4.5 stars from 3,823 iHerb ratings; plant-based alternative to fish oil."
+  note: "Algae-based DHA and EPA for vegans; take two softgels for a full serving."
+  url: https://www.iherb.com/pr/sports-research-vegan-omega-3-60-veggie-softgels/99942?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Vegan+Omega-3+Algae+60&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-vegan-omega-3-60-veggie-softgels/99942?rcode=RZK388
+
+- name: Sports Research Krill Oil, 1,000 mg, 60 Softgels
+  badge: Superba2 krill oil
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-krill-oil-1000-mg-60-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 softgels (60 servings)
+    - ~$35.32 on iHerb (about $0.59 per serving)
+    - 1,000 mg Superba2 krill oil per softgel
+  tip: "4.7 stars from 8,283 iHerb ratings; branded krill oil with phospholipid delivery."
+  note: "Superba2 krill oil uses phospholipid delivery for better absorption than standard fish oil; one softgel a day."
+  url: https://www.iherb.com/pr/sports-research-omega-3-krill-oil-1-000-mg-60-softgels/71100?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Krill+Oil+1000+mg+60&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-omega-3-krill-oil-1-000-mg-60-softgels/71100?rcode=RZK388
+
+- name: Sports Research Marine Collagen Peptides, 12 oz (340 g)
+  badge: Fish-based collagen alternative
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-marine-collagen-peptides-12-oz-340-g.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 340 g (about 24 servings)
+    - ~$41.69 on iHerb (about $1.74 per serving)
+    - 10 g marine collagen per scoop (white fish skin)
+  tip: "4.6 stars from 5,213 iHerb ratings; fish-based alternative to bovine collagen."
+  note: "White fish skin collagen; more expensive per serving than the bovine version."
+  url: https://www.iherb.com/pr/sports-research-marine-collagen-unflavored-12-oz-340-g/75241?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Marine+Collagen+340+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-marine-collagen-unflavored-12-oz-340-g/75241?rcode=RZK388
+
+- name: Sports Research Vitamin D3, 2,000 IU, 360 Softgels
+  badge: Budget plant-based D3
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-vitamin-d3-2000-iu-360-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 360 softgels (360 servings)
+    - ~$20.96 on iHerb (about $0.06 per serving)
+    - 2,000 IU D3 per softgel (from lichen, plant-based)
+  tip: "4.7 stars from 389 iHerb ratings; largest bottle in the SR D3 line."
+  note: "Vegan D3 from lichen; lowest per-serving price for a 360-day supply."
+  url: https://www.iherb.com/pr/sports-research-vitamin-d3-50-mcg-2-000-iu-360-softgels/72042?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Vitamin+D3+2000+IU+360&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-vitamin-d3-50-mcg-2-000-iu-360-softgels/72042?rcode=RZK388
+
+- name: Sports Research Daily Probiotics, 60 Billion CFU, 30 Delayed-Release Capsules
+  badge: Highest-CFU SR probiotic
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-daily-probiotics-60-billion-cfu-30-delayed-release-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 30 delayed-release capsules (30 servings)
+    - ~$28.69 on iHerb (about $0.96 per serving)
+    - 60 billion CFU per capsule, 15 strains
+  tip: "4.5 stars from 3,215 iHerb ratings; delayed-release for gut protection."
+  note: "Delayed-release capsules resist stomach acid; 60 billion CFU matches the highest SR probiotic dose."
+  url: https://www.iherb.com/pr/sports-research-daily-probiotics-60-billion-cfu-30-delayed-release-capsules/101526?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Daily+Probiotics+60+Billion+30&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-daily-probiotics-60-billion-cfu-30-delayed-release-capsules/101526?rcode=RZK388
+
+- name: Sports Research Magnesium Glycinate, 80 mg, 90 Veggie Capsules
+  badge: SR budget chelated magnesium
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-magnesium-glycinate-80-mg-90-veggie-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 veggie capsules (45 servings)
+    - ~$20.96 on iHerb (about $0.47 per serving)
+    - 160 mg elemental (200 mg bisglycinate) per 2 capsules
+  tip: "4.7 stars from 665 iHerb ratings; Albion TRAACS chelate."
+  note: "Albion TRAACS bisglycinate at the same dose as Doctor's Best but more expensive per serving."
+  url: https://www.iherb.com/pr/sports-research-magnesium-glycinate-90-veggie-capsules-80-mg-per-capsule/146012?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Magnesium+Glycinate+90&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-magnesium-glycinate-90-veggie-capsules-80-mg-per-capsule/146012?rcode=RZK388
+
+- name: Sports Research Lutein + Zeaxanthin, 120 Veggie Softgels
+  badge: SR eye support
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-lutein-zeaxanthin-120-veggie-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 veggie softgels (120 servings)
+    - ~$26.48 on iHerb (about $0.22 per serving)
+    - 10 mg lutein + 2 mg zeaxanthin per softgel
+  tip: "4.7 stars from 9,202 iHerb ratings; vegan softgel."
+  note: "Matches the AREDS 2 eye study lutein/zeaxanthin dose."
+  url: https://www.iherb.com/pr/sports-research-lutein-zeaxanthin-plant-based-120-veggie-softgels/90287?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Lutein+Zeaxanthin+120&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-lutein-zeaxanthin-plant-based-120-veggie-softgels/90287?rcode=RZK388
+
+- name: Sports Research Astaxanthin, 12 mg, 60 Softgels
+  badge: SR high-dose astaxanthin
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-astaxanthin-12-mg-60-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 softgels (60 servings)
+    - ~$30.90 on iHerb (about $0.52 per serving)
+    - 12 mg astaxanthin per softgel (from AstaReal)
+  tip: "4.7 stars from 5,012 iHerb ratings; AstaReal branded astaxanthin."
+  note: "AstaReal is the most studied astaxanthin source; 12 mg at 52 cents vs. CGN at 42 cents."
+  url: https://www.iherb.com/pr/sports-research-astaxanthin-triple-strength-12-mg-60-softgels/92368?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Astaxanthin+12+mg+60&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-astaxanthin-triple-strength-12-mg-60-softgels/92368?rcode=RZK388
+
+- name: Sports Research Creatine Monohydrate, 500 g (Creapure)
+  badge: Creapure certified creatine
+  retailer: iHerb
+  image: /images/brands/sports-research/sports-research-creatine-monohydrate-500-g-creapure.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 500 g (about 100 servings at 5 g)
+    - ~$34.50 on iHerb (about $0.35 per serving)
+    - Creapure certified creatine monohydrate
+  tip: "4.6 stars from 1,756 iHerb ratings; Creapure, the most studied creatine source."
+  note: "Creapure is the branded, laboratory-tested creatine; more expensive than standard monohydrate but with purity certification."
+  url: https://www.iherb.com/pr/sports-research-creatine-monohydrate-unflavored-1-1-lb-500-g/134761?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=Sports+Research+Creatine+Monohydrate+500+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/sports-research-creatine-monohydrate-unflavored-1-1-lb-500-g/134761?rcode=RZK388

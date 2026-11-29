@@ -1,0 +1,268 @@
+# NOW Foods brand page product cards (English).
+# Rendered by {{< product-grid data="now-foods" item="N" >}}
+# Prices and ratings checked on iHerb US on 2026-11-22.
+- name: NOW Daily Vits, Multi Vitamin & Mineral, 120 Veggie Capsules
+  badge: Budget all-in-one multi
+  retailer: iHerb
+  image: /images/brands/now-foods/now-daily-vits-multi-vitamin-mineral-120-veggie-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 veggie capsules (120 servings)
+    - ~$15.91 on iHerb (about $0.13 per serving)
+    - Full RDA spectrum, one capsule daily
+  tip: "4.7 stars from 10,397 iHerb ratings; comprehensive multi under $16."
+  note: "Balanced RDA-level doses, covers vitamins A through K and major minerals."
+  url: https://www.iherb.com/pr/now-foods-daily-vits-multi-vitamin-mineral-120-veg-capsules/86755?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Daily+Vits+Multi+Vitamin+120&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-daily-vits-multi-vitamin-mineral-120-veg-capsules/86755?rcode=RZK388
+
+- name: NOW Vitamin D-3, 1,000 IU, 180 Softgels
+  badge: Budget D3 everyday
+  retailer: iHerb
+  image: /images/brands/now-foods/now-vitamin-d-3-1000-iu-180-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 softgels (180 servings)
+    - ~$6.60 on iHerb (about $0.04 per serving)
+    - 1,000 IU D3 per softgel
+  tip: "4.8 stars from 65,139 iHerb ratings; 180 days under $7."
+  note: "Lanolin-sourced D3, the standard maintenance dose for most adults."
+  url: https://www.iherb.com/pr/now-foods-vitamin-d-3-high-potency-1-000-iu-180-softgels/543?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Vitamin+D3+1000+IU+180&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-vitamin-d-3-high-potency-1-000-iu-180-softgels/543?rcode=RZK388
+
+- name: NOW Zinc, 50 mg, 100 Tablets
+  badge: Budget zinc
+  retailer: iHerb
+  image: /images/brands/now-foods/now-zinc-50-mg-100-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 tablets (100 servings)
+    - ~$8.00 on iHerb (about $0.08 per serving)
+    - 50 mg elemental zinc (as zinc oxide + zinc gluconate)
+  tip: "4.7 stars from 83,987 iHerb ratings; 50 mg exceeds the 40 mg UL, use short-term."
+  note: "50 mg is above the 40 mg daily upper limit; best for short-term immune support (5–7 days)."
+  url: https://www.iherb.com/pr/now-foods-zinc-50-mg-100-tablets/116598?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Zinc+50+mg+100&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-zinc-50-mg-100-tablets/116598?rcode=RZK388
+
+- name: NOW C-1000, 1,000 mg, 100 Veggie Capsules
+  badge: Budget high-dose vitamin C
+  retailer: iHerb
+  image: /images/brands/now-foods/now-c-1000-1000-mg-100-veggie-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 100 veggie capsules (100 servings)
+    - ~$11.20 on iHerb (about $0.11 per serving)
+    - 1,000 mg vitamin C per capsule
+  tip: "4.8 stars from 25,890 iHerb ratings; 1000 mg daily for immune support."
+  note: "Includes citrus bioflavonoids and rutin alongside ascorbic acid."
+  url: https://www.iherb.com/pr/now-foods-c-1000-100-veg-capsules/39671?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+C-1000+100&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-c-1000-100-veg-capsules/39671?rcode=RZK388
+
+- name: NOW B-12, 1,000 mcg, 100 Lozenge Tablets
+  badge: Budget methyl B12
+  retailer: iHerb
+  image: /images/brands/now-foods/now-b-12-1000-mcg-100-lozenge-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 lozenge tablets (100 servings)
+    - ~$7.20 on iHerb (about $0.07 per serving)
+    - 1,000 mcg methylcobalamin per lozenge
+  tip: "4.7 stars from 22,945 iHerb ratings; sublingual for better absorption."
+  note: "Sublingual form means it absorbs directly through the mouth; methylcobalamin is the most bioavailable B12 form."
+  url: https://www.iherb.com/pr/now-foods-b-12-1-000-mcg-100-lozenge-tablets/102340?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+B-12+1000+mcg+100+lozenges&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-b-12-1-000-mcg-100-lozenge-tablets/102340?rcode=RZK388
+
+- name: NOW Omega-3 Fish Oil, 1,000 mg, 200 Softgels
+  badge: Budget fish oil
+  retailer: iHerb
+  image: /images/brands/now-foods/now-omega-3-fish-oil-1000-mg-200-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 200 softgels (100 servings)
+    - ~$18.20 on iHerb (about $0.18 per serving)
+    - 180 mg EPA + 120 mg DHA per softgel
+  tip: "4.8 stars from 180,303 iHerb ratings; the most-reviewed fish oil on iHerb."
+  note: "Simple entry-level fish oil at the lowest per-serving price we have measured for any omega-3."
+  url: https://www.iherb.com/pr/now-foods-omega-3-fish-oil-1-000-mg-200-softgels/323?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Omega-3+Fish+Oil+1000+mg+200&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-omega-3-fish-oil-1-000-mg-200-softgels/323?rcode=RZK388
+
+- name: NOW Ultra Omega-3, 180 Softgels
+  badge: Mid-dose fish oil
+  retailer: iHerb
+  image: /images/brands/now-foods/now-ultra-omega-3-180-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 softgels (90 servings)
+    - ~$38.60 on iHerb (about $0.43 per serving)
+    - 360 mg EPA + 240 mg DHA per softgel
+  tip: "4.8 stars from 138,662 iHerb ratings; 600 mg EPA + DHA per softgel."
+  note: "Higher EPA + DHA per softgel than the standard NOW fish oil, so fewer pills per day."
+  url: https://www.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/8341?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Ultra+Omega-3+180&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-ultra-omega-3-fish-oil-180-softgels-1-000-mg-per-softgel/8341?rcode=RZK388
+
+- name: NOW DHA-1000, 1,000 mg, 90 Softgels
+  badge: High-DHA brain support
+  retailer: Amazon
+  image: /images/brands/now-foods/now-dha-1000-1000-mg-90-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 softgels (90 servings)
+    - ~$24.99 on Amazon (about $0.28 per serving)
+    - 1,000 mg DHA per softgel
+  tip: "5 stars for DHA: single-pill 1,000 mg dose, GMP certified."
+  note: "DHA-dominant formula for brain and eye support; the highest single-pill DHA dose we have verified."
+  url: https://www.amazon.com/dp/B081T378YX?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B081T378YX?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-dha-1000-double-strength-90-softgels/15070?rcode=RZK388
+
+- name: NOW CoQ10, 400 mg, 60 Softgels
+  badge: Highest single-pill CoQ10
+  retailer: Amazon
+  image: /images/brands/now-foods/now-coq10-400-mg-60-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 softgels (60 servings)
+    - ~$34.00 on Amazon (about $0.57 per serving)
+    - 400 mg CoQ10 per softgel + vitamin E + sunflower lecithin
+  tip: "5 stars for high-dose users: 400 mg in a single softgel."
+  note: "Pharmaceutical grade, GMP certified, non-GMO and soy-free; single 400 mg softgel saves taking four 100 mg capsules."
+  url: https://www.amazon.com/dp/B0013OSM34?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0013OSM34?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-coq10-400-mg-60-softgels/16438?rcode=RZK388
+
+- name: NOW Magnesium Glycinate, 180 Veggie Capsules
+  badge: Best chelated magnesium value
+  retailer: iHerb
+  image: /images/brands/now-foods/now-magnesium-glycinate-180-veggie-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 veggie capsules (90 servings)
+    - ~$19.59 on iHerb (about $0.22 per serving)
+    - 200 mg elemental magnesium (bisglycinate chelate) per 2 capsules
+  tip: "4.8 stars from 47,021 iHerb ratings; Albion chelate."
+  note: "Uses Albion TRAACS bisglycinate chelate; gentler on the gut than magnesium oxide."
+  url: https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-veggie-capsules/143369?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Magnesium+Glycinate+180&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-magnesium-glycinate-180-veggie-capsules/143369?rcode=RZK388
+
+- name: NOW Melatonin, 3 mg, 60 Veggie Capsules
+  badge: Physiological-dose sleep
+  retailer: iHerb
+  image: /images/brands/now-foods/now-melatonin-3-mg-60-veggie-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 veggie capsules (60 servings)
+    - ~$4.27 on iHerb (about $0.07 per serving)
+    - 3 mg melatonin per capsule
+  tip: "4.7 stars from 61,449 iHerb ratings; 3 mg is near the physiological circadian rhythm dose."
+  note: "Start here if you need melatonin for sleep onset; the 0.5–1 mg physiological dose is too small for most users."
+  url: https://www.iherb.com/pr/now-foods-melatonin-3-mg-60-veg-capsules/14810?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+Melatonin+3+mg+60&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-melatonin-3-mg-60-veg-capsules/14810?rcode=RZK388
+
+- name: NOW L-Theanine, Double Strength, 200 mg, 120 Veggie Capsules
+  badge: iHerb #1 stress relief formula
+  retailer: iHerb
+  image: /images/brands/now-foods/now-l-theanine-double-strength-200-mg-120-veggie-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 120 veggie capsules (120 servings)
+    - ~$21.72 on iHerb (about $0.18 per serving)
+    - 200 mg L-theanine + 100 mg inositol per capsule
+  tip: "#1 in iHerb's Stress Relief Formulas, 19,265 ratings."
+  note: "The 200 mg capsule cannot be halved; contains inositol, so not pure theanine."
+  url: https://www.iherb.com/pr/now-foods-l-theanine-120-veg-capsules/54096?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+L-Theanine+200+mg+120&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-l-theanine-120-veg-capsules/54096?rcode=RZK388
+
+- name: NOW Glycine, Pure Powder, 1 lb (454 g)
+  badge: Cheapest per-serving sleep
+  retailer: Amazon
+  image: /images/brands/now-foods/now-glycine-pure-powder-1-lb-454-g.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 454 g (about 151 servings)
+    - ~$14.99 on Amazon (about $0.10 per serving)
+    - 3 g glycine per 3/4 teaspoon
+  tip: "4.8 stars from 10,246 iHerb ratings; 454 g lasts nearly 5 months."
+  note: "Very fine powder; use a food scale to measure accurately if the scoop is missing."
+  url: https://www.amazon.com/dp/B0013OVZJW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0013OVZJW?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-glycine-pure-powder-1-lb-454-g/615?rcode=RZK388
+
+- name: NOW KSM-66 Ashwagandha, 600 mg, 90 Veggie Capsules
+  badge: Clinical-dose adaptogen
+  retailer: iHerb
+  image: /images/brands/now-foods/now-ksm-66-ashwagandha-600-mg-90-veggie-capsules.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 90 veggie capsules (90 servings)
+    - ~$23.60 on iHerb (about $0.26 per serving)
+    - 600 mg KSM-66 ashwagandha root (5% withanolides) per capsule
+  tip: "4.5 stars from 1,634 iHerb ratings; single capsule 600 mg clinical dose."
+  note: "KSM-66 is the most studied ashwagandha source; 600 mg is the standard clinical dose."
+  url: https://www.iherb.com/pr/now-foods-ksm-66-ashwagandha-600-mg-90-veg-capsules/145913?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=NOW+KSM-66+Ashwagandha+600+mg+90&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/now-foods-ksm-66-ashwagandha-600-mg-90-veg-capsules/145913?rcode=RZK388

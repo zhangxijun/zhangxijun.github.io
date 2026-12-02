@@ -1,0 +1,258 @@
+﻿# Schiff brand page product cards (English).
+# Rendered by {{< product-grid data="schiff" item="N" >}}
+# Names, sizes and forms verified against the product photos in static/images/brands/schiff/.
+# Retailer buttons use exact-name search links; swap to /dp/ or /pr/ only after opening the listing.
+- name: Schiff Move Free Advanced, Glucosamine + Chondroitin, 80 Coated Tablets
+  badge: The baseline joint formula
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-move-free-advanced-glucosamine-chondroitin-80-coated-tablets.jpg
+  meta:
+    - 80 coated tablets (40 servings at 2 tablets daily)
+    - Glucosamine plus chondroitin blend
+    - 2 pills per day
+  tip: "The standard two-a-day Move Free Advanced bottle."
+  note: "Smallest bottle in the Advanced line, so the cost per tablet is higher than the larger sizes."
+  url: https://www.amazon.com/s?k=schiff+move+free+advanced+glucosamine+chondroitin+80+coated+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+move+free+advanced+glucosamine+chondroitin+80+coated+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=move+free+advanced+glucosamine+chondroitin&rcode=RZK388
+
+- name: Schiff Move Free Advanced, MSM + Vitamin D3 with Glucosamine, 80 Coated Tablets
+  badge: Best for active joints
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-move-free-advanced-msm-vitamin-d3-with-glucosamine-80-coated-tablets.jpg
+  meta:
+    - 80 coated tablets (40 servings at 2 tablets daily)
+    - MSM and vitamin D3 with glucosamine
+    - 2 pills per day
+  tip: "Adds bone support to the joint formula, which is what separates it from the plain Advanced bottle."
+  note: "Same two-a-day regimen as the base Advanced, so the choice comes down to whether you want MSM and D3."
+  url: https://www.amazon.com/s?k=schiff+move+free+advanced+msm+vitamin+d3+with+glucosamine+80+coated+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+move+free+advanced+msm+vitamin+d3+with+glucosamine+80+coated+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-move-free-joint-health-msm-vitamin-d3-with-glucosamine-80-coated-tablets/72113?rcode=RZK388
+
+- name: Schiff Move Free Ultra 3X Triple Action, Collagen + Boron + UC-II, 30 Tablets
+  badge: One tiny pill a day
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-move-free-ultra-3x-triple-action-collagen-boron-uc-ii-30-tablets.jpg
+  meta:
+    - 30 tablets (30 servings, 1 tiny pill daily)
+    - Collagen, boron and UC-II undenatured type II collagen
+    - Targets joint, cartilage and bone
+  tip: "The only Move Free line that is a single small tablet instead of two or three large ones."
+  note: "Uses UC-II collagen rather than glucosamine, so it suits people who want to avoid the multi-tablet regimen."
+  url: https://www.amazon.com/s?k=schiff+move+free+ultra+3x+triple+action+uc-ii+30+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+move+free+ultra+3x+triple+action+uc-ii+30+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-move-free-joint-health-ultra-triple-action-30-coated-tablets/42495?rcode=RZK388
+
+- name: Schiff Move Free Advanced, MSM with Glucosamine, 120 Coated Tablets
+  badge: Bigger MSM bottle
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-move-free-advanced-msm-with-glucosamine-120-coated-tablets.jpg
+  meta:
+    - 120 coated tablets (40 servings at 3 tablets daily)
+    - MSM with glucosamine
+    - 3 pills per day, extra cartilage support
+  tip: "The three-a-day MSM bottle, which works out cheaper per month than the 80-count MSM."
+  note: "Three tablets a day is a real burden; the two-a-day bottles suit people who dislike pill counts."
+  url: https://www.amazon.com/s?k=schiff+move+free+advanced+msm+with+glucosamine+120+coated+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+move+free+advanced+msm+with+glucosamine+120+coated+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-move-free-joint-health-advanced-plus-msm-with-glucosamine-120-coated-tablets/9477?rcode=RZK388
+
+- name: Schiff Move Free Joint Health Ultra Pro, 120 Coated Tablets
+  badge: Everything in one bottle
+  retailer: iHerb
+  image: /images/brands/schiff/schiff-move-free-joint-health-ultra-pro-120-coated-tablets.jpg
+  meta:
+    - 120 coated tablets (30 servings at 4 tablets daily)
+    - UC-II type II collagen + 1,500 mg MSM + 216 mg FruiteX-B per serving
+    - 4 pills per day with meals
+  tip: "The only Move Free bottle that combines UC-II collagen with MSM and calcium fructoborate."
+  note: "Four tablets a day is the heaviest regimen in the line, and UC-II comes from chicken cartilage so it is not vegetarian."
+  url: https://www.iherb.com/pr/schiff-move-free-joint-health-ultra-pro-120-coated-tablets/122302?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+move+free+joint+health+ultra+pro+120+coated+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-move-free-joint-health-ultra-pro-120-coated-tablets/122302?rcode=RZK388
+
+- name: Schiff MegaRed Omega-3 Krill Oil Extra Strength, 500 mg, 90 Softgels
+  badge: Krill oil entry point
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-megared-omega-3-krill-oil-extra-strength-500-mg-90-softgels.jpg
+  meta:
+    - 90 softgels (90 day supply, one daily)
+    - 500 mg krill oil, 115 mg omega-3 per softgel
+    - Phospholipid-bound omega-3, no fishy aftertaste
+  tip: "MegaRed is the krill brand most US pharmacies stock, which makes refills easy."
+  note: "Krill carries less EPA and DHA per softgel than concentrated fish oil, so compare per milligram."
+  url: https://www.amazon.com/s?k=schiff+megared+omega-3+krill+oil+extra+strength+500+mg+90+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+megared+omega-3+krill+oil+extra+strength+500+mg+90+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-megared-omega-3-krill-oil-500-mg-90-softgels/123977?rcode=RZK388
+
+- name: Schiff MegaRed Advanced 4 in 1, Omega-3 from Fish and Krill Oil, 900 mg, 40 Softgels
+  badge: Fish and krill in one
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-megared-advanced-4-in-1-omega-3-from-fish-and-krill-oil-900-mg-40-softgels.jpg
+  meta:
+    - 40 softgels
+    - 900 mg omega-3 blend, 626 mg omega-3 per softgel
+    - Marketed for heart, brain, eyes and joints
+  tip: "Blends fish oil and krill oil instead of choosing one delivery form."
+  note: "A convenience formula at a premium; plain fish oil plus a separate astaxanthin costs less per milligram."
+  url: https://www.amazon.com/s?k=schiff+megared+advanced+4+in+1+900+mg+40+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+megared+advanced+4+in+1+900+mg+40+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-megared-advanced-4-in-1-omega-3s-ultra-strength-900-mg-40-softgels/108080?rcode=RZK388
+
+- name: Schiff MegaRed Omega-3 Krill Oil Ultra Strength, 1000 mg, 60 Softgels
+  badge: Higher-dose krill
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-megared-omega-3-krill-oil-ultra-strength-1000-mg-60-softgels.jpg
+  meta:
+    - 60 softgels (60 day supply, one daily)
+    - 1,000 mg krill oil, 250 mg omega-3 per softgel
+    - Double the dose of the 500 mg bottle
+  tip: "For people who want a single krill softgel instead of two of the 500 mg size."
+  note: "Costs roughly twice the 500 mg bottle per softgel, which is fair only if you were taking two anyway."
+  url: https://www.amazon.com/s?k=schiff+megared+omega-3+krill+oil+ultra+strength+1000+mg+60+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+megared+omega-3+krill+oil+ultra+strength+1000+mg+60+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-megared-omega-3-krill-oil-1-000-mg-60-softgels/97164?rcode=RZK388
+
+- name: Schiff Digestive Advantage Daily Probiotics 4 in 1, 60 Capsules
+  badge: Shelf-stable probiotic
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-digestive-advantage-daily-probiotics-4-in-1-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings, one daily)
+    - BC30 spore-forming probiotic, survives stomach acid
+    - Targets immune health, bloating, diarrhea and abdominal discomfort
+  tip: "BC30 survives stomach acid better than standard Lactobacillus, which is why the CFU count stays low."
+  note: "A digestive-comfort product rather than a high-count therapeutic probiotic."
+  url: https://www.amazon.com/s?k=schiff+digestive+advantage+daily+probiotics+4+in+1+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+digestive+advantage+daily+probiotics+4+in+1+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-digestive-advantage-daily-probiotics-60-capsules/108109?rcode=RZK388
+
+- name: Schiff Digestive Advantage Daily Probiotics + Gas Defense, 32 Capsules
+  badge: For bloating and gas
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-digestive-advantage-daily-probiotics-gas-defense-32-capsules.jpg
+  meta:
+    - 32 capsules (32 servings)
+    - BC30 probiotic plus 5 digestive enzymes
+    - Breaks down hard-to-digest carbohydrates
+  tip: "One of the few gas-specific probiotic products sold in mainstream US drugstores."
+  note: "A symptom product more than a daily probiotic; most people only need it around trigger meals."
+  url: https://www.amazon.com/s?k=schiff+digestive+advantage+daily+probiotics+gas+defense+32+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+digestive+advantage+daily+probiotics+gas+defense+32+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-digestive-advantage-daily-probiotics-gas-defense-32-capsules/108110?rcode=RZK388
+
+- name: Schiff Digestive Advantage Daily Probiotics + Intensive Bowel Support, 96 Capsules
+  badge: Strongest Digestive Advantage
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-digestive-advantage-daily-probiotics-intensive-bowel-support-96-capsules.jpg
+  meta:
+    - 96 capsules (96 servings)
+    - BC30 probiotic plus 3 digestive enzymes
+    - Targets frequent bloating and abdominal discomfort
+  tip: "The largest Digestive Advantage bottle, for people who take it every day."
+  note: "Still a spore-based product; if you need a clinically dosed Lactobacillus or Bifidobacterium blend, this is not it."
+  url: https://www.amazon.com/s?k=schiff+digestive+advantage+intensive+bowel+support+96+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+digestive+advantage+intensive+bowel+support+96+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-digestive-advantage-daily-probiotics-intensive-bowel-support-96-capsules/45483?rcode=RZK388
+
+- name: Schiff Airborne Original, Zesty Orange, 10 Effervescent Tablets
+  badge: Immune, dissolve in water
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-airborne-original-zesty-orange-10-effervescent-tablets.jpg
+  meta:
+    - 10 effervescent tablets
+    - 1,000 mg vitamin C plus 13 vitamins, minerals and herbs
+    - Zesty orange, dissolves in water
+  tip: "Airborne is the product that created the US immune-booster shelf in the 1990s."
+  note: "The measurable benefit is mostly vitamin C and zinc; a plain 1,000 mg vitamin C tablet costs a fraction as much."
+  url: https://www.amazon.com/s?k=schiff+airborne+original+zesty+orange+10+effervescent+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+airborne+original+zesty+orange+10+effervescent+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=airborne+original+effervescent&rcode=RZK388
+
+- name: Schiff Airborne Elderberry Gummies, 130 Gummies
+  badge: Gummy immune option
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-airborne-elderberry-gummies-130-gummies.jpg
+  meta:
+    - 130 gummies
+    - Vitamin C, D, E and zinc with elderberry
+    - No water needed
+  tip: "The largest Airborne gummy bottle, which is why the cost per gummy is lower than the small tubs."
+  note: "Gummies carry added sugar and a different nutrient mix from the effervescent tablets."
+  url: https://www.amazon.com/s?k=schiff+airborne+elderberry+gummies+130&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+airborne+elderberry+gummies+130&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/airborne-immune-support-supplement-elderberry-130-gummies/159839?rcode=RZK388
+
+- name: Schiff Neuriva Original Brain Health, 30 Capsules
+  badge: Brain support, coffee-fruit extract
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-neuriva-original-brain-health-30-capsules.jpg
+  meta:
+    - 30 capsules (30 servings, 1 capsule a day)
+    - Coffee cherry extract plus phosphatidylserine
+    - Marketed for memory, focus, concentration and accuracy
+  tip: "Neuriva made the brain-supplement category mainstream in US retail."
+  note: "Evidence for coffee cherry extract on memory is limited and short-term; treat the claims as preliminary."
+  url: https://www.amazon.com/s?k=schiff+neuriva+original+brain+health+30+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+neuriva+original+brain+health+30+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-neuriva-brain-performance-original-30-capsules/104678?rcode=RZK388
+
+- name: Schiff Neuriva Brain + Eye, 30 Capsules
+  badge: Brain and eye combination
+  retailer: Amazon
+  image: /images/brands/schiff/schiff-neuriva-brain-eye-30-capsules.jpg
+  meta:
+    - 30 capsules (30 servings, 1 capsule a day)
+    - 2-in-1 formula for focus, concentration and visual function
+    - Marketed as filtering blue light
+  tip: "The eye-support version of Neuriva, aimed at screen-heavy users rather than general memory support."
+  note: "Lutein and zeaxanthin have real eye evidence; the blue-light-filtering claim for an oral capsule is much weaker."
+  url: https://www.amazon.com/s?k=schiff+neuriva+brain+eye+30+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=schiff+neuriva+brain+eye+30+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/schiff-neuriva-brain-performance-30-capsules/122303?rcode=RZK388

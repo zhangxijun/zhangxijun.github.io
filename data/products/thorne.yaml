@@ -1,0 +1,258 @@
+# Thorne brand page product cards (English).
+# Rendered by {{< product-grid data="thorne" item="N" >}}
+# Names, sizes and forms verified against the product photos in static/images/brands/thorne/.
+# Retailer buttons use exact-name search links; swap to /dp/ or /pr/ only after opening the listing.
+- name: Thorne Magnesium Bisglycinate, 30 Stick Packs
+  badge: The flagship magnesium
+  retailer: iHerb
+  image: /images/brands/thorne/thorne-magnesium-bisglycinate-30-stick-packs.jpg
+  meta:
+    - 30 stick packs (30 servings, one stick daily)
+    - Magnesium bisglycinate powder, dissolve in water
+    - Glycinate form, gentle on the gut
+  tip: "The powder stick format, for people who would rather drink magnesium than swallow three capsules."
+  note: "One stick per day; the capsule bottle is cheaper per serving if you do not mind swallowing pills."
+  url: https://www.iherb.com/pr/thorne-magnesium-bisglycinate-30-stick-packs-0-13-oz-3-8-g-each/150563?rcode=RZK388
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+magnesium+bisglycinate+30+stick+packs&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/thorne-magnesium-bisglycinate-30-stick-packs-0-13-oz-3-8-g-each/150563?rcode=RZK388
+
+- name: Thorne Magnesium CitraMate, 90 Capsules
+  badge: Magnesium for regularity
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-magnesium-citramate-90-capsules.jpg
+  meta:
+    - 90 capsules (about 45 servings at 2 capsules)
+    - Magnesium citrate-malate blend
+    - Citrate form draws water into the bowel
+  tip: "Citrate pulls water into the bowel, which is useful when constipation is the problem."
+  note: "The opposite trade-off from bisglycinate: better for regularity, more likely to cause urgency."
+  url: https://www.amazon.com/s?k=thorne+magnesium+citramate+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+magnesium+citramate+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+magnesium+citramate&rcode=RZK388
+
+- name: Thorne Basic B Complex, 60 Capsules
+  badge: Methylated B vitamins
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-basic-b-complex-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - Active forms: methylfolate, methylcobalamin, pyridoxal 5-phosphate
+    - No cyanocobalamin
+  tip: "Uses the active forms, which matters for people with MTHFR variants who cannot convert folic acid."
+  note: "Higher cost than a drugstore B complex because every vitamin is in a phosphorylated or methylated form."
+  url: https://www.amazon.com/s?k=thorne+basic+b+complex+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+basic+b+complex+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+basic+b+complex&rcode=RZK388
+
+- name: Thorne Methyl-Guard Plus, 60 Capsules
+  badge: Homocysteine support
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-methyl-guard-plus-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - Methylation factors: methylfolate, methylcobalamin and betaine
+    - Formulated around homocysteine metabolism
+  tip: "A targeted formula rather than a general B complex; it is the one people buy after a high homocysteine result."
+  note: "If you do not know your homocysteine level, a plain B complex covers the same pathways for less."
+  url: https://www.amazon.com/s?k=thorne+methyl-guard+plus+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+methyl-guard+plus+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+methyl+guard+plus&rcode=RZK388
+
+- name: Thorne Vitamin K2 Liquid, 1 fl oz (30 mL)
+  badge: Liquid K2 drops
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-vitamin-k2-liquid-1-fl-oz-30-ml.jpg
+  meta:
+    - 30 mL amber dropper bottle
+    - Vitamin K2 in liquid form, dosed by the drop
+    - No capsules, no swallowing
+  tip: "Liquid K2 is the format for people who want to scale the dose without buying another bottle size."
+  note: "Dosed by drop, which is fiddly; the capsule version is easier if you want a fixed amount. Check with a doctor if you take warfarin."
+  url: https://www.amazon.com/s?k=thorne+vitamin+k2+liquid+1+fl+oz&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+vitamin+k2+liquid+1+fl+oz&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+vitamin+k2+liquid&rcode=RZK388
+
+- name: Thorne Iron Bisglycinate, 60 Capsules
+  badge: Gentle iron
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-iron-bisglycinate-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - Iron as Ferrochel bisglycinate
+    - Chelated form, can be taken without food
+  tip: "Bisglycinate is the iron form least likely to cause constipation."
+  note: "Follow a blood test rather than the label; anyone with a diagnosed deficiency often needs more than one capsule."
+  url: https://www.amazon.com/s?k=thorne+iron+bisglycinate+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+iron+bisglycinate+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+iron+bisglycinate&rcode=RZK388
+
+- name: Thorne Zinc Picolinate 30 mg, 60 Capsules
+  badge: Absorption-friendly zinc
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-zinc-picolinate-30-mg-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - 30 mg zinc as zinc picolinate
+    - Once daily with food
+  tip: "Picolinate is the zinc form used in most absorption studies."
+  note: "30 mg is well above the 11 mg RDA; long-term use at this level can deplete copper, so cycle it."
+  url: https://www.amazon.com/s?k=thorne+zinc+picolinate+30+mg+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+zinc+picolinate+30+mg+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+zinc+picolinate+30+mg&rcode=RZK388
+
+- name: Thorne Vitamin C 500 mg with Flavonoids, 90 Capsules
+  badge: Vitamin C with bioflavonoids
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-vitamin-c-500-mg-with-flavonoids-90-capsules.jpg
+  meta:
+    - 90 capsules (90 servings)
+    - 500 mg vitamin C per capsule
+    - With citrus bioflavonoids
+  tip: "500 mg is a moderate daily dose, easier on the stomach than a full gram."
+  note: "Flavonoids are included for absorption, but a plain 500 mg ascorbate costs far less."
+  url: https://www.amazon.com/s?k=thorne+vitamin+c+500+mg+with+flavonoids+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+vitamin+c+500+mg+with+flavonoids+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+vitamin+c+flavonoids&rcode=RZK388
+
+- name: Thorne Basic Nutrients 2 Per Day, 60 Capsules
+  badge: Two-capsule multivitamin
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-basic-nutrients-2-per-day-60-capsules.jpg
+  meta:
+    - 60 capsules (30 servings, 2 capsules daily)
+    - Full-spectrum multivitamin with active B forms
+    - Includes trace minerals and vitamin K2
+  tip: "The practical Thorne multivitamin; the 6-per-day version is only for people who want higher mineral doses."
+  note: "Two capsules cannot fit a high mineral load, so calcium and magnesium are absent by design."
+  url: https://www.amazon.com/s?k=thorne+basic+nutrients+2+per+day+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+basic+nutrients+2+per+day+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+basic+nutrients+2+per+day&rcode=RZK388
+
+- name: Thorne Super EPA, 90 Softgels
+  badge: Concentrated omega-3
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-super-epa-90-softgels.jpg
+  meta:
+    - 90 softgels (90 servings)
+    - 425 mg EPA and 270 mg DHA per softgel
+    - Molecularly distilled, rosemary-stabilized
+  tip: "EPA-heavy rather than balanced, which is the ratio used in most inflammation studies."
+  note: "One softgel a day; compare cost per 425 mg EPA against Nordic Naturals and Sports Research."
+  url: https://www.amazon.com/s?k=thorne+super+epa+90+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+super+epa+90+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+super+epa&rcode=RZK388
+
+- name: Thorne Creatine, 16 oz (454 g)
+  badge: Plain creatine monohydrate
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-creatine-16-oz-454-g.jpg
+  meta:
+    - 454 g powder (about 90 servings at 5 g)
+    - Creatine monohydrate, unflavored
+    - NSF Certified for Sport
+  tip: "One of the few creatine powders with NSF Certified for Sport, which matters for tested athletes."
+  note: "Creatine monohydrate is creatine monohydrate; a non-certified brand at half the price works the same for non-athletes."
+  url: https://www.amazon.com/s?k=thorne+creatine+16+oz+454+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+creatine+16+oz+454+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+creatine&rcode=RZK388
+
+- name: Thorne Curcumin Phytosome, 500 mg Sustained Release, 120 Capsules
+  badge: Absorption-enhanced turmeric
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-curcumin-phytosome-500-mg-sustained-release-120-capsules.jpg
+  meta:
+    - 120 capsules (120 servings)
+    - 500 mg curcumin phytosome per capsule
+    - Sustained-release capsule, curcumin bound to phospholipids
+  tip: "The phytosome binds curcumin to phospholipids, which is what makes it absorb at all."
+  note: "The sustained-release form spreads absorption over hours; it is not the Meriva blend sold under a different name."
+  url: https://www.amazon.com/s?k=thorne+curcumin+phytosome+500+mg+sustained+release+120+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+curcumin+phytosome+500+mg+sustained+release+120+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+curcumin+phytosome&rcode=RZK388
+
+- name: Thorne Stress Balance with Ashwagandha and Ginseng, 60 Capsules
+  badge: Adaptogen blend
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-stress-balance-with-ashwagandha-and-ginseng-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - Ashwagandha root combined with ginseng
+    - Marketed for stress, mood and sleep support
+  tip: "An adaptogen blend rather than a single-herb bottle, so you get both ashwagandha and ginseng in one capsule."
+  note: "Blends make it hard to know which herb is doing the work; single-ingredient ashwagandha is easier to judge."
+  url: https://www.amazon.com/s?k=thorne+stress+balance+ashwagandha+ginseng+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+stress+balance+ashwagandha+ginseng+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+stress+balance&rcode=RZK388
+
+- name: Thorne L-Theanine, 90 Capsules
+  badge: Calm without sedation
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-l-theanine-90-capsules.jpg
+  meta:
+    - 90 capsules (90 servings)
+    - Free-form L-theanine, no additives
+    - Taken with caffeine for focus
+  tip: "Theanine pairs with caffeine to take the edge off without losing alertness."
+  note: "Bulk L-theanine powder costs a fraction per gram; capsules are for convenience only."
+  url: https://www.amazon.com/s?k=thorne+l-theanine+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+l-theanine+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+l-theanine&rcode=RZK388
+
+- name: Thorne Quercetin Phytosome, 60 Capsules
+  badge: Absorption-enhanced quercetin
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-quercetin-phytosome-60-capsules.jpg
+  meta:
+    - 60 capsules (60 servings)
+    - Quercetin phytosome per capsule
+    - Quercetin bound to sunflower phospholipids
+  tip: "The phytosome form absorbs far better than plain quercetin, which is poorly soluble."
+  note: "Mostly bought seasonally for allergies and immune support; evidence is moderate at best."
+  url: https://www.amazon.com/s?k=thorne+quercetin+phytosome+60+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=thorne+quercetin+phytosome+60+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=thorne+quercetin+phytosome&rcode=RZK388

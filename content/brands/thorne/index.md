@@ -1,4 +1,4 @@
-﻿---
+---
 title: Thorne
 description: A practitioner-channel brand that runs its own South Carolina plant, holds an A-rating from Australia's TGA and tests every batch in house.
 show_date: false

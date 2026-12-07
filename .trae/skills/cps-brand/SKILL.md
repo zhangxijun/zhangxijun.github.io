@@ -90,7 +90,9 @@ Body sections, in this order:
    sourcing). Each pillar explains the mechanism, not the marketing adjective.
 3. **How it compares with other brands** — a markdown table with 3 rival brands and rows for
    focus, price tier, distinct claim and best fit, followed by one paragraph saying who
-   should pick this brand over each rival.
+   should pick this brand over each rival. Any table that names specific products closes with a
+   `Where to buy` row of plain store-name links (`[Amazon](...)`, `[iHerb](...)`) carrying the
+   affiliate parameters, so a reader can act on the comparison without scrolling.
 4. **Popular products** — for a mainstream brand, cover roughly 15 products (usually 15-16)
    instead of defaulting to a short six-item list. Group them into useful H3 categories and
    give each product its own unnumbered H4 subsection, a product card and 2-4 sentences
@@ -233,6 +235,19 @@ Never commit or push without explicit approval.
 After build passes, do **not** attempt to automate image fetching from iHerb or Amazon.
 Both sites block headless browsers with Cloudflare bot protection. Image acquisition is a
 manual user step. The handoff follows this exact sequence:
+
+**Check what already exists first.** The directory may already hold photos from an earlier article
+or brand pass. List it before generating a checklist:
+
+```powershell
+Get-ChildItem "e:\ibetterlife\static\images\brands\<brand-slug>" -File -ErrorAction SilentlyContinue |
+  Select-Object -ExpandProperty Name
+```
+
+Match those files to products by name — same line and formula is enough, the pack size or flavor in
+the photo may differ (a 30-count or strawberry-flavored bottle of the same product is fine) — and
+point the YAML at them. Only the products with no photo of any size belong in the checklist you hand
+over, and the card title keeps the size you are actually selling.
 
 **5a. Create the images directory**
 

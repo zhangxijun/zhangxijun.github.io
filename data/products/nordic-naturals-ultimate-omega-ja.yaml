@@ -1,0 +1,19 @@
+# 単品カード：Nordic Naturals Ultimate Omega（日本語版）
+# 画像はブランドページで使用済みの製品写真を流用。再ダウンロードしない。
+- name: Nordic Naturals アルティメット オメガ（Ultimate Omega）、レモン味、オメガ3 1,280 mg、ソフトジェル 180 粒
+  badge: 2粒で1,280 mg
+  retailer: Amazon
+  image: /images/brands/nordic-naturals/nordic-naturals-ultimate-omega-lemon-flavor-180-softgels.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 2粒あたりオメガ3 1,280 mg（EPA 650 mg、DHA 450 mg）
+    - 180粒＝90回分、約3か月分
+    - 天然型トリグリセリド（rTG）形態、分子蒸留
+    - Amazon で約 \$59–65、1回分あたり約 \$0.68
+  tip: "「フィッシュオイル」と聞いて思い浮かべるあのボトル。1日2粒、1,280 mg、レモン味で戻りが少ない。"
+  note: "1回2粒が必要。オメガ3 1,000 mgあたりの価格は Viva Naturals の3倍濃縮より約70%高い。"
+  url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'

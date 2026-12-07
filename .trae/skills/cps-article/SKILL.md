@@ -124,6 +124,9 @@ Required sections, in order:
    paragraphs after the table for the two most common misreadings, e.g. "a multivitamin is not a
    calcium supplement" or "over 100% is not automatically better".
 5. `## Quick comparison` table with 4-5 rows: Pick | Where to buy | Servings | Cost per serving | Best for.
+   The Where to buy cell is a plain store-name link, `[Amazon](...)` or `[iHerb](...)`, pointing at
+   that pick's product page with its affiliate parameter — never a bare URL, a store name without a
+   link, or a search page.
    Immediately before it, add a 2-3 sentence **"If you only buy one"** call that names the pick
    most readers should start with and the trade-off it makes. Most visitors never scroll past the
    table, and supplementscience.ai opens with an "Our Verdict" block for exactly this reason.
@@ -199,6 +202,22 @@ or a first-person reaction to a product nobody on the site has opened. If a clai
 experience to be true, drop the claim instead of inventing the experience.
 
 ## 3. Product images
+
+### Reuse existing brand product images first
+
+Before sourcing any image, check the brand folder that earlier posts already populated:
+
+```powershell
+Get-ChildItem "e:\ibetterlife\static\images\brands" -Directory | Select-Object -ExpandProperty Name
+Get-ChildItem "e:\ibetterlife\static\images\brands\<brand-slug>" -File | Select-Object -ExpandProperty Name
+```
+
+If a filename is the same product — same line and formula — use that local path even when the pack
+size or flavor differs (a 30-count or strawberry-flavored photo of the same product is acceptable).
+Do not re-download it, do not swap in a CDN URL, and do not ask the user to upload a file that
+already exists; keep the size printed in the card title so the photo and the listing do not
+contradict each other. Only when no photo of that product exists, tell the user the exact directory
+and filename to upload, and write that path into the data file meanwhile.
 
 Prefer retailer product images when a working URL is verified, otherwise use a design card.
 

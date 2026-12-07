@@ -1,0 +1,19 @@
+# Single-product data for the Nordic Naturals Ultimate Omega review.
+# Reuses the product photo already stored for the Nordic Naturals brand page.
+- name: Nordic Naturals Ultimate Omega, Lemon Flavor, 1,280 mg Omega-3, 180 Softgels
+  badge: 1,280 mg per two softgels
+  retailer: Amazon
+  image: /images/brands/nordic-naturals/nordic-naturals-ultimate-omega-lemon-flavor-180-softgels.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 1,280 mg omega-3 per 2 softgels (650 mg EPA, 450 mg DHA)
+    - 180 softgels = 90 servings, about 3 months
+    - True triglyceride (rTG) form, molecularly distilled
+    - Around \$60 on Amazon, about \$0.67 per serving
+  tip: "The bottle most people mean when they say they take fish oil: two softgels, 1,280 mg, lemon flavor that does not repeat."
+  note: "Two softgels a day, and roughly 70 percent more per milligram of omega-3 than Viva Naturals' triple-strength bottle."
+  url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'

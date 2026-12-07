@@ -87,8 +87,13 @@ without BOM.
   banner copy, e.g. "Up to 30% Off iHerb Brands" plus the code `NOV26HB`.
 - Product cards on that page carry lines like `30% off code: NOV26HB` and
   `<s>25% off</s>$11.41`. Copy those exactly; a bottle at 20% must not be described as 30%.
-- Product images: `https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cgn/<code>/l/<id>.jpg`.
-  Use the `l/` size, never the `u/` thumbnail. Verify each returns 200 / `image/*` / >100 KB.
+- Product images: check `static/images/brands/<brand-slug>/` first — earlier brand pages and reviews
+  already store local product photos, and reusing one keeps the tiles consistent. A photo of the
+  same product counts even when the pack size or flavor differs; the tile text keeps the size you
+  are pricing. Only fall back to
+  `https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/cgn/<code>/l/<id>.jpg`
+  (the `l/` size, never the `u/` thumbnail) and verify each returns 200 / `image/*` / >100 KB. If
+  neither exists, ask the user for the file and give the exact folder and filename.
 - Every iHerb URL gets `rcode=RZK388`; every Amazon URL gets `tag=ibetterlife-20`. Quote URLs in
   YAML when they contain `&`.
 - **Product picks must link the exact product page, never a search page.** iHerb:

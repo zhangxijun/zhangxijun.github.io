@@ -1,0 +1,19 @@
+# 단일 제품 카드: Nordic Naturals Ultimate Omega (한국어판)
+# 이미지는 브랜드 페이지에서 쓰던 제품 사진을 그대로 사용한다.
+- name: Nordic Naturals 얼티메이트 오메가(Ultimate Omega), 레몬맛, 오메가3 1,280 mg, 소프트젤 180정
+  badge: 2정당 1,280 mg
+  retailer: Amazon
+  image: /images/brands/nordic-naturals/nordic-naturals-ultimate-omega-lemon-flavor-180-softgels.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 2정당 오메가3 1,280 mg (EPA 650 mg, DHA 450 mg)
+    - 180정 = 90회분, 약 3개월
+    - 천연 트리글리세리드(rTG) 형태, 분자 증류
+    - Amazon 약 \$59–65, 1회분 약 \$0.68
+  tip: "사람들이 '피시오일'이라고 할 때 떠올리는 그 병. 하루 2정, 1,280 mg, 레몬맛이라 되넘김이 적다."
+  note: "1회에 2정을 먹어야 한다. 오메가3 1,000 mg당 가격은 Viva Naturals 트리플 스트렝스보다 약 70% 비싸다."
+  url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B002CQU564?tag=ibetterlife-20'

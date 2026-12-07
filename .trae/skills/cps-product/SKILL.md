@@ -67,6 +67,20 @@ post, use `cps-deal`.
 `<key>` is short and stable, e.g. `emergen-c-super-orange`. Do not reuse the key of an existing
 buying guide — that file holds 8-10 products.
 
+**Check the brand folder before sourcing any image.** Earlier brand pages already downloaded product
+photos, and reusing them keeps the site consistent:
+
+```powershell
+Get-ChildItem "e:\ibetterlife\static\images\brands\<brand-slug>" -File | Select-Object -ExpandProperty Name
+```
+
+If a filename is the same product — same line and formula — reuse it even when the pack size or
+flavor differs (a 30-count or strawberry-flavored photo of the same product is fine). Point
+`image:` at that local path (`/images/brands/<brand-slug>/<file>.jpg`) and move on; note the size
+on the card so the photo and the listing do not contradict each other. Only when no photo of that
+product exists do you ask the user to upload, giving the exact folder and filename, and keep that
+path in the data file.
+
 ```yaml
 - name: Emergen-C, Vitamin C, Super Orange, 1,000 mg, 30 Packets, 0.32 oz (9.1 g) Each
   badge: 1,000 mg + B vitamins    # the product's single biggest selling point, not "review"
@@ -196,12 +210,18 @@ Two sentences: what this product wins at, and the exact case where a rival is th
 | Form | Powder packet | Tablet | Capsule |
 | Sugar per serving | 6 g | 0 g | 0 g |
 | Best for | Travel and taste | Everyday budget | People who skip pills |
+| Where to buy | [Amazon](https://www.amazon.com/dp/<ASIN>?tag=ibetterlife-20) | [Amazon](https://www.amazon.com/dp/<ASIN>?tag=ibetterlife-20) | [iHerb](https://www.iherb.com/pr/<slug>/<id>?rcode=RZK388) |
 
 Want the full rankings? See our [vitamin C buying guide](/blog/best-vitamin-c-supplements/).
 ```
 
 Rules for this section:
 
+- **Every column ends with a buy link.** The last row is always `Where to buy`, and each cell is a
+  plain store-name link — `[Amazon](...)` or `[iHerb](...)` — not a bare URL and not a bare store
+  name. Use the direct product page with its affiliate parameter; if a rival has no verified
+  listing on one store, link the store it does have and leave the other out rather than pointing at
+  a search page.
 - **2-3 competitors, no more.** A four-column table stops fitting on mobile and turns into a
   roundup, which is `cps-article`'s job.
 - **Compare facts, not adjectives.** Rows are label numbers (dose, form, sugar, servings per

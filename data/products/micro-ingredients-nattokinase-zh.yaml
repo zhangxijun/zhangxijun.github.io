@@ -1,0 +1,20 @@
+# 单品数据（中文卡片）：Micro Ingredients 纳豆激酶测评
+# 由 {{< product-grid data="micro-ingredients-nattokinase" item="1" >}} 读取，
+# 中文页面会优先加载本文件（键名后缀 -zh）。
+- name: Micro Ingredients 纳豆激酶复合配方，每份 10,000 FU，240 粒素食胶囊
+  badge: 3 粒含 10,000 FU
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-nattokinase-complex-10000-fu-240-vegetarian-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 每份 3 粒，含纳豆激酶 500 毫克（10,000 FU）
+    - 240 粒素食胶囊，共 80 份，约 2.5 个月用量
+    - 另含辅酶Q10、姜黄、陈蒜、葡萄籽、菠萝蛋白酶和松树皮提取物
+    - 含大豆；非转基因、无麸质、无乳制品
+  tip: "一瓶相当于每天五粒普通 2,000 FU 胶囊，所以剂量和单瓶成本看起来都很大。"
+  note: "每天三粒达到 10,000 FU，约为多数临床试验用量的五倍；复方中除纳豆激酶外，各植物成分的具体含量未标注。"
+  url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'

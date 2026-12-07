@@ -136,16 +136,18 @@ or form (Immune Support, Powder Packets). Never tag iHerb, Amazon, the domain, "
    of use (30 packets at \$1.20 is \$36), because that is how a reader decides whether to commit.
 6. `## What I like` — 4-6 points, each one concrete and traceable to the label
    (dose per packet, dissolves fast, travel-friendly, no pill to swallow, price per serving).
-7. `## What buyers say` — 3-5 real buyer reviews, rules below.
-8. `## Where it falls short` — 2-4 honest points (sugar per packet, taste, cost per dose versus
+7. `## Where it falls short` — 2-4 honest points (sugar per packet, taste, cost per dose versus
    a tub, foil waste). At least one must be the thing that could make a buyer walk away, followed by
    the case where it still makes sense ("if you already take a D3 capsule, the extra 500 IU is
    harmless"). A review without caveats reads like an ad.
-9. `## How it compares` — a 2-3 competitor table; template and rules below.
-10. `## How to use it` — the label dose, when people take it, and what to check on the box.
-11. `## Who should skip it` — 2-3 lines; this is where the medical caution lives.
-12. `## FAQ` — 2-3 questions pulled from the page or the label.
-13. `## Bottom line` — 2-3 sentences repeating the verdict, then one affiliate link.
+8. `## How it compares` — a 2-3 competitor table; template and rules below.
+9. `## How to use it` — the label dose, when people take it, and what to check on the box.
+10. `## Who should skip it` — 2-3 lines; this is where the medical caution lives.
+11. `## FAQ` — 2-3 questions pulled from the page or the label.
+12. `## Bottom line` — 2-3 sentences repeating the verdict, then one affiliate link.
+
+There is no buyer-quote section. Ratings and what buyers complain about belong inside the verdict,
+the caveats and the comparison table, not in a standalone testimonials block.
 
 ### Moves borrowed from working affiliate desks
 
@@ -159,27 +161,25 @@ Read from BarBend single-product reviews and Wirecutter's "flaws but not dealbre
   some buyers, then answer it: who should still buy, and why.
 - **Send the rest to a rival.** `How it compares` earns its space only if it says "buy the competitor
   if X", not "ours is best".
-- **Do not fake hands-on testing.** We read labels and buyer reviews; we do not open the bottle.
-  Never write "I used this for a month" or describe a taste, texture or effect nobody on the site
-  experienced. When a sensory claim matters, quote a verified buyer and attribute it.
+- **Do not fake hands-on testing.** The article speaks from the label and the published research,
+  not from a bottle someone opened. Never write "I used this for a month" or describe a taste,
+  texture or effect nobody on the site experienced. If a real buyer quote is used, it must be
+  copied from a page that was actually read and attributed to that source; otherwise describe the
+  formula instead.
 
-### Real buyer reviews (`What buyers say`)
+### Never narrate your own access limits
 
-- **3-5 quotes**, each a short blockquote plus the attribution, so the reader sees how the product
-  behaves after weeks of use rather than only what the label claims.
-- **Copy from the live product page.** iHerb reviews are public — fetch the page through
-  `https://r.jina.ai/<iherb-url>` and read the review block. Amazon reviews need a login and the
-  `dp` page normally shows none, so never present Amazon quotes you could not actually open.
-- **Attribute what the page shows:** reviewer name when printed, otherwise "iHerb verified buyer",
-  plus the month and year printed on the review.
-- **Include at least one critical quote** (taste, sweetness, price per serving, packaging). A
-  review page with only five-star praise reads like an ad and hurts trust.
-- **Never invent, merge or clean up a quote.** No fabricated dates, no "paraphrased" quotes, no
-  quotes borrowed from a similar product. Do not translate a quote into something warmer than the
-  original on `/zh/`, `/ja/`, `/ko/` pages — keep the complaint intact.
-- If the page shows too few readable reviews, say so in the change summary and use fewer quotes
-  instead of filling the gap.
-- Keep quotes short (roughly under 30 English words each) so the section stays scannable.
+Do not write sentences about how the research was done or what could not be opened. These lines
+tell the reader they are reading machine output, and they add nothing a shopper can use:
+
+- "individual review text sits behind a store account, so this review does not quote any"
+- "公开可见的只有这个评分" / "本文因此不引用任何评论原文"
+- "we could not open the Amazon listing" / "the price was not retrievable"
+- "as an AI" or any reference to being unable to browse
+
+If a number is not available, leave it out and write the sentence around it ("prices on the
+listing move weekly, so compare cost per serving before checkout"). The reader sees a normal
+article either way; a review that announces its own blind spots reads as generated copy.
 
 ### Comparison table template
 
@@ -282,6 +282,20 @@ table becomes a horizontal scroller with the first column sticky at 34vw (min 6.
 - Check at 390px before publishing: first column under ~35% of viewport width and a right swipe
   reveals column 2 with column 1 staying pinned.
 
+## Editorial voice: write as a nutrition expert
+
+The byline is a nutrition writer who reads labels for a living. That means:
+
+- **Explain the mechanism, not the adjective.** "10,000 FU is enzyme activity, not milligrams, and
+  the trials used 2,000 FU" is the voice. "A potent daily enzyme complex" is not.
+- **Quantify the trade-off.** Every claim about value, dose or burden should carry a number the
+  reader can check: cost per serving, capsules per day, days per bottle, multiples of the trial dose.
+- **Take a position and defend it.** Say which bottle you would buy for which person, and name the
+  case where the reviewed product loses. A hedged summary that never chooses is not expertise.
+- **Use clinical language for safety, plain language for everything else.** "Nattokinase dissolves
+  fibrin, which is the point and also the risk on an anticoagulant" — accurate, no scare words.
+- **Sound like one person, not a committee.** No "our team", no "we've got you covered".
+
 ## Editorial voice: no AI voice
 
 A single-product review only works if it sounds like one person who bought the bottle, used it,
@@ -297,6 +311,8 @@ Banned English phrases:
   "In conclusion", "All things considered"
 - "Our team of experts", "we tested this for months" — never claim hands-on testing the site did
   not do. Say "the label shows", "buyers report", "the price works out to"
+- Anything describing what a bot could or could not open: "behind a store account", "behind a
+  login", "we could not access the listing", "the rating is the only public signal"
 - Exclamation marks, emoji, three adjectives stacked in a row, and bolded one-line takeaways after
   every paragraph
 
@@ -307,7 +323,8 @@ Keep at least one sentence per section that only fits this exact product. If a s
 in any supplement review, cut it.
 
 Chinese: 禁用「堪称神器」「闭眼入」「宝藏好物」「YYDS」「在这个快节奏的时代」「值得一提的是」
-「无论你是……还是……」「总而言之」「一站式」「全面解析」「赋能」「解锁」，以及感叹号堆叠。
+「无论你是……还是……」「总而言之」「一站式」「全面解析」「赋能」「解锁」「本文因此不引用」
+「本文不引用任何评论原文」「公开可见的只有」，以及感叹号堆叠。
 
 Japanese: 禁用「神アイテム」「買って損なし」「〜ではないでしょうか」「〜と言えるでしょう」
 「さあ、見ていきましょう」「ぜひチェックしてみてください」「〜を徹底解説」。

@@ -1,0 +1,19 @@
+# 日本語カード用データ：Micro Ingredients ナットウキナーゼ
+# {{< product-grid data="micro-ingredients-nattokinase" item="1" >}} が日本語ページで自動的に読み込む。
+- name: Micro Ingredients ナットウキナーゼ コンプレックス、1食分10,000 FU、ベジタリアンカプセル240粒
+  badge: 3粒で10,000 FU
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-nattokinase-complex-10000-fu-240-vegetarian-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 1食分3粒でナットウキナーゼ500 mg（10,000 FU）
+    - 240粒で80食分、約2.5か月分
+    - コエンザイムQ10、ターメリック、熟成大蒜、グレープシード、ブロメライン、パインバークも配合
+    - 大豆を含む／非遺伝子組換え・グルテンフリー・乳製品フリー
+  tip: "1日5粒の2,000 FU製品に相当する量を1本にまとめた形で、用量も1本あたりの価格も大きく見える理由はそこにある。"
+  note: "1日3粒で10,000 FU。臨床試験で使われた量の約5倍で、植物成分の個別量は公開されていない。"
+  url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'

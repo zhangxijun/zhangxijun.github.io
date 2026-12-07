@@ -1,0 +1,19 @@
+# 한국어 카드 데이터: Micro Ingredients 나토키나제
+# {{< product-grid data="micro-ingredients-nattokinase" item="1" >}} 가 한국어 페이지에서 자동으로 읽는다.
+- name: Micro Ingredients 나토키나제 컴플렉스, 1회 10,000 FU, 베지테리언 캡슐 240정
+  badge: 3캡슐에 10,000 FU
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-nattokinase-complex-10000-fu-240-vegetarian-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 1회 3캡슐에 나토키나제 500mg(10,000 FU)
+    - 240정으로 80회분, 약 2.5개월
+    - 코엔자임Q10, 강황, 숙성 마늘, 포도씨, 브로멜라인, 파인바크 함유
+    - 대두 함유 / 비GMO, 글루텐 프리, 유제품 프리
+  tip: "2,000 FU 제품 다섯 캡슐에 해당하는 양을 한 병에 담았기 때문에 용량과 병당 가격이 모두 커 보인다."
+  note: "하루 3캡슐로 10,000 FU. 임상시험에서 쓰인 양의 약 5배이며, 식물 성분별 함량은 공개되지 않았다."
+  url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'

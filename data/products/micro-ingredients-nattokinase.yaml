@@ -1,0 +1,20 @@
+# Single-product data for the Micro Ingredients Nattokinase review.
+# Rendered by {{< product-grid data="micro-ingredients-nattokinase" item="1" >}}
+# Facts from the brand product page (Dec 7, 2026); the Amazon listing is the only retailer.
+- name: Micro Ingredients Nattokinase Complex, 10,000 FU Per Serving, 240 Vegetarian Capsules
+  badge: 10,000 FU in three capsules
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-nattokinase-complex-10000-fu-240-vegetarian-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 10,000 FU (500 mg) nattokinase per 3-capsule serving
+    - 240 veggie capsules = 80 servings, about 2.5 months
+    - Plus CoQ10, turmeric, aged garlic, grape seed, bromelain and pine bark
+    - Contains soy; non-GMO, gluten-free, dairy-free
+  tip: "One bottle covers five 2,000 FU capsules per day, which is why the dose and the price per unit both look large."
+  note: "Three capsules daily at 10,000 FU, roughly five times what most trials used, and the blend hides individual botanical doses."
+  url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20'

@@ -185,7 +185,38 @@ brand pages without updating `config/_default/languages.yaml` and the index link
 
 ## Step 4: build and hand off
 
-Run `hugo --noBuildLock --gc --minify`. Do not start a preview server or check page layout;
+**4a. Strip UTF-8 BOM before building.** This is not optional. GitHub Actions pins Hugo
+`0.162.0` (see `hugoblox.yaml`), and that version refuses to parse a YAML file that starts
+with a BOM:
+
+```
+failed to load data: "data/products/<brand>.yaml:5:1": value is not allowed in this context
+```
+
+The local Hugo (0.168+) accepts the same file, so the build passes locally and fails only in
+CI, after the commit is already pushed. Files written by tools that emit a BOM (PowerShell 5
+`Out-File -Encoding utf8`, some editors) will trigger this. Run the check after creating or
+rewriting any YAML or markdown file:
+
+```powershell
+cd e:\ibetterlife
+foreach ($dir in "data","content") {
+  Get-ChildItem $dir -Recurse -File -Include *.yaml,*.yml,*.md | ForEach-Object {
+    $b = [System.IO.File]::ReadAllBytes($_.FullName)
+    if ($b.Length -ge 3 -and $b[0] -eq 0xEF -and $b[1] -eq 0xBB -and $b[2] -eq 0xBF) {
+      $text = [System.IO.File]::ReadAllText($_.FullName).TrimStart([char]0xFEFF)
+      [System.IO.File]::WriteAllText($_.FullName, $text, (New-Object System.Text.UTF8Encoding($false)))
+      Write-Host "已去除 BOM: $($_.FullName)"
+    }
+  }
+}
+```
+
+When writing files programmatically on PowerShell 5, never use `Out-File -Encoding utf8` or
+`Set-Content -Encoding utf8` for anything under `data/` or `content/` — both add a BOM. Use
+`[System.IO.File]::WriteAllText($path, $text, (New-Object System.Text.UTF8Encoding($false)))`.
+
+Then run `hugo --noBuildLock --gc --minify`. Do not start a preview server or check page layout;
 the user reviews pages manually. Confirm only that:
 
 - `/brands/<slug>/index.html` was generated
@@ -253,6 +284,10 @@ $out | Out-File -Encoding utf8 "$docDir\image-checklist-$slug.txt"
 
 This script parses the brand YAML `name:` lines, slugifies each, and produces a numbered
 list of product name → expected filename pairs. Run it once per brand.
+
+`Out-File -Encoding utf8` writes a BOM, which is harmless here because `doc/` is gitignored
+and never parsed by Hugo — but do not reuse that pattern for files under `data/` or `content/`
+(see 4a).
 
 **5c. Tell the user, do not wait**
 

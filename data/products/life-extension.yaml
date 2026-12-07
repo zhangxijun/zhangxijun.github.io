@@ -1,0 +1,258 @@
+# Life Extension brand page product cards (English).
+# Rendered by {{< product-grid data="life-extension" item="N" >}}
+# Product images: /images/brands/life-extension/<slugified-name>.jpg
+# Retailer buttons use exact-name search links; verify before swapping to /dp/ or /pr/.
+- name: Life Extension Two-Per-Day Multivitamin, 120 Capsules
+  badge: The default LE multi
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-two-per-day-multivitamin-120-capsules.jpg
+  meta:
+    - 120 capsules (60 servings, 2 capsules daily)
+    - Full vitamin spectrum with active B forms
+    - Includes zinc, selenium, chromium and lutein
+  tip: "Two capsules for the full dose, which is why the bottle is a 60-day supply."
+  note: "Does not include calcium or magnesium, so it is a vitamin-and-trace-mineral multi rather than a complete one."
+  url: https://www.amazon.com/s?k=life+extension+two+per+day+multivitamin+120+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+two+per+day+multivitamin+120+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+two+per+day&rcode=RZK388
+
+- name: Life Extension One-Per-Day Multivitamin, 60 Tablets
+  badge: Single-tablet multi
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-one-per-day-multivitamin-60-tablets.jpg
+  meta:
+    - 60 tablets (60 servings, one daily)
+    - Condensed version of the Two-Per-Day formula
+    - Includes active folate and methylcobalamin
+  tip: "The travel-friendly version when you do not want to carry a two-a-day bottle."
+  note: "Fitting the same nutrients into one tablet means lower doses across the board; Two-Per-Day is the better buy at home."
+  url: https://www.amazon.com/s?k=life+extension+one+per+day+multivitamin+60+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+one+per+day+multivitamin+60+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+one+per+day+multivitamin&rcode=RZK388
+
+- name: Life Extension Super Omega-3 EPA and DHA, 120 Softgels
+  badge: Mediterranean-style omega-3
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-super-omega-3-epa-and-dha-120-softgels.jpg
+  meta:
+    - 120 softgels (60 servings at 2 softgels)
+    - About 1,400 mg EPA and 1,000 mg DHA per 2 softgels
+    - Includes olive polyphenols and sesame lignans
+  tip: "The sesame lignan and olive extract are the LE twist; most fish oils stop at the oil itself."
+  note: "Two large softgels per serving, so compare cost per milligram of EPA plus DHA, not per pill."
+  url: https://www.amazon.com/s?k=life+extension+super+omega-3+epa+dha+120+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+super+omega-3+epa+dha+120+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+super+omega-3&rcode=RZK388
+
+- name: Life Extension CoQ10 100 mg, 90 Softgels
+  badge: Standard ubiquinone
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-coq10-100-mg-90-softgels.jpg
+  meta:
+    - 90 softgels (90 servings)
+    - 100 mg ubiquinone per softgel
+    - Oil-based softgel for absorption
+  tip: "100 mg once daily is the dose used in most statin-support protocols."
+  note: "Ubiquinone needs fat to absorb; the oil-filled softgel helps, but take it with a meal anyway."
+  url: https://www.amazon.com/s?k=life+extension+coq10+100+mg+90+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+coq10+100+mg+90+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+coq10+100&rcode=RZK388
+
+- name: Life Extension Super Ubiquinol CoQ10 100 mg, 60 Softgels
+  badge: Pre-converted CoQ10
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-super-ubiquinol-coq10-100-mg-60-softgels.jpg
+  meta:
+    - 60 softgels (60 servings)
+    - 100 mg ubiquinol (reduced CoQ10) per softgel
+    - Enhanced with shilajit and PrimaVie
+  tip: "Ubiquinol is the form the body uses directly; absorption advantages show up mainly after 60."
+  note: "Roughly double the price of ubiquinone for a benefit that is unclear under 60; older users are the target."
+  url: https://www.amazon.com/s?k=life+extension+super+ubiquinol+coq10+100+mg+60+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+super+ubiquinol+coq10+100+mg+60+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+super+ubiquinol&rcode=RZK388
+
+- name: Life Extension Magnesium Caps 500 mg, 100 Vegetarian Capsules
+  badge: Cheap 500 mg magnesium
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-magnesium-caps-500-mg-100-vegetarian-capsules.jpg
+  meta:
+    - 100 vegetarian capsules (100 servings)
+    - 500 mg magnesium from oxide, citrate and succinate
+    - One capsule daily
+  tip: "One capsule for 500 mg makes this one of the cheapest full-dose magnesium products."
+  note: "A blend containing oxide is cheaper but absorbs less and can loosen the stool; glycinate is gentler."
+  url: https://www.amazon.com/s?k=life+extension+magnesium+caps+500+mg+100+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+magnesium+caps+500+mg+100+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+magnesium+caps&rcode=RZK388
+
+- name: Life Extension Neuro-Mag Magnesium L-Threonate, 90 Vegetarian Capsules
+  badge: Magnesium for the brain
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-neuro-mag-magnesium-l-threonate-90-vegetarian-capsules.jpg
+  meta:
+    - 90 vegetarian capsules (30 servings at 3 capsules)
+    - 144 mg elemental magnesium as Magtein L-threonate per 3 capsules
+    - Three capsules daily
+  tip: "L-threonate is the only magnesium form studied for brain magnesium levels."
+  note: "The dose is low and three capsules a day is a chore; it is a specialty product, not a general magnesium source."
+  url: https://www.amazon.com/s?k=life+extension+neuro-mag+magnesium+l-threonate+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+neuro-mag+magnesium+l-threonate+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+neuro-mag&rcode=RZK388
+
+- name: Life Extension Vitamin D3 5,000 IU, 100 Softgels
+  badge: Correction-dose D3
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-vitamin-d3-5000-iu-100-softgels.jpg
+  meta:
+    - 100 softgels (100 servings)
+    - 5,000 IU vitamin D3 per softgel
+    - Oil-based softgel
+  tip: "5,000 IU is the standard short-term correction dose for a low blood level."
+  note: "Not for indefinite daily use without testing; 1,000 to 2,000 IU is the maintenance range for most adults."
+  url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+100+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+100+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+vitamin+d3+5000&rcode=RZK388
+
+- name: Life Extension Vitamin B12 Methylcobalamin 1,000 mcg, 90 Nuggets
+  badge: Methyl B12 lozenges
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-vitamin-b12-methylcobalamin-1000-mcg-90-nuggets.jpg
+  meta:
+    - 90 chewable nuggets (90 servings)
+    - 1,000 mcg methylcobalamin per nugget
+    - Cherry flavour, dissolves in the mouth
+  tip: "The methyl form matters for anyone with a B12 absorption problem, including metformin users."
+  note: "Lozenge delivery bypasses the stomach, which is the point; swallowing them whole wastes the advantage."
+  url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+1000+mcg+90+nuggets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+1000+mcg+90+nuggets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+b12+methylcobalamin&rcode=RZK388
+
+- name: Life Extension BioActive Folate and Vitamin B12, 90 Vegetarian Capsules
+  badge: Methylation pair
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-bioactive-folate-and-vitamin-b12-90-vegetarian-capsules.jpg
+  meta:
+    - 90 vegetarian capsules (90 servings)
+    - 1,000 mcg L-methylfolate plus 300 mcg methylcobalamin
+    - Both in active form
+  tip: "Combines the two active B vitamins most often paired for homocysteine and nerve support."
+  note: "If you already take a methylated B complex, this duplicates two of its ingredients."
+  url: https://www.amazon.com/s?k=life+extension+bioactive+folate+and+vitamin+b12+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+bioactive+folate+and+vitamin+b12+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+bioactive+folate&rcode=RZK388
+
+- name: Life Extension Vitamin K2 (MK-7) 100 mcg, 90 Vegetarian Capsules
+  badge: MK-7 for arteries and bone
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-vitamin-k2-mk-7-100-mcg-90-vegetarian-capsules.jpg
+  meta:
+    - 90 vegetarian capsules (90 servings)
+    - 100 mcg vitamin K2 as MK-7 per capsule
+    - Once daily
+  tip: "MK-7 has a longer half-life than MK-4, so one capsule a day is enough."
+  note: "Check with a doctor if you take warfarin; vitamin K interacts with it directly."
+  url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+100+mcg+90+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+100+mcg+90+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+vitamin+k2+mk-7&rcode=RZK388
+
+- name: Life Extension Melatonin 3 mg, 100 Capsules
+  badge: Standard sleep dose
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-melatonin-3-mg-100-capsules.jpg
+  meta:
+    - 100 capsules (100 servings)
+    - 3 mg melatonin per capsule
+    - Immediate release
+  tip: "3 mg is the dose most sleep trials used; higher doses are not more effective, just more sedating."
+  note: "Take 30 to 60 minutes before bed; a 100-count bottle at 3 mg lasts over three months."
+  url: https://www.amazon.com/s?k=life+extension+melatonin+3+mg+100+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+melatonin+3+mg+100+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+melatonin+3+mg&rcode=RZK388
+
+- name: Life Extension Curcumin Elite Turmeric Extract, 60 Vegetarian Capsules
+  badge: Absorption-enhanced curcumin
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-curcumin-elite-turmeric-extract-60-vegetarian-capsules.jpg
+  meta:
+    - 60 vegetarian capsules (30 servings at 2 capsules)
+    - 500 mg Curcumin Elite per 2 capsules
+    - Curcumin bound to fenugreek galactomannans
+  tip: "A newer delivery form than Meriva; both are built to solve curcumin's absorption problem."
+  note: "Two capsules per serving, so the 60-count is a one-month supply."
+  url: https://www.amazon.com/s?k=life+extension+curcumin+elite+60+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+curcumin+elite+60+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+curcumin+elite&rcode=RZK388
+
+- name: Life Extension Green Tea Extract (EGCG), 100 Vegetarian Capsules
+  badge: Standardised EGCG
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-green-tea-extract-egcg-100-vegetarian-capsules.jpg
+  meta:
+    - 100 vegetarian capsules (100 servings)
+    - 725 mg green tea extract, 326.25 mg EGCG per capsule
+    - Standardised to 45 percent EGCG
+  tip: "The EGCG number is on the label, which most green tea capsules hide."
+  note: "Take with food; high-dose EGCG on an empty stomach has been linked to liver stress in rare cases."
+  url: https://www.amazon.com/s?k=life+extension+green+tea+extract+egcg+100+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+green+tea+extract+egcg+100+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+green+tea+extract&rcode=RZK388
+
+- name: Life Extension Resveratrol 100 mg, 60 Vegetarian Capsules
+  badge: Resveratrol entry dose
+  retailer: Amazon
+  image: /images/brands/life-extension/life-extension-resveratrol-100-mg-60-vegetarian-capsules.jpg
+  meta:
+    - 60 vegetarian capsules (60 servings)
+    - 100 mg resveratrol from Japanese knotweed
+    - Plus red grape and wild blueberry extracts
+  tip: "100 mg is the entry dose; longevity protocols often use 250 mg or more."
+  note: "Human evidence for resveratrol is mixed and mostly from small trials; treat it as experimental."
+  url: https://www.amazon.com/s?k=life+extension+resveratrol+100+mg+60+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=life+extension+resveratrol+100+mg+60+vegetarian+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=life+extension+resveratrol&rcode=RZK388

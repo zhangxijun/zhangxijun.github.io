@@ -1,0 +1,207 @@
+# Vital Proteins brand page product cards (English).
+# Rendered by {{< product-grid data="vital-proteins" item="N" >}}
+# Product images: /images/brands/vital-proteins/<slugified-name>.jpg
+# Retailer buttons use exact-name search links; verify before swapping to /dp/ or /pr/.
+- name: Vital Proteins Collagen Peptides, Unflavored, 284 g
+  badge: The original collagen scoop
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-284-g.jpg
+  meta:
+    - 284 g tub (about 28 servings at 20 g)
+    - 20 g hydrolyzed bovine collagen per scoop
+    - Grass-fed, pasture-raised; no gluten or dairy
+  tip: "Twenty grams per scoop is double the 10 to 11 g most collagen brands dose, which is why the tub empties fast."
+  note: "The small tub is the worst value per gram in the line; the 567 g size cuts cost per serving sharply."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+unflavored+284+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+unflavored+284+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+peptides&rcode=RZK388
+
+- name: Vital Proteins Collagen Peptides, Unflavored, 567 g
+  badge: Best value per gram
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-567-g.jpg
+  meta:
+    - 567 g tub (about 56 servings at 20 g)
+    - 20 g hydrolyzed bovine collagen per scoop
+    - Grass-fed, pasture-raised; dissolves in hot or cold liquid
+  tip: "The double-size tub is the cheapest way to buy the same 20 g scoop."
+  note: "Collagen peptides are not a complete protein; they are missing tryptophan, so they supplement protein intake rather than replace it."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+unflavored+567+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+unflavored+567+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+peptides+unflavored&rcode=RZK388
+
+- name: Vital Proteins Collagen Peptides, Chocolate, 383 g
+  badge: Flavoured collagen
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-chocolate-383-g.jpg
+  meta:
+    - 383 g tub (about 28 servings at 20 g)
+    - 20 g collagen plus cocoa per scoop
+    - Sweetened, so it mixes into milk or coffee
+  tip: "The flavoured versions carry added sugar and fewer servings per tub than the plain size."
+  note: "If you want collagen without extra calories, the unflavoured tub plus your own cocoa is cheaper and cleaner."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+chocolate+383+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+chocolate+383+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+chocolate&rcode=RZK388
+
+- name: Vital Proteins Collagen Peptides Packets, 20 Packets
+  badge: Single-serve sachets
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-packets-20-packets.jpg
+  meta:
+    - 20 single-serve packets
+    - 20 g collagen per packet
+    - No scooping, travel-ready
+  tip: "The only format you can throw in a gym bag without carrying a tub."
+  note: "Highest cost per gram in the line; buy it for portability, not value."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+packets+20&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+peptides+packets+20&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+packets&rcode=RZK388
+
+- name: Vital Proteins Marine Collagen Peptides, 221 g
+  badge: Fish-based collagen
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-marine-collagen-peptides-221-g.jpg
+  meta:
+    - 221 g tub (about 22 servings at 10 g)
+    - 10 g marine collagen from wild-caught fish per scoop
+    - Pescatarian-friendly, no bovine source
+  tip: "Half the scoop size of the bovine line, so you get less collagen per serving for a higher price."
+  note: "Marine collagen is popular for skin, but the evidence does not show it beats bovine; you are paying for the source."
+  url: https://www.amazon.com/s?k=vital+proteins+marine+collagen+peptides+221+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+marine+collagen+peptides+221+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+marine+collagen&rcode=RZK388
+
+- name: Vital Proteins Collagen Beauty, 300 g
+  badge: Collagen with hyaluronic acid
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-beauty-300-g.jpg
+  meta:
+    - 300 g tub (about 30 servings at 10 g)
+    - 10 g collagen plus hyaluronic acid and vitamin C
+    - Designed around skin and hair claims
+  tip: "Vitamin C is included because collagen synthesis needs it, which is the one additive with a clear rationale."
+  note: "You get half the collagen dose of the plain tub for more money; buy plain collagen and a separate vitamin C if you want value."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+beauty+300+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+beauty+300+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+beauty&rcode=RZK388
+
+- name: Vital Proteins Collagen Gummies, 120 Gummies
+  badge: Collagen you can chew
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-gummies-120-gummies.jpg
+  meta:
+    - 120 gummies (about 30 servings at 4 gummies)
+    - 2.5 g collagen per 4-gummy serving
+    - Plus vitamin C and zinc
+  tip: "A 2.5 g collagen dose is a tenth of the powder scoop; this is a vitamin gummy with collagen on the label."
+  note: "Do not buy gummies expecting the same effect as 20 g of powder; the dose is not comparable."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+gummies+120&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+gummies+120&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+gummies&rcode=RZK388
+
+- name: Vital Proteins Collagen Creamer, Vanilla, 300 g
+  badge: Coffee creamer with collagen
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-creamer-vanilla-300-g.jpg
+  meta:
+    - 300 g tub (about 30 servings at 10 g)
+    - 10 g collagen plus coconut milk powder per scoop
+    - Vanilla flavoured, stirs into coffee
+  tip: "The product that made collagen a coffee habit rather than a supplement routine."
+  note: "Coconut milk powder adds saturated fat and calories; plain collagen plus your usual milk is leaner."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+creamer+vanilla+300+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+creamer+vanilla+300+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+creamer&rcode=RZK388
+
+- name: Vital Proteins Collagen Creamer, Coconut, 300 g
+  badge: Coconut creamer variant
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-creamer-coconut-300-g.jpg
+  meta:
+    - 300 g tub (about 30 servings at 10 g)
+    - 10 g collagen plus coconut milk powder per scoop
+    - Unsweetened coconut flavour
+  tip: "The unsweetened variant, for people who already sweeten their coffee."
+  note: "Same 10 g collagen dose as the vanilla; choose on flavour, not nutrition."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+creamer+coconut+300+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+creamer+coconut+300+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+creamer+coconut&rcode=RZK388
+
+- name: Vital Proteins Bone Broth Collagen, Chicken, 454 g
+  badge: Broth plus collagen
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-bone-broth-collagen-chicken-454-g.jpg
+  meta:
+    - 454 g tub (about 30 servings at 15 g)
+    - Chicken bone broth powder blended with collagen
+    - Savory, mixes into hot water or soup
+  tip: "The savory option for people who do not want collagen in coffee."
+  note: "Bone broth collagen is not a meaningful source of glucosamine or chondroitin despite the joint marketing."
+  url: https://www.amazon.com/s?k=vital+proteins+bone+broth+collagen+chicken+454+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+bone+broth+collagen+chicken+454+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+bone+broth+collagen&rcode=RZK388
+
+- name: Vital Proteins Matcha Collagen, 297 g
+  badge: Collagen plus matcha
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-matcha-collagen-297-g.jpg
+  meta:
+    - 297 g tub (about 30 servings at 10 g)
+    - 10 g collagen plus ceremonial-grade matcha
+    - Whisk into hot water or milk
+  tip: "Combines a caffeine habit with a collagen habit in one scoop."
+  note: "Half the collagen dose of the plain tub at a higher price; the matcha is the premium, not the protein."
+  url: https://www.amazon.com/s?k=vital+proteins+matcha+collagen+297+g&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+matcha+collagen+297+g&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+matcha+collagen&rcode=RZK388
+
+- name: Vital Proteins Collagen Water, Lemon Slice, 8 Pack
+  badge: Ready-to-drink collagen
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-water-lemon-slice-8-pack.jpg
+  meta:
+    - 8 bottles of 16.9 fl oz
+    - 10 g collagen peptides per bottle
+    - No mixing, ready to drink
+  tip: "The convenience format for people who will not scoop powder."
+  note: "Costs several times the powder per gram of collagen; buy it only if portability is the deciding factor."
+  url: https://www.amazon.com/s?k=vital+proteins+collagen+water+lemon+8+pack&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=vital+proteins+collagen+water+lemon+8+pack&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=vital+proteins+collagen+water&rcode=RZK388

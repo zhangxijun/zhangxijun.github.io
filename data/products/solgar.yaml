@@ -1,0 +1,258 @@
+# Solgar brand page product cards (English).
+# Rendered by {{< product-grid data="solgar" item="N" >}}
+# Product images: /images/brands/solgar/<slugified-name>.jpg
+# Retailer buttons use exact-name search links; verify before swapping to /dp/ or /pr/.
+- name: Solgar Chelated Magnesium, 250 Tablets
+  badge: The 1947-line favourite
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-chelated-magnesium-250-tablets.jpg
+  meta:
+    - 250 tablets (about 62 servings at 4 tablets)
+    - 400 mg elemental magnesium as glycinate chelate per 4 tablets
+    - Albion chelated mineral
+  tip: "Four tablets for a full 400 mg, which is why the 250-count bottle still only lasts two months."
+  note: "One of the few chelated magnesium tablets rather than capsules, so it suits people who prefer tablets."
+  url: https://www.amazon.com/s?k=solgar+chelated+magnesium+250+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+chelated+magnesium+250+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+chelated+magnesium&rcode=RZK388
+
+- name: Solgar Gentle Iron (Iron Bisglycinate), 180 Vegetable Capsules
+  badge: Iron without the constipation
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-gentle-iron-iron-bisglycinate-180-vegetable-capsules.jpg
+  meta:
+    - 180 vegetable capsules (180 servings)
+    - 25 mg elemental iron as bisglycinate chelate
+    - Vegetarian capsule, no gelatin
+  tip: "The product that made Solgar famous outside the US; bisglycinate is the gentle iron form."
+  note: "25 mg is a maintenance dose; confirmed deficiency usually needs more, so test before assuming."
+  url: https://www.amazon.com/s?k=solgar+gentle+iron+180+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+gentle+iron+180+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+gentle+iron&rcode=RZK388
+
+- name: Solgar Zinc Picolinate 22 mg, 100 Vegetable Capsules
+  badge: Mid-dose zinc
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-zinc-picolinate-22-mg-100-vegetable-capsules.jpg
+  meta:
+    - 100 vegetable capsules (100 servings)
+    - 22 mg zinc as zinc picolinate
+    - Once daily with food
+  tip: "22 mg is double the RDA without going far over, which makes it easier to take long term than a 50 mg capsule."
+  note: "Still enough to interfere with copper over months; take a break or pair with a copper source."
+  url: https://www.amazon.com/s?k=solgar+zinc+picolinate+22+mg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+zinc+picolinate+22+mg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+zinc+picolinate+22&rcode=RZK388
+
+- name: Solgar Chromium Picolinate 500 mcg, 100 Vegetable Capsules
+  badge: Blood sugar support
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-chromium-picolinate-500-mcg-100-vegetable-capsules.jpg
+  meta:
+    - 100 vegetable capsules (100 servings)
+    - 500 mcg chromium as picolinate
+    - Once daily
+  tip: "500 mcg is well above the 35 mcg RDA, the level used in most glucose studies."
+  note: "Evidence for chromium on blood sugar is inconsistent; it is not a substitute for diet changes."
+  url: https://www.amazon.com/s?k=solgar+chromium+picolinate+500+mcg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+chromium+picolinate+500+mcg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+chromium+picolinate&rcode=RZK388
+
+- name: Solgar Calcium Citrate with Vitamin D3, 240 Tablets
+  badge: Citrate form, no stomach acid needed
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-calcium-citrate-with-vitamin-d3-240-tablets.jpg
+  meta:
+    - 240 tablets (about 60 servings at 4 tablets)
+    - 1,000 mg calcium citrate plus 400 IU vitamin D3 per 4 tablets
+    - Citrate absorbs without stomach acid
+  tip: "Citrate is the right form for people on acid reducers, unlike calcium carbonate."
+  note: "Four tablets for 1,000 mg is heavy; split the dose across meals for better absorption."
+  url: https://www.amazon.com/s?k=solgar+calcium+citrate+with+vitamin+d3+240+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+calcium+citrate+with+vitamin+d3+240+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+calcium+citrate+vitamin+d3&rcode=RZK388
+
+- name: Solgar Vitamin D3 1,000 IU, 250 Vegetable Capsules
+  badge: Small daily D3
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-vitamin-d3-1000-iu-250-vegetable-capsules.jpg
+  meta:
+    - 250 vegetable capsules (250 servings)
+    - 1,000 IU vitamin D3 (cholecalciferol) per capsule
+    - Vegetarian capsule
+  tip: "A low, cheap daily dose you can stack without overshooting in summer."
+  note: "1,000 IU is below what most deficiency protocols use; buy the 5,000 IU size if you are correcting a low result."
+  url: https://www.amazon.com/s?k=solgar+vitamin+d3+1000+iu+250+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+vitamin+d3+1000+iu+250+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+vitamin+d3+1000&rcode=RZK388
+
+- name: Solgar Vitamin B12 Methylcobalamin 1,000 mcg, 60 Nuggets
+  badge: Sublingual B12
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-vitamin-b12-methylcobalamin-1000-mcg-60-nuggets.jpg
+  meta:
+    - 60 chewable nuggets (60 servings)
+    - 1,000 mcg methylcobalamin per nugget
+    - Dissolve under the tongue
+  tip: "The methyl form plus sublingual delivery is the standard combo for people on metformin or PPIs."
+  note: "60 nuggets is only two months; the 250-count size is much better value per dose."
+  url: https://www.amazon.com/s?k=solgar+vitamin+b12+methylcobalamin+1000+mcg+60+nuggets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+vitamin+b12+methylcobalamin+1000+mcg+60+nuggets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+b12+methylcobalamin&rcode=RZK388
+
+- name: Solgar Folate Metafolin 400 mcg, 100 Tablets
+  badge: Active folate
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-folate-metafolin-400-mcg-100-tablets.jpg
+  meta:
+    - 100 tablets (100 servings)
+    - 400 mcg Metafolin (L-methylfolate)
+    - Not folic acid
+  tip: "Metafolin is the already-converted folate, useful for people who cannot process folic acid."
+  note: "400 mcg is a maintenance dose; prenatal protocols usually need 600 to 800 mcg."
+  url: https://www.amazon.com/s?k=solgar+folate+metafolin+400+mcg+100+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+folate+metafolin+400+mcg+100+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+folate+metafolin&rcode=RZK388
+
+- name: Solgar Ester-C Plus 500 mg, 100 Vegetable Capsules
+  badge: Buffered vitamin C
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-ester-c-plus-500-mg-100-vegetable-capsules.jpg
+  meta:
+    - 100 vegetable capsules (100 servings)
+    - 500 mg Ester-C (calcium ascorbate) plus bioflavonoids
+    - Buffered, non-acidic
+  tip: "Ester-C is gentler on an empty stomach than plain ascorbic acid."
+  note: "The buffering and retention claims are modest; a plain 500 mg ascorbate costs far less."
+  url: https://www.amazon.com/s?k=solgar+ester+c+plus+500+mg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+ester+c+plus+500+mg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+ester+c+plus&rcode=RZK388
+
+- name: Solgar Biotin 5,000 mcg, 100 Vegetable Capsules
+  badge: High-dose biotin
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-biotin-5000-mcg-100-vegetable-capsules.jpg
+  meta:
+    - 100 vegetable capsules (100 servings)
+    - 5,000 mcg biotin per capsule
+    - Once daily
+  tip: "High-dose biotin is the common hair and nail dose, but it can skew thyroid lab tests."
+  note: "Stop biotin at least two days before any thyroid blood test, or the results will read falsely low."
+  url: https://www.amazon.com/s?k=solgar+biotin+5000+mcg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+biotin+5000+mcg+100+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+biotin+5000&rcode=RZK388
+
+- name: Solgar VM-75 Multivitamin, 90 Tablets
+  badge: The original Solgar multi
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-vm-75-multivitamin-90-tablets.jpg
+  meta:
+    - 90 tablets (90 servings, one daily)
+    - Full B-complex at high potency plus vitamins A, C, D, E
+    - Includes minerals and herbal base
+  tip: "VM-75 has been in the catalog for decades, which is unusual longevity for a multivitamin."
+  note: "One tablet a day cannot fit a full mineral load, so calcium and magnesium are minimal."
+  url: https://www.amazon.com/s?k=solgar+vm-75+multivitamin+90+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+vm-75+multivitamin+90+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+vm-75&rcode=RZK388
+
+- name: Solgar Advanced Antioxidant Formula, 120 Vegetable Capsules
+  badge: Broad antioxidant blend
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-advanced-antioxidant-formula-120-vegetable-capsules.jpg
+  meta:
+    - 120 vegetable capsules (60 servings at 2 capsules)
+    - Vitamins C and E, selenium, zinc, taurine and plant extracts
+    - Two capsules daily
+  tip: "A kitchen-sink antioxidant formula rather than a single-ingredient product."
+  note: "Broad antioxidant blends have weak outcome evidence; single ingredients at known doses are easier to evaluate."
+  url: https://www.amazon.com/s?k=solgar+advanced+antioxidant+formula+120+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+advanced+antioxidant+formula+120+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+advanced+antioxidant&rcode=RZK388
+
+- name: Solgar Omega-3 Fish Oil Concentrate, 100 Softgels
+  badge: Basic fish oil
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-omega-3-fish-oil-concentrate-100-softgels.jpg
+  meta:
+    - 100 softgels (50 servings at 2 softgels)
+    - 300 mg EPA and 200 mg DHA per 2 softgels
+    - Molecularly distilled
+  tip: "A modest 500 mg omega-3 per serving; concentrated brands deliver nearly double per softgel."
+  note: "Solgar is not an omega-3 specialist; compare per milligram against Nordic Naturals or Sports Research before buying."
+  url: https://www.amazon.com/s?k=solgar+omega-3+fish+oil+concentrate+100+softgels&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+omega-3+fish+oil+concentrate+100+softgels&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+omega-3+fish+oil+concentrate&rcode=RZK388
+
+- name: Solgar L-Lysine 1,000 mg, 250 Tablets
+  badge: Amino acid staple
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-l-lysine-1000-mg-250-tablets.jpg
+  meta:
+    - 250 tablets (250 servings)
+    - 1,000 mg free-form L-lysine per tablet
+    - Once daily on an empty stomach
+  tip: "Lysine is the amino acid most often taken for cold sores."
+  note: "The evidence is for reducing outbreak frequency, not treating an active sore; 1,000 mg three times daily is the usual trial dose."
+  url: https://www.amazon.com/s?k=solgar+l-lysine+1000+mg+250+tablets&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+l-lysine+1000+mg+250+tablets&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+l-lysine+1000&rcode=RZK388
+
+- name: Solgar CoQ10 100 mg, 60 Vegetable Capsules
+  badge: Base CoQ10 dose
+  retailer: Amazon
+  image: /images/brands/solgar/solgar-coq10-100-mg-60-vegetable-capsules.jpg
+  meta:
+    - 60 vegetable capsules (60 servings)
+    - 100 mg ubiquinone per capsule
+    - Vegetarian capsule
+  tip: "100 mg is the common starting dose; statin users often take 100 to 200 mg."
+  note: "Ubiquinone needs fat to absorb, so take it with a meal; ubiquinol is the pre-converted form if you are over 60."
+  url: https://www.amazon.com/s?k=solgar+coq10+100+mg+60+vegetable+capsules&i=hpc&tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/s?k=solgar+coq10+100+mg+60+vegetable+capsules&i=hpc&tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/search?kw=solgar+coq10+100+mg&rcode=RZK388

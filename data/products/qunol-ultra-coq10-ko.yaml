@@ -1,0 +1,18 @@
+# 단일 제품 카드: Qunol Ultra CoQ10 (한국어판)
+- name: Qunol 울트라 CoQ10, 100 mg, 3배 흡수, 소프트젤 120정
+  badge: 3배 흡수 포뮬러
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ultra-coq10-100-mg-120-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 정당 CoQ10 100 mg, 하루 1정
+    - 120정 = 120회분, 약 4개월
+    - 물과 기름에 모두 녹는 유비퀴논 형태, 비타민 E 68 mg 함유
+    - Amazon 약 \$30, 정당 약 \$0.25
+  tip: "스타틴을 먹는 사람이 가장 먼저 집는 CoQ10. 하루 1정 100 mg, 물과 기름에 모두 분산되는 처방."
+  note: "정당 합성 비타민 E 68 mg과 폴리소르베이트 80이 들어 있다. 흡수의 비결이자 '클린 라벨'이 아닌 이유다."
+  url: 'https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20'

@@ -1,0 +1,19 @@
+# 单品卡片：Qunol Ultra CoQ10（中文版）
+# 图片路径指向品牌目录，等用户上传后再替换为实际文件。
+- name: Qunol 超效辅酶 Q10（Ultra CoQ10），100 毫克，3 倍吸收，120 粒软胶囊
+  badge: 3 倍吸收配方
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ultra-coq10-100-mg-120-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 每粒 100 毫克辅酶 Q10，每天一粒
+    - 120 粒 = 120 份，约 4 个月
+    - 水脂双溶的泛醌形态，另含 68 毫克维生素 E
+    - Amazon 约 \$30 一瓶，折合每粒约 \$0.25
+  tip: "服用他汀后想补 Q10 的人最常买的一瓶：每天一粒 100 毫克，配方做成水、油都能分散。"
+  note: "每粒含 68 毫克合成维生素 E 和聚山梨酯 80，这正是它吸收好的原因，也是它不算“干净配方”的原因。"
+  url: 'https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20'

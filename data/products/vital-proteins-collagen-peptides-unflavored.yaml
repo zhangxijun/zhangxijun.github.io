@@ -1,0 +1,18 @@
+# Single-product data for the Vital Proteins Collagen Peptides review.
+- name: Vital Proteins Collagen Peptides, Unflavored, 9.33 oz (265 g), 13 Servings
+  badge: 20 g collagen per serving
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-9-33oz.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 20 g hydrolyzed bovine collagen per serving
+    - 9.33 oz = 13 servings, under two weeks
+    - Types I and III, grass-fed pasture-raised hides
+    - About $18.65, roughly $1.43 per serving
+  tip: "The starter tub: the same 20 g scoop as the big canister, sized for someone who wants to try collagen before committing."
+  note: "Thirteen servings disappears in under two weeks at one scoop a day, which is why the 20 oz size exists."
+  url: 'https://www.amazon.com/dp/B09RQBHRCT?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RQBHRCT?tag=ibetterlife-20'

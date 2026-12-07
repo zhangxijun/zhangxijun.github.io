@@ -1,0 +1,18 @@
+# Single-product data for the Nutricost Creatine Monohydrate review.
+- name: Nutricost Creatine Monohydrate, Micronized Powder, Unflavored, 500 g
+  badge: 100 servings for $17
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-creatine-monohydrate-micronized-500g.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 5 g creatine monohydrate per scoop
+    - 500 g (17.9 oz) = 100 servings, about 3 months
+    - One ingredient, nothing else in the tub
+    - About $16.60, roughly $0.17 per serving
+  tip: "The tub that makes premium creatine hard to defend: the same molecule, a hundred doses, seventeen dollars."
+  note: "A 5 g scoop and a chalky powder — no flavoring, no scoop leveler, no third-party sport certification on the label."
+  url: 'https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# 단일 제품 카드: Nutricost Creatine Monohydrate (한국어판)
+- name: Nutricost 크레아틴 모노하이드레이트, 마이크로나이즈드 파우더, 무향, 500 g
+  badge: 17달러에 100회분
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-creatine-monohydrate-micronized-500g.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 스쿱당 크레아틴 모노하이드레이트 5 g
+    - 500 g = 100회분, 약 3개월
+    - 원료 한 가지, 통에 다른 것은 없음
+    - 약 \$16.60, 1회분 약 \$0.17
+  tip: "프리미엄 크레아틴을 변호하기 어렵게 만드는 통. 같은 분자, 100회분, 17달러."
+  note: "5 g 스쿱에 가루. 향료 없음, 깎는 도구 없음, 라벨에 NSF 스포츠 인증도 없음."
+  url: 'https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20'

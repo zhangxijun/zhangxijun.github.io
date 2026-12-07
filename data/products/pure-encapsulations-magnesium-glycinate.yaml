@@ -1,0 +1,18 @@
+# Single-product data for the Pure Encapsulations Magnesium (Glycinate) review.
+- name: Pure Encapsulations Magnesium (Glycinate), 90 Capsules, 120 mg per Capsule
+  badge: 120 mg per capsule
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-magnesium-glycinate-90-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 120 mg elemental magnesium per capsule
+    - 90 capsules (90 servings at one, 30 at three)
+    - Magnesium glycinate only, cellulose capsule
+    - About $27, roughly $0.30 per capsule
+  tip: "The bottle people with sensitive stomachs land on: one mineral, no fillers, and a form that does not pull water into the gut."
+  note: "The 120 mg dose means most adults take three capsules for a full day's magnesium, which turns a 90-count bottle into a one-month supply."
+  url: 'https://www.amazon.com/dp/B07P5K7DQP?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07P5K7DQP?tag=ibetterlife-20'

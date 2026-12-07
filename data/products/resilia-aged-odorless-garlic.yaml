@@ -1,0 +1,18 @@
+# Single-product data for the Resilia Aged Odorless Garlic review.
+- name: Resilia Aged Odorless Garlic, 600 mg, with CoQ10 Ubiquinol and Vitamin K2, 60 Softgels
+  badge: Garlic + CoQ10 + K2
+  retailer: Amazon
+  image: /images/brands/resilia/resilia-aged-odorless-garlic-600mg-60-softgels.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 2 softgels = 600 mg aged garlic extract, 50 mg ubiquinol, 180 mcg K2
+    - 60 softgels = 30 servings, one month
+    - Aged 20–24 months, standardized for S-allyl cysteine
+    - $29.99, about $1.00 per serving
+  tip: "The one-bottle answer for someone who already wanted aged garlic, ubiquinol and K2 and does not want three bottles on the counter."
+  note: "If you only wanted garlic, this is an expensive way to buy it — and the 180 mcg of K2 is a dose you did not choose."
+  url: 'https://www.amazon.com/dp/B0GWRZSRH7?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0GWRZSRH7?tag=ibetterlife-20'

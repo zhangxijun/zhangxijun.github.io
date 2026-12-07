@@ -1,0 +1,18 @@
+# 单品卡片：Pure Encapsulations 甘氨酸镁（中文版）
+- name: Pure Encapsulations 甘氨酸镁（Magnesium Glycinate），90 粒胶囊，每粒 120 毫克
+  badge: 每粒 120 毫克
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-magnesium-glycinate-90-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 每粒含 120 毫克元素镁
+    - 90 粒（每天 1 粒吃 90 天，每天 3 粒只够 30 天）
+    - 只用甘氨酸镁，纤维素胶囊
+    - 约 $27，折合每粒约 $0.30
+  tip: "肠胃敏感的人最终会选的一瓶：只有一种矿物质、没有填充物，而且这种形态不会把水拉进肠道。"
+  note: "每粒只有 120 毫克，多数成年人要吃到 3 粒才够一天的量，于是 90 粒装实际只够一个月。"
+  url: 'https://www.amazon.com/dp/B07P5K7DQP?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07P5K7DQP?tag=ibetterlife-20'

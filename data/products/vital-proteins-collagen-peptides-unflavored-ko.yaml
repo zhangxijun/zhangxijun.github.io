@@ -1,0 +1,18 @@
+# 단일 제품 카드: Vital Proteins Collagen Peptides (한국어판)
+- name: Vital Proteins 콜라겐 펩타이드, 무향, 9.33 oz(265 g), 13회분
+  badge: 1회분 콜라겐 20 g
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-9-33oz.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 1회분 가수분해 소 콜라겐 20 g
+    - 9.33 oz = 13회분, 2주가 채 안 됨
+    - 타입 I과 III, 초지 방목 소의 껍질
+    - 약 \$18.65, 1회분 약 \$1.43
+  tip: "맛보기 통. 큰 통과 같은 20 g 스쿱을, 꾸준히 먹을 수 있는지 먼저 확인하려는 사람용."
+  note: "하루 1스쿱이면 13회분은 2주도 안 간다. 20 oz 큰 통이 존재하는 이유다."
+  url: 'https://www.amazon.com/dp/B09RQBHRCT?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RQBHRCT?tag=ibetterlife-20'

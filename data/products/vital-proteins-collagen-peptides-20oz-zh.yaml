@@ -1,0 +1,20 @@
+# 单品卡片：Vital Proteins 胶原蛋白肽 20 盎司（中文版）
+- name: Vital Proteins 胶原蛋白肽，原味，20 盎司（567 克）
+  badge: 每份 20 克胶原蛋白
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-20oz.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 每份 20 克水解牛源胶原蛋白
+    - 20 盎司（567 克），约 27 到 28 份
+    - 现行标签额外添加 90 毫克维生素 C 和 120 毫克透明质酸
+    - 约 $43，折合每份约 $1.55
+  tip: "确认自己每天都会吃之后该买的规格——不是每克最便宜，但能吃得完。"
+  note: "27 份仍不到一个月，而且按每克算并不比 9.33 盎司的小罐便宜。"
+  url: 'https://www.amazon.com/dp/B00K6JUG4K?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00K6JUG4K?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/vital-proteins-collagen-peptides-unflavored-20-oz-567-g/71356?rcode=RZK388'

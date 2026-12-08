@@ -1,0 +1,20 @@
+# Single-product data for the Vital Proteins Collagen Peptides 20 oz review.
+- name: Vital Proteins Collagen Peptides, Unflavored, 20 oz (567 g)
+  badge: 20 g collagen per serving
+  retailer: Amazon
+  image: /images/brands/vital-proteins/vital-proteins-collagen-peptides-unflavored-20oz.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 20 g hydrolyzed bovine collagen per serving
+    - 20 oz (567 g), about 27 to 28 servings
+    - Current label adds 90 mg vitamin C and 120 mg hyaluronic acid
+    - About $43, roughly $1.55 per serving
+  tip: "The size to buy once you know you will use collagen daily — not the cheapest per gram, but the one you will finish."
+  note: "Twenty-seven servings is still under a month, and per gram it is no cheaper than the 9.33 oz starter tub."
+  url: 'https://www.amazon.com/dp/B00K6JUG4K?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00K6JUG4K?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/vital-proteins-collagen-peptides-unflavored-20-oz-567-g/71356?rcode=RZK388'

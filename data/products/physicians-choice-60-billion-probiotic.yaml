@@ -1,0 +1,20 @@
+# Single-product data for the Physician's Choice 60 Billion Probiotic review.
+- name: Physician's Choice Probiotics 60 Billion CFU, 10 Strains, 30 Capsules
+  badge: 60 billion CFU at expiry
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-60-billion-probiotic-30-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 60 billion CFU across 10 strains
+    - 150 mg organic prebiotic blend in the same capsule
+    - 30 delayed-release veggie capsules (30 days)
+    - About $24.97, roughly $0.83 per day
+  tip: "One capsule, ten strains, shelf-stable, under a dollar a day — the probiotic that gets the basics right."
+  note: "One total CFU number instead of a per-strain breakdown; if you need a specific strain at a studied dose, buy that strain alone."
+  url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-60-billion-probiotic-30-capsules/114972?rcode=RZK388'

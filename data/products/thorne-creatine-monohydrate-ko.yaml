@@ -1,0 +1,20 @@
+# 단일 제품 카드: Thorne 크레아틴 (한국어판)
+- name: Thorne 크레아틴, 마이크로나이즈드 크레아틴 모노하이드레이트, 무향, 16 oz(454 g), 90회분
+  badge: NSF Certified for Sport
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-creatine-16-oz-454-g.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 스쿱당 마이크로나이즈드 크레아틴 모노하이드레이트 5 g
+    - 90회분, 하루 5 g이면 약 3개월
+    - NSF Certified for Sport, 금지 물질 검사 완료
+    - 약 $44, 1회분 약 $0.49
+  tip: "도핑 검사가 있는 선수를 위한 통. 같은 5 g 모노하이드레이트에 값싼 통에는 없는 인증이 붙는다."
+  note: "g당 가격은 Nutricost의 3배. 분자는 완전히 같다."
+  url: 'https://www.amazon.com/dp/B07978VPPH?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07978VPPH?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/thorne-creatine-16-oz-450-g/70006?rcode=RZK388'

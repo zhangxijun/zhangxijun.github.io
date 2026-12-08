@@ -1,0 +1,18 @@
+# Single-product data for the WEEM Hair Skin and Nails Gummies review.
+- name: WEEM Hair Skin and Nails Gummies, 60 Gummies (30 Servings)
+  badge: 5,000 mcg biotin per serving
+  retailer: Amazon
+  image: /images/brands/weem/weem-hair-skin-nails-gummies-60-count.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 2 raspberry gummies a day, 30 servings
+    - 5,000 mcg biotin plus vitamins A, C, D, E, B6, B12, zinc and iodine
+    - 3 g added sugar and 20 calories per serving
+    - About $34.95, roughly $1.17 per day
+  tip: "A vegan gummy multivitamin wearing a hair-supplement label — useful if you will not swallow pills."
+  note: "No collagen or keratin in the formula, and 5,000 mcg of biotin is far more than correcting a deficiency requires."
+  url: 'https://www.amazon.com/dp/B08FGZSW8L?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08FGZSW8L?tag=ibetterlife-20'

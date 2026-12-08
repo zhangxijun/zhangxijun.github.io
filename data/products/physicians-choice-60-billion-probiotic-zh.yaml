@@ -1,0 +1,20 @@
+# 单品卡片：Physician's Choice 600 亿益生菌（中文版）
+- name: Physician's Choice 益生菌 600 亿 CFU，10 种菌株，30 粒
+  badge: 有效期保证 600 亿 CFU
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-60-billion-probiotic-30-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 每粒 600 亿 CFU，含 10 种菌株
+    - 同一粒胶囊里含 150 毫克有机益生元
+    - 30 粒缓释植物胶囊（30 天量）
+    - 约 $24.97，折合每天约 $0.83
+  tip: "一天一粒、十种菌株、无需冷藏，每天不到一美元——基础项全都做对的那款益生菌。"
+  note: "只标总菌数，没有分菌株剂量；如果你需要某个特定菌株的临床剂量，应该单独买那个菌株。"
+  url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-60-billion-probiotic-30-capsules/114972?rcode=RZK388'

@@ -1,0 +1,20 @@
+# 단일 제품 카드: Physician's Choice 600억 프로바이오틱스 (한국어판)
+- name: Physician's Choice 프로바이오틱스 600억 CFU, 10균주, 30캡슐
+  badge: 유통기한까지 600억 CFU 보장
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-60-billion-probiotic-30-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 캡슐 1정에 600억 CFU, 10균주
+    - 같은 캡슐에 유기농 프리바이오틱스 150 mg
+    - 지연 방출 베지 캡슐 30정(30일분)
+    - 약 $24.97, 하루 약 $0.83
+  tip: "하루 한 알, 10균주, 냉장 불필요, 하루 1달러 미만. 기본을 제대로 갖춘 프로바이오틱스."
+  note: "표시는 총 CFU뿐이고 균주별 함량은 공개하지 않는다. 특정 균주를 연구 용량으로 원한다면 그 균주만 따로 사는 게 맞다."
+  url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B079H53D2B?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-60-billion-probiotic-30-capsules/114972?rcode=RZK388'

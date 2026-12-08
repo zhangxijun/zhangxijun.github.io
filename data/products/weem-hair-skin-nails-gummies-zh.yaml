@@ -1,0 +1,18 @@
+# 单品卡片：WEEM 头发皮肤指甲软糖（中文版）
+- name: WEEM 头发皮肤指甲软糖，60 粒（30 份）
+  badge: 每份 5000 微克生物素
+  retailer: Amazon
+  image: /images/brands/weem/weem-hair-skin-nails-gummies-60-count.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 每天 2 粒覆盆子味软糖，30 份
+    - 5000 微克生物素，另含维生素 A、C、D、E、B6、B12、锌和碘
+    - 每份 3 克添加糖，20 大卡
+    - 约 $34.95，折合每天约 $1.17
+  tip: "披着护发外衣的纯素复合维生素软糖——给吞不下胶囊的人准备的。"
+  note: "配方里没有胶原蛋白也没有角蛋白，而 5000 微克生物素远超纠正缺乏所需的量。"
+  url: 'https://www.amazon.com/dp/B08FGZSW8L?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08FGZSW8L?tag=ibetterlife-20'

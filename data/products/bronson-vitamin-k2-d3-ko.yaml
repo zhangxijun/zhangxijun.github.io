@@ -1,0 +1,17 @@
+# 단일 제품 카드: Bronson 비타민 K2 + D3 (한국어판)
+- name: Bronson 비타민 K2(MK-7) + D3, D3 5,000 IU / K2 90 mcg, 60캡슐
+  badge: D3 + K2, 하루 17센트
+  retailer: Amazon
+  image: /images/brands/bronson/bronson-vitamin-k2-d3-5000-iu-60-capsules.jpg
+  stars: 4
+  meta:
+    - 캡슐당 비타민 D3 5,000 IU(125 mcg)
+    - 비타민 K2 90 mcg(MK-7)
+    - 60캡슐, 하루 한 알로 두 달
+    - 약 $9.97, 하루 약 $0.17
+  tip: "믿을 만한 선에서 가장 싼 D3 + K2 캡슐. 시험 용량인 MK-7 90 mcg을 10달러 미만으로 두 달분."
+  note: "5,000 IU는 부족을 메우는 교정 용량이며 기본값이 아니다. 와파린 복용자에게 K2는 금기다. 사진은 360정 병이며, 이 링크의 상품은 60캡슐 용량이다."
+  url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'

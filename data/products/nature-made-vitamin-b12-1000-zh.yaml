@@ -1,0 +1,17 @@
+# 单品卡片：Nature Made 维生素 B12 1000 微克（中文版）
+- name: Nature Made 维生素 B12，1000 微克，150 粒软胶囊
+  badge: 150 天用量
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-b12-1000-mcg-150-softgels.jpg
+  stars: 4
+  meta:
+    - 每粒软胶囊 1000 微克氰钴胺
+    - 150 粒软胶囊，150 天用量
+    - USP 认证、无麸质
+    - 约 $17.49，折合每天约 $0.12
+  tip: "USP 认证品牌的软胶囊 B12，150 天用量——每天比片剂贵一点，但更容易吞。"
+  note: "是氰钴胺，不是甲钴胺；如果你并不缺乏，它不会改善疲劳。"
+  url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'

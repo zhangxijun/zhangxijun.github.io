@@ -1,0 +1,18 @@
+# Single-product data for the Nature's Bounty Vitamin B12 1000 mcg review.
+- name: Nature's Bounty Vitamin B12, 1,000 mcg, 200 Tablets
+  badge: 5 cents a day
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-vitamin-b12-1000-mcg-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 1,000 mcg cyanocobalamin per tablet
+    - 200 tablets, over six months
+    - Vegetarian-friendly, gluten-free
+    - About $10, roughly $0.05 per day
+  tip: "The cheap, standard B12: a megadose of cyanocobalamin for anyone who needs to top up, especially vegans."
+  note: "Cyanocobalamin is not the methyl form some people prefer, and B12 only helps if you are low or absorbing poorly."
+  url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'

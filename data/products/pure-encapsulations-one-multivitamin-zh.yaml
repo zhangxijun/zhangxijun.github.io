@@ -1,0 +1,17 @@
+# 单品卡片：Pure Encapsulations O.N.E. 复合维生素（中文版）
+- name: Pure Encapsulations O.N.E. 复合维生素，60 粒
+  badge: 每日一粒，活性形态
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-one-multivitamin-60-capsules.jpg
+  stars: 4
+  meta:
+    - 每天一粒，60 天用量
+    - Metafolin L-5-MTHF、CoQ10、叶黄素与 ALA
+    - 低敏、非转基因、无麸质
+    - 约 $43.40，折合每天约 $0.72
+  tip: "像临床配方一样搭出来的每日一粒：活性叶酸、CoQ10 和叶黄素，没有填充物。"
+  note: "每天 0.72 美元，是药店复合维生素的好几倍，而且一粒装不下钙和镁。"
+  url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'

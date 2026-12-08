@@ -1,0 +1,18 @@
+# 单品卡片：Triquetra L-甲基叶酸 15 mg + 甲基 B12（中文版）
+- name: Triquetra L-甲基叶酸 15 mg 含甲基 B12 辅因子，60 粒
+  badge: 15 mg 活性叶酸
+  retailer: Amazon
+  image: /images/brands/triquetra-health/triquetra-l-methylfolate-15-mg-methyl-b12-60-capsules.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 每粒 15 mg L-5-MTHF（活性叶酸）
+    - 甲基钴胺素 B12，作为甲基化辅因子
+    - 60 粒，60 份
+    - 约 $21.97，折合每天约 $0.37
+  tip: "处方级的甲基叶酸加甲基 B12，直接在货架上出售，给无法转化叶酸的人用。"
+  note: "15 毫克远高于常规每日剂量，应在医生指导下使用，尤其是在服药或有癫痫史的情况下。"
+  url: 'https://www.amazon.com/dp/B0938NKV1G?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0938NKV1G?tag=ibetterlife-20'

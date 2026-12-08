@@ -1,0 +1,17 @@
+# 単品カード：OLLY 女性用マルチビタミン グミ（日本語版）
+- name: OLLY 女性用マルチビタミン グミ、ベリー味、130粒
+  badge: 1日2粒
+  retailer: Amazon
+  image: /images/brands/olly/olly-womens-multivitamin-gummies-130-count.jpg
+  stars: 4
+  meta:
+    - 1日2粒、65日分
+    - ビタミンA、C、D、E、ビタミンB群、ビオチン、葉酸
+    - グルテンフリー、合成着色料・香料なし
+    - 約 $13、1日あたり約 $0.20
+  tip: "ちゃんと飲みきれるベリー味のグミ。控えめな用量、1日2粒、最後まで続けられる形状。"
+  note: "グミは糖とゼラチンを含み、用量は錠剤タイプより低い。"
+  url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'

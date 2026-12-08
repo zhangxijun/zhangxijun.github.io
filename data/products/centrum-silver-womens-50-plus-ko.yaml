@@ -1,0 +1,18 @@
+# 단일 제품 카드: Centrum Silver 여성 50+ 멀티비타민 (한국어판)
+- name: Centrum Silver 여성 50+ 멀티비타민, 200정
+  badge: 하루 10센트
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-womens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 하루 한 정, 200일분
+    - 비타민 D3, B군, 칼슘, 아연, 항산화 성분
+    - 고령자의 기억과 인지를 내세움
+    - 약 $19, 하루 약 $0.10
+  tip: "50+ 여성용 멀티비타민의 기본값. 넓은 범위, 하루 한 정, 하루 최저 비용."
+  note: "용량은 중간이고 정이 크다. 기억 주장은 B6, B12, 아연에 기대며 제품 자체의 시험이 아니다."
+  url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'

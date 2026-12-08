@@ -1,0 +1,17 @@
+# 単品カード：Nature Made ビタミンB12 1000mcg（日本語版）
+- name: Nature Made ビタミンB12、1,000mcg、150ソフトジェル
+  badge: 150日分
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-b12-1000-mcg-150-softgels.jpg
+  stars: 4
+  meta:
+    - 1ソフトジェルあたり1,000mcgのシアノコバラミン
+    - 150ソフトジェル、150日分
+    - USP認証、グルテンフリー
+    - 約 $17.49、1日あたり約 $0.12
+  tip: "USP認証ブランドのB12ソフトジェル。150日分で、錠剤より1日あたり少し高いが飲みやすい。"
+  note: "シアノコバラミンでありメチルコバラミンではない。実際に不足していなければ疲労は改善しない。"
+  url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'

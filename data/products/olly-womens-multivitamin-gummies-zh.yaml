@@ -1,0 +1,17 @@
+# 单品卡片：OLLY 女性复合维生素软糖（中文版）
+- name: OLLY 女性复合维生素软糖，莓果味，130 粒
+  badge: 每天 2 粒
+  retailer: Amazon
+  image: /images/brands/olly/olly-womens-multivitamin-gummies-130-count.jpg
+  stars: 4
+  meta:
+    - 每天两粒，65 天用量
+    - 维生素 A、C、D、E、B 族，生物素与叶酸
+    - 无麸质，无合成色素与香精
+    - 约 $13，折合每天约 $0.20
+  tip: "真的会被吃完的莓果软糖：剂量克制、每天两粒，一种人们能坚持到最后的形态。"
+  note: "软糖带糖和明胶，剂量也低于药片型复合维生素。"
+  url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'

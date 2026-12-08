@@ -1,0 +1,17 @@
+# Single-product data for the OLLY Women's Multivitamin Gummies review.
+- name: OLLY Women's Multivitamin Gummies, Blissful Berry, 130 Count
+  badge: 2 gummies a day
+  retailer: Amazon
+  image: /images/brands/olly/olly-womens-multivitamin-gummies-130-count.jpg
+  stars: 4
+  meta:
+    - Two gummies a day, 65-day supply
+    - Vitamins A, C, D, E, B vitamins, biotin and folic acid
+    - Gluten-free, no synthetic colors or flavors
+    - About $13, roughly $0.20 per day
+  tip: "A berry gummy that gets taken: modest doses, two a day, and a format people actually finish."
+  note: "Gummies carry sugar and gelatin, and the doses are lower than a tablet multi."
+  url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'

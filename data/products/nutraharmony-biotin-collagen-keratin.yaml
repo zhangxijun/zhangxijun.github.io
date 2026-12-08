@@ -1,0 +1,18 @@
+# Single-product data for the NutraHarmony Biotin + Collagen + Keratin review.
+- name: NutraHarmony Biotin, Collagen, Keratin & Hyaluronic Acid, 25,000 mcg B Vitamins, 60 Capsules
+  badge: 25,000 mcg B-complex
+  retailer: Amazon
+  image: /images/brands/nutraharmony/nutraharmony-biotin-collagen-keratin-60-capsules.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 25,000 mcg of B vitamins (B1, B2, B3, B6, B7) per capsule, biotin not separately disclosed
+    - Collagen, keratin and hyaluronic acid
+    - 60 capsules, 60 servings
+    - About $27.99, roughly $0.47 per day
+  tip: "A kitchen-sink hair capsule: a high-dose B-complex plus collagen, keratin and hyaluronic acid in one pill."
+  note: "The 25,000 mcg is the combined B-vitamin total, not a biotin dose; the biotin amount is not listed separately, and the collagen and keratin amounts are undisclosed."
+  url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'

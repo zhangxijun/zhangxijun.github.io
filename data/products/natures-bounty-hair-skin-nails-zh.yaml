@@ -1,0 +1,17 @@
+# 单品卡片：Nature's Bounty 头发、皮肤与指甲（中文版）
+- name: Nature's Bounty 头发、皮肤与指甲加强版，150 粒软胶囊
+  badge: 5000 微克生物素
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-hair-skin-nails-extra-strength-150-softgels.jpg
+  stars: 4
+  meta:
+    - 5000 微克生物素，外加摩洛哥坚果油、透明质酸与维生素 A、C、E
+    - 150 粒软胶囊，每天三粒，50 份
+    - 无人工香料、无麸质
+    - 约 $11.66，折合每天约 $0.23
+  tip: "药妆店的美容复合配方：生物素、坚果油和透明质酸，每天三粒，每天约 $0.23。"
+  note: "每天三粒不算少，而且生物素只有在缺乏时才对头发有帮助。"
+  url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'

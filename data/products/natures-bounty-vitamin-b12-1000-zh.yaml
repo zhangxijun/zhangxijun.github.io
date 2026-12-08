@@ -1,0 +1,18 @@
+# 单品卡片：Nature's Bounty 维生素 B12 1000 mcg（中文版）
+- name: Nature's Bounty 维生素 B12，1,000 mcg，200 片
+  badge: 每天五分钱
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-vitamin-b12-1000-mcg-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 每片 1,000 mcg 氰钴胺
+    - 200 片，可用半年以上
+    - 适合素食者、无麸质
+    - 约 $10，折合每天约 $0.05
+  tip: "最便宜也最标准的 B12：大剂量氰钴胺，适合需要补充的人，尤其是纯素食者。"
+  note: "氰钴胺不是有人偏爱的甲基形式；而且只有在你确实偏低或吸收不良时，B12 才有用。"
+  url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'

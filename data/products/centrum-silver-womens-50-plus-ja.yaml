@@ -1,0 +1,18 @@
+# 単品カード：Centrum Silver 女性用50+ マルチビタミン（日本語版）
+- name: Centrum Silver 女性用50+ マルチビタミン、200錠
+  badge: 1日10セント
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-womens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 1日1錠、200日分
+    - ビタミンD3、B群、カルシウム、亜鉛、抗酸化成分
+    - 高齢者の記憶と認知を訴求
+    - 約 $19、1日あたり約 $0.10
+  tip: "50+ 女性用マルチビタミンの定番。広いカバー、1日1錠、1日コスト最小。"
+  note: "用量は中程度で錠剤は大きい。記憶の訴求は B6・B12・亜鉛に基づくもので、製品自体の試験ではない。"
+  url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'

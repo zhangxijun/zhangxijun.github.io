@@ -1,0 +1,17 @@
+# 단일 제품 카드: Thorne Basic Nutrients 2/Day 멀티비타민 (한국어판)
+- name: Thorne Basic Nutrients 2/Day 멀티비타민, 60캡슐
+  badge: NSF Certified for Sport
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-basic-nutrients-2-per-day-60-capsules.jpg
+  stars: 5
+  meta:
+    - 하루 두 알, 30일분
+    - 활성형 비타민 B군, 5-MTHF, 킬레이트 미네랄
+    - NSF Certified for Sport 및 NSF Contents Certified
+    - 약 $36, 하루 약 $1.20
+  tip: "도핑 검사를 받는 선수를 위한 멀티비타민. 활성형 영양소, 두 알의 간결한 용량, 실제로 의미 있는 인증."
+  note: "B6와 니아신아마이드 용량이 대부분의 필요보다 높고, 하루 1.20달러는 프리미엄 가격이다."
+  url: 'https://www.amazon.com/dp/B00FOTMGTU?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00FOTMGTU?tag=ibetterlife-20'

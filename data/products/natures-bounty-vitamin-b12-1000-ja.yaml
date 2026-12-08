@@ -1,0 +1,18 @@
+# 単品カード：Nature's Bounty ビタミンB12 1000 mcg（日本語版）
+- name: Nature's Bounty ビタミンB12、1,000 mcg、200錠
+  badge: 1日5セント
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-vitamin-b12-1000-mcg-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 1錠あたりシアノコバラミン1,000 mcg
+    - 200錠で半年以上
+    - ベジタリアン対応、グルテンフリー
+    - 約 $10、1日あたり約 $0.05
+  tip: "安くて標準的な B12。高用量のシアノコバラミンで、補充が必要な人、とくにヴィーガン向け。"
+  note: "シアノコバラミンはメチル型ではない。B12 は不足しているか吸収が悪いときにしか役立たない。"
+  url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'

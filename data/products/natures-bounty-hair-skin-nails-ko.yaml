@@ -1,0 +1,17 @@
+# 단일 제품 카드: Nature's Bounty 헤어·스킨·네일 (한국어판)
+- name: Nature's Bounty 헤어·스킨·네일 엑스트라 스트렝스, 150소프트젤
+  badge: 5,000mcg 비오틴
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-hair-skin-nails-extra-strength-150-softgels.jpg
+  stars: 4
+  meta:
+    - 비오틴 5,000mcg에 아르간 오일, 히알루론산, 비타민 A·C·E
+    - 150소프트젤, 하루 세 알, 50회분
+    - 인공 향료 없음, 글루텐 프리
+    - 약 $11.66, 하루 약 $0.23
+  tip: "드러그스토어 뷰티 멀티. 비오틴, 아르간, 히알루론산을 하루 세 알, 하루 약 $0.23에."
+  note: "하루 세 알은 부담스럽고, 비오틴은 결핍일 때만 모발에 도움이 된다."
+  url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'

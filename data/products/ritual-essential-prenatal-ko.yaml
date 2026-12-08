@@ -1,0 +1,18 @@
+# 단일 제품 카드: Ritual Essential 프리네이탈 (한국어판)
+- name: Ritual Essential 프리네이탈 멀티비타민, 시트러스, 비건 캡슐 60정
+  badge: 30일분
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-prenatal-60-capsules.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 비건 캡슐 하루 2정, 30일분
+    - 엽산, 콜린, 해조 DHA 350mg, 철분, D3와 K2
+    - 비GMO, 비건, 글루텐 프리, 합성 충전제 없음
+    - 약 $31.34, 하루 약 $1.04
+  tip: "해조 DHA와 콜린, 임상시험이라는 뒷받침을 갖춘 투명한 프리네이탈. 다만 칼슘이 없다."
+  note: "하루 2정에 약 1달러. 칼슘이 없고 철분 용량은 온건하다."
+  url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'

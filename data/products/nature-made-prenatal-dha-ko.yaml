@@ -1,0 +1,18 @@
+# 단일 제품 카드: Nature Made 임산부 종합비타민 + DHA (한국어판)
+- name: Nature Made 임산부 종합비타민, 200 mg DHA 함유, 110 소프트젤
+  badge: 한 알에 DHA까지
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 엽산과 200 mg DHA를 담은 임산부 종합비타민
+    - 소프트젤 110정, 하루 한 알로 110일분
+    - USP 인증, 글루텐 프리
+    - 약 $21.25, 하루 약 $0.19
+  tip: "가장 간단한 임산부용 보충제. 한 알로 표준 비타민과 DHA 200 mg을 채우고 하루 약 19센트."
+  note: "DHA는 임신 중 흔히 권장되는 300 mg보다 낮고 철분 용량도 적당한 수준이다. 사진 속 포장은 90 소프트젤이며, 이 링크의 상품은 110 소프트젤 용량이다."
+  url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'

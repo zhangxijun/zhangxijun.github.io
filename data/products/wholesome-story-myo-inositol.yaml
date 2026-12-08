@@ -1,0 +1,17 @@
+# Single-product data for the Wholesome Story Myo-Inositol review.
+- name: Wholesome Story Myo-Inositol & D-Chiro Inositol, 40:1 Ratio, 120 Capsules
+  badge: 40:1 inositol blend
+  retailer: Amazon
+  image: /images/brands/wholesome-story/wholesome-story-myo-inositol-120-capsules.jpg
+  stars: 4
+  meta:
+    - 2,000 mg myo-inositol + 50 mg D-chiro inositol per serving
+    - Four capsules a day, 30-day supply
+    - 40:1 ratio used in PCOS research
+    - About $25.95, roughly $0.87 per day
+  tip: "The inositol blend used in PCOS studies, at the studied 40:1 ratio — four capsules a day."
+  note: "Four capsules is a lot, the evidence is moderate, and it is not a fertility guarantee."
+  url: 'https://www.amazon.com/dp/B07HX2DMY8?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07HX2DMY8?tag=ibetterlife-20'

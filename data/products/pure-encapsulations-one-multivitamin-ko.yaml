@@ -1,0 +1,17 @@
+# 단일 제품 카드: Pure Encapsulations O.N.E. 멀티비타민 (한국어판)
+- name: Pure Encapsulations O.N.E. 멀티비타민, 60캡슐
+  badge: 하루 한 알, 활성형
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-one-multivitamin-60-capsules.jpg
+  stars: 4
+  meta:
+    - 하루 한 알, 60일분
+    - Metafolin L-5-MTHF, CoQ10, 루테인, ALA
+    - 저알레르기, 비유전자변형, 글루텐 프리
+    - 약 $43.40, 하루 약 $0.72
+  tip: "임상가의 처방처럼 구성한 하루 한 알. 활성형 엽산, CoQ10, 루테인이 들어 있고 충전제가 없다."
+  note: "하루 0.72달러는 드러그스토어 제품의 몇 배이며, 한 알로 칼슘과 마그네슘은 담지 못한다."
+  url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'

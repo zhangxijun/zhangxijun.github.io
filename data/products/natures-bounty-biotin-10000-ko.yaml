@@ -1,0 +1,18 @@
+# 단일 제품 카드: Nature's Bounty 비오틴 10,000 mcg (한국어판)
+- name: Nature's Bounty 비오틴, 10,000 mcg, 120정 속방성 소프트젤
+  badge: 10,000 mcg, 하루 7센트
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-biotin-10000-mcg-120-softgels.jpg
+  stars: 3
+  rating: 4.7
+  meta:
+    - 소프트젤당 비오틴 10,000 mcg
+    - 속방성 소프트젤 120정, 네 달분
+    - 비유전자변형, 글루텐 프리, 인공 향료 없음
+    - 약 $8.88, 하루 약 $0.07
+  tip: "비오틴을 고용량으로 먹는 가장 싼 방법. 결핍됐다면 유용하고, 아니라면 거의 마케팅이다."
+  note: "10,000 mcg은 갑상선과 트로포닌 검사에 간섭하며, 비오틴은 섭취가 부족할 때만 머리카락에 도움이 된다."
+  url: 'https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20'

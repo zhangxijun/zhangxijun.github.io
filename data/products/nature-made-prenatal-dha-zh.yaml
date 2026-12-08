@@ -1,0 +1,18 @@
+# 单品卡片：Nature Made 孕期复合维生素 + DHA（中文版）
+- name: Nature Made 孕期复合维生素，含 200 mg DHA，110 粒软胶囊
+  badge: 一粒软胶囊自带 DHA
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 孕期复合维生素，含叶酸与 200 mg DHA
+    - 110 粒软胶囊，每天一粒，110 天量
+    - USP 认证，无麸质
+    - 约 $21.25，折合每天约 $0.19
+  tip: "最省事的孕期方案：一粒软胶囊覆盖常规维生素，外加 200 mg DHA，每天约 19 美分。"
+  note: "DHA 低于孕期常被推荐的 300 mg，铁的剂量也只是中等。图片包装为 90 粒软胶囊，本文链接是 110 粒装。"
+  url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'

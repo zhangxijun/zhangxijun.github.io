@@ -1,0 +1,17 @@
+# 단일 제품 카드: Nature Made 비타민 B12 1000mcg (한국어판)
+- name: Nature Made 비타민 B12, 1,000mcg, 150소프트젤
+  badge: 150일분
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-b12-1000-mcg-150-softgels.jpg
+  stars: 4
+  meta:
+    - 소프트젤당 1,000mcg 시아노코발라민
+    - 150소프트젤, 150일분
+    - USP 인증, 글루텐 프리
+    - 약 $17.49, 하루 약 $0.12
+  tip: "USP 인증 브랜드의 B12 소프트젤. 150일분으로 정제보다 하루 조금 비싸지만 삼키기 쉽다."
+  note: "시아노코발라민이며 메틸코발라민이 아니다. 실제로 부족하지 않으면 피로를 고치지 않는다."
+  url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'

@@ -1,0 +1,17 @@
+# 単品カード：Nature's Bounty ヘア・スキン・ネイル（日本語版）
+- name: Nature's Bounty ヘア・スキン・ネイル エクストラストレングス、150ソフトジェル
+  badge: 5,000mcg ビオチン
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-hair-skin-nails-extra-strength-150-softgels.jpg
+  stars: 4
+  meta:
+    - 5,000mcgのビオチンにアルガン油、ヒアルロン酸、ビタミンA・C・E
+    - 150ソフトジェル、1日3粒で50回分
+    - 人工香料不使用、グルテンフリー
+    - 約 $11.66、1日あたり約 $0.23
+  tip: "ドラッグストアの美容マルチ。ビオチン、アルガン、ヒアルロン酸を1日3粒、1日約0.23ドルで。"
+  note: "1日3粒は飲みごたえがあり、ビオチンは不足している場合にしか髪を助けない。"
+  url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'

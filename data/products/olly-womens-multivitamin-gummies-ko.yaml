@@ -1,0 +1,17 @@
+# 단일 제품 카드: OLLY 여성 멀티비타민 구미 (한국어판)
+- name: OLLY 여성 멀티비타민 구미, 베리 맛, 130구미
+  badge: 하루 2알
+  retailer: Amazon
+  image: /images/brands/olly/olly-womens-multivitamin-gummies-130-count.jpg
+  stars: 4
+  meta:
+    - 하루 두 알, 65일분
+    - 비타민 A, C, D, E, 비타민 B군, 비오틴, 엽산
+    - 글루텐 프리, 합성 색소·향료 없음
+    - 약 $13, 하루 약 $0.20
+  tip: "끝까지 먹게 되는 베리 구미. 낮은 용량, 하루 두 알, 사람들이 실제로 완주하는 형태."
+  note: "구미는 설탕과 젤라틴을 포함하고, 용량은 정제형 멀티비타민보다 낮다."
+  url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20'

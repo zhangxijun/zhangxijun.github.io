@@ -1,0 +1,18 @@
+# 단일 제품 카드: NutraHarmony 비오틴 + 콜라겐 + 케라틴 (한국어판)
+- name: NutraHarmony 비오틴·콜라겐·케라틴 & 히알루론산, 비타민 B군 25,000mcg, 60캡슐
+  badge: 비타민 B군 25,000mcg
+  retailer: Amazon
+  image: /images/brands/nutraharmony/nutraharmony-biotin-collagen-keratin-60-capsules.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 캡슐당 비타민 B군(B1·B2·B3·B6·B7) 합계 25,000mcg, 비오틴은 미공개
+    - 콜라겐, 케라틴, 히알루론산
+    - 60캡슐, 60회분
+    - 약 $27.99, 하루 약 $0.47
+  tip: "전부 넣은 헤어 캡슐. 비타민 B군 합계량이 많고 콜라겐, 케라틴, 히알루론산을 한 알에."
+  note: "25,000mcg은 비타민 B군의 합계량이며 비오틴 용량이 아니다. 비오틴은 따로 표시되지 않았고 콜라겐과 케라틴의 양도 공개되지 않았다."
+  url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# 单品卡片：Centrum Silver 女性 50+ 复合维生素（中文版）
+- name: Centrum Silver 女性 50+ 复合维生素，200 片
+  badge: 每天一毛钱
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-womens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 每天一片，200 天用量
+    - 维生素 D3、B 族、钙、锌与抗氧化成分
+    - 面向年长人群宣传记忆与认知
+    - 约 $19，折合每天约 $0.10
+  tip: "50+ 女性复合维生素的默认选项：覆盖广、一天一片、每天成本最低。"
+  note: "剂量中等、药片偏大；记忆的宣传靠的是 B6、B12 和锌，而不是产品本身的试验。"
+  url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20'

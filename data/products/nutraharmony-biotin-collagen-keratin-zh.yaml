@@ -1,0 +1,18 @@
+# 单品卡片：NutraHarmony 生物素 + 胶原蛋白 + 角蛋白（中文版）
+- name: NutraHarmony 生物素、胶原蛋白、角蛋白与透明质酸，25000 微克 B 族维生素，60 粒胶囊
+  badge: 25000 微克 B 族
+  retailer: Amazon
+  image: /images/brands/nutraharmony/nutraharmony-biotin-collagen-keratin-60-capsules.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 每粒 25000 微克 B 族维生素（B1、B2、B3、B6、B7）合计，生物素未单列
+    - 含胶原蛋白、角蛋白与透明质酸
+    - 60 粒，60 份
+    - 约 $27.99，折合每天约 $0.47
+  tip: "全家桶式护发胶囊：B 族维生素合计剂量偏高，加上胶原蛋白、角蛋白和透明质酸，一粒搞定。"
+  note: "25000 微克是 B 族维生素的合计总量，不是生物素剂量；生物素含量未单独列出，胶原蛋白和角蛋白的含量也未公开。"
+  url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'

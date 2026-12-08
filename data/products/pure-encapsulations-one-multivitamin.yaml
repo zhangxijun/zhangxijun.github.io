@@ -1,0 +1,17 @@
+# Single-product data for the Pure Encapsulations O.N.E. Multivitamin review.
+- name: Pure Encapsulations O.N.E. Multivitamin, 60 Capsules
+  badge: Once-daily, active forms
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-one-multivitamin-60-capsules.jpg
+  stars: 4
+  meta:
+    - One capsule a day, 60-day supply
+    - Metafolin L-5-MTHF, CoQ10, lutein and ALA
+    - Hypoallergenic, non-GMO, gluten-free
+    - About $43.40, roughly $0.72 per day
+  tip: "A one-a-day multi built like a clinician's formula: active folate, CoQ10 and lutein, with no fillers."
+  note: "At 72 cents a day it is several times a drugstore multi, and one capsule cannot cover calcium or magnesium."
+  url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00CBYG1L0?tag=ibetterlife-20'

@@ -1,0 +1,17 @@
+# Single-product data for the Thorne Basic Nutrients 2/Day review.
+- name: Thorne Basic Nutrients 2/Day, 60 Capsules
+  badge: NSF Certified for Sport
+  retailer: Amazon
+  image: /images/brands/thorne/thorne-basic-nutrients-2-per-day-60-capsules.jpg
+  stars: 5
+  meta:
+    - Two capsules a day, 30-day supply
+    - Active forms of B vitamins, 5-MTHF, chelated minerals
+    - NSF Certified for Sport and NSF Contents Certified
+    - About $36, roughly $1.20 per day
+  tip: "The multivitamin for tested athletes: active nutrient forms, a compact two-capsule dose, and certification that matters."
+  note: "The B6 and niacinamide doses are higher than most people need, and $1.20 a day is premium pricing."
+  url: 'https://www.amazon.com/dp/B00FOTMGTU?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00FOTMGTU?tag=ibetterlife-20'

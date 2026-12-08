@@ -1,0 +1,18 @@
+# 单品卡片：Ritual Essential 孕期复合维生素（中文版）
+- name: Ritual Essential 孕期复合维生素，柑橘香，60 粒纯素胶囊
+  badge: 30 天用量
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-prenatal-60-capsules.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 每天两粒纯素胶囊，30 天用量
+    - 叶酸、胆碱、350 mg 藻油 DHA、铁、D3 与 K2
+    - 非转基因、纯素、无麸质、无合成填充剂
+    - 约 $31.34，折合每天约 $1.04
+  tip: "一款透明的孕期维生素：藻油 DHA、胆碱、背后有临床试验——但没有钙。"
+  note: "每天两粒、约一美元，没有钙，铁剂量偏温和。"
+  url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'

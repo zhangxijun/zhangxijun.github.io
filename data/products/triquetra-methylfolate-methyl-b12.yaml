@@ -1,0 +1,18 @@
+# Single-product data for the Triquetra L-Methylfolate + Methyl B12 review.
+- name: Triquetra L-Methylfolate 15 mg Plus Methyl B12 Cofactor, 60 Capsules
+  badge: 15 mg active folate
+  retailer: Amazon
+  image: /images/brands/triquetra-health/triquetra-l-methylfolate-15-mg-methyl-b12-60-capsules.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 15 mg L-5-MTHF (active folate) per capsule
+    - Methylcobalamin B12 as a methylation cofactor
+    - 60 capsules, 60 servings
+    - About $21.97, roughly $0.37 per day
+  tip: "Prescription-strength methylfolate plus methyl B12, sold over the counter, for people who cannot convert folic acid."
+  note: "Fifteen milligrams is far above a normal daily dose and should be doctor-guided, especially with medications or a history of seizures."
+  url: 'https://www.amazon.com/dp/B0938NKV1G?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0938NKV1G?tag=ibetterlife-20'

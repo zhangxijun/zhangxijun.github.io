@@ -1,0 +1,17 @@
+# 单品卡片：Bronson 维生素 K2 + D3（中文版）
+- name: Bronson 维生素 K2（MK-7）+ D3，D3 5,000 IU / K2 90 mcg，60 粒
+  badge: D3 + K2，每天 17 美分
+  retailer: Amazon
+  image: /images/brands/bronson/bronson-vitamin-k2-d3-5000-iu-60-capsules.jpg
+  stars: 4
+  meta:
+    - 每粒 5,000 IU（125 mcg）维生素 D3
+    - 90 mcg 维生素 K2，MK-7 形式
+    - 60 粒，每天一粒，两个月
+    - 约 $9.97，折合每天约 $0.17
+  tip: "最便宜又有可信度的 D3 + K2 胶囊：试验级剂量的 90 mcg MK-7，一瓶两个月不到十美元。"
+  note: "5,000 IU 是纠正剂量而非默认剂量；如果你在服用华法林，K2 属于禁忌。图片为 360 粒瓶装，本文链接是 60 粒装。"
+  url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'

@@ -1,0 +1,17 @@
+# Single-product data for the Nature Made Vitamin B12 1000 mcg review.
+- name: Nature Made Vitamin B12, 1,000 mcg, 150 Softgels
+  badge: 150-day supply
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-b12-1000-mcg-150-softgels.jpg
+  stars: 4
+  meta:
+    - 1,000 mcg cyanocobalamin per softgel
+    - 150 softgels, 150-day supply
+    - USP Verified, gluten-free
+    - About $17.49, roughly $0.12 per day
+  tip: "A softgel B12 with a 150-day supply from a USP-verified brand — slightly more per day than tablets, easier to swallow."
+  note: "Cyanocobalamin, not methylcobalamin; it will not fix fatigue unless you are actually low."
+  url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DS5BGDY?tag=ibetterlife-20'

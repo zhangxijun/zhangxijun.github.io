@@ -1,0 +1,18 @@
+# 単品カード：NutraHarmony ビオチン＋コラーゲン＋ケラチン（日本語版）
+- name: NutraHarmony ビオチン・コラーゲン・ケラチン＆ヒアルロン酸、ビタミンB群25,000mcg、60カプセル
+  badge: ビタミンB群 25,000mcg
+  retailer: Amazon
+  image: /images/brands/nutraharmony/nutraharmony-biotin-collagen-keratin-60-capsules.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 1カプセルあたりビタミンB群（B1・B2・B3・B6・B7）合計25,000mcg、ビオチンは非公開
+    - コラーゲン、ケラチン、ヒアルロン酸
+    - 60カプセル、60回分
+    - 約 $27.99、1日あたり約 $0.47
+  tip: "全部載せのヘアカプセル。ビタミンB群の合計量が多く、コラーゲン、ケラチン、ヒアルロン酸を1粒に。"
+  note: "25,000mcgはビタミンB群の合計量で、ビオチンの用量ではない。ビオチンは単体で表示されておらず、コラーゲンとケラチンの量も非公開。"
+  url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09RKDGYJD?tag=ibetterlife-20'

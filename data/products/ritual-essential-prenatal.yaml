@@ -1,0 +1,18 @@
+# Single-product data for the Ritual Essential Prenatal review.
+- name: Ritual Essential Prenatal Multivitamin, Citrus Essence, 60 Vegan Capsules
+  badge: 30-day supply
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-prenatal-60-capsules.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - Two vegan capsules a day, 30-day supply
+    - Folate, choline, 350 mg algal DHA, iron, D3 and K2
+    - Non-GMO, vegan, gluten-free, no synthetic fillers
+    - About $31.34, roughly $1.04 per day
+  tip: "A transparent prenatal with algal DHA, choline and a clinical trial behind it — and no calcium."
+  note: "Two capsules a day and about a dollar a day, with no calcium and a moderate iron dose."
+  url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'

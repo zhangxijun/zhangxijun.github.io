@@ -1,0 +1,17 @@
+# Single-product data for the Bronson Vitamin K2 + D3 review.
+- name: Bronson Vitamin K2 (MK-7) with D3, 5,000 IU D3 / 90 mcg K2, 60 Capsules
+  badge: D3 + K2 for 17 cents
+  retailer: Amazon
+  image: /images/brands/bronson/bronson-vitamin-k2-d3-5000-iu-60-capsules.jpg
+  stars: 4
+  meta:
+    - 5,000 IU (125 mcg) vitamin D3 per capsule
+    - 90 mcg vitamin K2 as MK-7
+    - 60 capsules, two months at one a day
+    - About $9.97, roughly $0.17 per day
+  tip: "The cheapest credible D3 + K2 capsule: a trial-strength 90 mcg of MK-7 and a two-month bottle for under ten dollars."
+  note: "Five thousand IU is a correction dose, not a default; K2 is off-limits if you take warfarin. Photo shows the 360-count bottle; this listing is the 60-capsule size."
+  url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0779M341X?tag=ibetterlife-20'

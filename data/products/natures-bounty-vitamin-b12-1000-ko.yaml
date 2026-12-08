@@ -1,0 +1,18 @@
+# 단일 제품 카드: Nature's Bounty 비타민 B12 1000 mcg (한국어판)
+- name: Nature's Bounty 비타민 B12, 1,000 mcg, 200정
+  badge: 하루 5센트
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-vitamin-b12-1000-mcg-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 정당 시아노코발라민 1,000 mcg
+    - 200정, 반년 이상
+    - 채식주의자 적합, 글루텐 프리
+    - 약 $10, 하루 약 $0.05
+  tip: "값싸고 표준적인 B12. 고용량 시아노코발라민으로 보충이 필요한 사람, 특히 비건에게 맞는다."
+  note: "시아노코발라민은 일부가 선호하는 메틸형이 아니며, B12는 부족하거나 흡수가 나쁠 때만 도움이 된다."
+  url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00DYSUQR2?tag=ibetterlife-20'

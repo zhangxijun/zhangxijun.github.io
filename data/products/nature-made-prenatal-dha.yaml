@@ -1,0 +1,18 @@
+# Single-product data for the Nature Made Prenatal + DHA review.
+- name: Nature Made Prenatal Multivitamin with 200 mg DHA, 110 Softgels
+  badge: One softgel with DHA
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - Prenatal multivitamin with folic acid and 200 mg DHA
+    - 110 softgels, 110-day supply, one a day
+    - USP Verified, gluten-free
+    - About $21.25, roughly $0.19 per day
+  tip: "The simplest prenatal: one softgel covers the standard vitamins plus 200 mg of DHA, for about 19 cents a day."
+  note: "DHA is below the 300 mg often recommended in pregnancy, and the iron dose is modest. Photo shows the 90-softgel packaging; this listing is the 110-softgel size."
+  url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07BXVFC32?tag=ibetterlife-20'

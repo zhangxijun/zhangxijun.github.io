@@ -1,0 +1,18 @@
+# 単品カード：Ritual Essential プレナタル（日本語版）
+- name: Ritual Essential プレナタル マルチビタミン、シトラス、ビーガンカプセル 60粒
+  badge: 30日分
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-prenatal-60-capsules.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - ビーガンカプセルを1日2粒、30日分
+    - 葉酸、コリン、藻類DHA 350mg、鉄、D3とK2
+    - 非遺伝子組み換え、ビーガン、グルテンフリー、合成充填剤なし
+    - 約 $31.34、1日あたり約 $1.04
+  tip: "藻類DHA、コリン、臨床試験という裏付けを持つ透明なプレナタル。ただしカルシウムはない。"
+  note: "1日2粒で約1ドル。カルシウムがなく、鉄の量は控えめ。"
+  url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20'

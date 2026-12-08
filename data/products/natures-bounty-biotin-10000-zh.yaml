@@ -1,0 +1,18 @@
+# 单品卡片：Nature's Bounty 生物素 10,000 mcg（中文版）
+- name: Nature's Bounty 生物素，10,000 mcg，120 粒速释软胶囊
+  badge: 10,000 mcg，每天 7 美分
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-biotin-10000-mcg-120-softgels.jpg
+  stars: 3
+  rating: 4.7
+  meta:
+    - 每粒软胶囊含 10,000 mcg 生物素
+    - 120 粒速释软胶囊，四个月量
+    - 非转基因、无麸质、无人工香料
+    - 约 $8.88，折合每天约 $0.07
+  tip: "吃大剂量生物素最便宜的方式——缺乏时有用，不缺乏时更像营销。"
+  note: "10,000 mcg 会干扰甲状腺与肌钙蛋白化验，而且生物素只在摄入不足时才帮到头发。"
+  url: 'https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20'

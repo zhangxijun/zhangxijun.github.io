@@ -1,0 +1,17 @@
+# Single-product data for the Nature's Bounty Hair, Skin & Nails review.
+- name: Nature's Bounty Hair, Skin & Nails Extra Strength, 150 Softgels
+  badge: 5,000 mcg biotin
+  retailer: Amazon
+  image: /images/brands/natures-bounty/natures-bounty-hair-skin-nails-extra-strength-150-softgels.jpg
+  stars: 4
+  meta:
+    - 5,000 mcg biotin plus argan oil, hyaluronic acid and vitamins A, C, E
+    - 150 softgels, 3 a day, 50 servings
+    - No artificial flavors, gluten-free
+    - About $11.66, roughly $0.23 per day
+  tip: "The drugstore beauty multi: biotin, argan and hyaluronic acid, three softgels a day for about a quarter."
+  note: "Three softgels a day is a lot to swallow, and biotin only helps hair if you are deficient."
+  url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20'

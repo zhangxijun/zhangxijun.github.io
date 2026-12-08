@@ -1,0 +1,17 @@
+# 单品卡片：Sports Research 纯素 D3 + K2（中文版）
+- name: Sports Research 纯素维生素 D3 + K2，5,000 IU / 100 mcg，60 粒植物软胶囊
+  badge: 纯素 D3 + K2
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-d3-k2-60-veggie-softgels.jpg
+  stars: 4
+  meta:
+    - 5,000 IU（125 mcg）来自鹰嘴豆的纯素维生素 D3
+    - 100 mcg 维生素 K2（MK-7）
+    - 有机椰子油基底，60 粒植物软胶囊
+    - 约 $23.95，折合每天约 $0.40
+  tip: "一粒软胶囊同时提供高剂量 D3 和把钙导向骨骼的 K2，且不含任何动物来源成分。"
+  note: "五千 IU 是高日剂量；请先查血值再决定，不要凭感觉吃，而且服用某些抗凝药时不能搭配 K2。"
+  url: 'https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20'

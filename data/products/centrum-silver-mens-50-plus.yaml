@@ -1,0 +1,18 @@
+# Single-product data for the Centrum Silver Men's 50+ review.
+- name: Centrum Silver Men's 50+, Multivitamin, 200 Tablets
+  badge: 10 cents a day
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-mens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - One tablet a day, 200-day supply
+    - Vitamin D3, B vitamins and zinc, formulated for men 50+
+    - Marketed for memory and cognition support
+    - About $19.12, roughly $0.10 per day
+  tip: "The default 50+ men's multivitamin: broad coverage, one tablet, and a decade of trust behind it."
+  note: "The doses are moderate and the tablet is large; the memory claim rests on B6, B12 and zinc, not on a cognitive trial."
+  url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'

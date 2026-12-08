@@ -1,0 +1,17 @@
+# Single-product data for the Sports Research Vegan D3 + K2 review.
+- name: Sports Research Vegan Vitamin D3 + K2, 5,000 IU / 100 mcg, 60 Veggie Softgels
+  badge: Vegan D3 + K2
+  retailer: Amazon
+  image: /images/brands/sports-research/sports-research-d3-k2-60-veggie-softgels.jpg
+  stars: 4
+  meta:
+    - 5,000 IU (125 mcg) vegan vitamin D3 from chickpea
+    - 100 mcg vitamin K2 as MK-7
+    - Organic coconut oil base, 60 veggie softgels
+    - About $23.95, roughly $0.40 per day
+  tip: "One softgel covers the high-dose D3 and the K2 that directs calcium to bone, with no animal inputs."
+  note: "Five thousand IU is a high daily dose; check your blood level rather than guessing, and K2 is off-limits with some blood thinners."
+  url: 'https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07255MPRN?tag=ibetterlife-20'

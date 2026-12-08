@@ -1,0 +1,18 @@
+# 단일 제품 카드: One A Day 남성 멀티비타민 (한국어판)
+- name: One A Day 남성 멀티비타민, 200정
+  badge: 하루 7센트
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-multivitamin-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 하루 한 정, 200일분
+    - 비타민 A·C·D·E, B군, 아연 등
+    - 면역·근육·체력 지원 표방
+    - 약 $13.99, 하루 약 $0.07
+  tip: "기본 남성 멀티비타민. 폭넓은 커버리지, 하루 한 정, 가격 때문에 건너뛸 이유가 없는 저렴함."
+  note: "용량은 온건하고 정제는 크다. 치료용 처방이 아니라 매일의 보험이다."
+  url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'

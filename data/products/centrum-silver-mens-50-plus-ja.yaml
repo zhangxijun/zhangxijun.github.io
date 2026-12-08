@@ -1,0 +1,18 @@
+# 単品カード：Centrum Silver メンズ 50+、マルチビタミン（日本語版）
+- name: Centrum Silver メンズ 50+、マルチビタミン、200錠
+  badge: 1日10セント
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-mens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 1日1錠、200日分
+    - ビタミン D3・B群・亜鉛、50歳以上の男性向けに設計
+    - 記憶・認知のサポートを訴求
+    - 約 $19.12、1日約 $0.10
+  tip: "定番の50+男性用マルチビタミン。幅広いカバー、1日1錠、長年の信頼。"
+  note: "用量は中程度で錠剤は大きい。記憶の訴求は B6・B12・亜鉛によるもので、認知試験の結果ではない。"
+  url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# Single-product data for the MaryRuth's Liquid Multivitamin + Hair Growth review.
+- name: MaryRuth's Liquid Multivitamin + Hair Growth, Peach Mango, 15.22 fl oz
+  badge: 10,000 mcg biotin
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-multivitamin-hair-growth-15-22-oz.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - Liquid multivitamin with Lustriva and 10,000 mcg biotin
+    - 15.22 fl oz, about 15 one-ounce servings
+    - Ages 18 and up, peach mango flavor
+    - About $39.95, roughly $2.66 per serving
+  tip: "A liquid multivitamin built around a hair-growth ingredient, for women who will not take tablets."
+  note: "Fifteen servings per bottle makes this one of the most expensive daily multivitamins here, and 10,000 mcg of biotin can skew lab tests."
+  url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'

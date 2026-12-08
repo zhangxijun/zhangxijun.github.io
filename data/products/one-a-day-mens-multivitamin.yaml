@@ -1,0 +1,18 @@
+# Single-product data for the One A Day Men's Multivitamin review.
+- name: One A Day Men's Multivitamin, 200 Tablets
+  badge: 7 cents a day
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-multivitamin-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - One tablet a day, 200-day supply
+    - Vitamins A, C, D, E, B vitamins, zinc and more
+    - Marketed for immune, muscle and physical energy support
+    - About $13.99, roughly $0.07 per day
+  tip: "The default men's multivitamin: broad coverage, one tablet, and a cost low enough that price is not the reason to skip it."
+  note: "Doses are modest and the tablet is large; it is daily insurance, not a therapeutic formula."
+  url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# 単品カード：One A Day メンズ マルチビタミン（日本語版）
+- name: One A Day メンズ マルチビタミン、200錠
+  badge: 1日7セント
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-multivitamin-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 1日1錠、200日分
+    - ビタミン A・C・D・E、B群、亜鉛など
+    - 免疫・筋肉・体力のサポートを訴求
+    - 約 $13.99、1日約 $0.07
+  tip: "定番のメンズ マルチビタミン。幅広いカバー、1日1錠、価格が理由で避けられない安さ。"
+  note: "用量は控えめで錠剤は大きい。治療用の処方ではなく、毎日の保険だ。"
+  url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'

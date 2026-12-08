@@ -1,0 +1,18 @@
+# 单品卡片：Pure Encapsulations D3 & K2（中文版）
+- name: Pure Encapsulations 维生素 D3 & K2，4,000 IU / 100 mcg，120 粒胶囊
+  badge: 干净标签的 D3 + K2
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-d3-k2-120-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 4,000 IU 维生素 D3 配 100 mcg 维生素 K2（MK-7）
+    - 120 粒胶囊，每天一粒可吃四个月
+    - 低敏、非转基因、无麸质
+    - 约 $32.40，折合每天约 $0.27
+  tip: "干净标签版：中等剂量 D3、足量 100 mcg MK-7，没有多余的赋形剂。"
+  note: "4,000 IU 仍属高日剂量，价格约是主流 D3 软胶囊的两倍。"
+  url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'

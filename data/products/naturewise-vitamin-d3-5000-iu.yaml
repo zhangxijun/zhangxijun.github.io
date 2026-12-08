@@ -1,0 +1,18 @@
+# Single-product data for the NatureWise Vitamin D3 5000 IU review.
+- name: NatureWise Vitamin D3, 5,000 IU (125 mcg), 360 Mini Softgels
+  badge: 4 cents a day
+  retailer: Amazon
+  image: /images/brands/naturewise/naturewise-vitamin-d3-5000-iu-360-mini-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 5,000 IU (125 mcg) vitamin D3 per mini softgel
+    - 360 softgels, a full year at one a day
+    - Cold-pressed olive oil base, NSF Contents Certified
+    - About $14.99, roughly $0.04 per day
+  tip: "The cheapest credible way to take 5,000 IU a day: a mini softgel, olive oil, and an NSF content certification."
+  note: "One year of a high dose is a long commitment; test your 25(OH)D level rather than assuming you need 5,000 IU."
+  url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'

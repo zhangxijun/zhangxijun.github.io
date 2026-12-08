@@ -1,0 +1,18 @@
+# 단일 제품 카드: Pure Encapsulations D3 & K2 (한국어판)
+- name: Pure Encapsulations 비타민 D3 & K2, 4,000 IU / 100 mcg, 120캡슐
+  badge: 클린 라벨 D3 + K2
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-d3-k2-120-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 4,000 IU 비타민 D3와 100 mcg 비타민 K2(MK-7)
+    - 120캡슐, 하루 한 알로 넉 달분
+    - 저알레르기, 비유전자변형, 글루텐 프리
+    - 약 $32.40, 하루 약 $0.27
+  tip: "클린 라벨 버전. 중간 정도의 D3 용량, 충분한 100 mcg MK-7, 불필요한 부형제 없음."
+  note: "4,000 IU는 여전히 높은 일일 용량이고, 가격은 일반 D3 소프트젤의 약 두 배다."
+  url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'

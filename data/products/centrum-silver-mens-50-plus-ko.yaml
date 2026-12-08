@@ -1,0 +1,18 @@
+# 단일 제품 카드: Centrum Silver 남성 50+, 멀티비타민 (한국어판)
+- name: Centrum Silver 남성 50+, 멀티비타민, 200정
+  badge: 하루 10센트
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-mens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 하루 한 정, 200일분
+    - 비타민 D3, B군, 아연을 50세 이상 남성용으로 구성
+    - 기억력·인지 지원 표방
+    - 약 $19.12, 하루 약 $0.10
+  tip: "기본 50+ 남성 멀티비타민. 폭넓은 커버리지, 하루 한 정, 수십 년의 신뢰."
+  note: "용량은 중간이고 정제는 크다. 기억력 주장은 B6, B12, 아연에 근거하며 인지 시험 결과가 아니다."
+  url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'

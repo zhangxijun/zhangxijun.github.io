@@ -1,0 +1,17 @@
+# 单品卡片：Dr. Berg D3 & K2（中文版）
+- name: Dr. Berg 维生素 D3 & K2，5,000 IU + 50 mcg MK-7，60 粒胶囊
+  badge: MCT 加持的 D3 + K2
+  retailer: Amazon
+  image: /images/brands/dr-berg/drberg-d3-k2-5000-iu-60-capsules.jpg
+  stars: 3
+  meta:
+    - 5,000 IU 维生素 D3 配 50 mcg 维生素 K2（MK-7）
+    - 额外加入维生素 B6、锌、镁、MCT 油与牛胆汁
+    - 60 粒胶囊，每天一粒可吃 60 天
+    - 约 $17.99，折合每天约 $0.30
+  tip: "一支讲「吸收」的 D3 + K2 胶囊：MCT 油、胆汁盐和矿物质与维生素一起上阵。"
+  note: "K2 只有 50 mcg，是多数试验剂量的一半；吸收方面的加料，营销多于证据。"
+  url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'

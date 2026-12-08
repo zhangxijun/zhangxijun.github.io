@@ -1,0 +1,17 @@
+# 単品カード：Dr. Berg D3 & K2（日本語版）
+- name: Dr. Berg ビタミンD3 & K2、5,000 IU + 50 mcg MK-7、60粒
+  badge: MCT 配合の D3 + K2
+  retailer: Amazon
+  image: /images/brands/dr-berg/drberg-d3-k2-5000-iu-60-capsules.jpg
+  stars: 3
+  meta:
+    - 5,000 IU のビタミンD3 と 50 mcg のビタミンK2（MK-7）
+    - ビタミンB6、亜鉛、マグネシウム、MCT オイル、牛胆汁を追加
+    - 60粒、1日1粒で60日分
+    - 約 $17.99、1日あたり約 $0.30
+  tip: "「吸収」を語る D3 + K2 カプセル。MCT オイル、胆汁塩、ミネラルをビタミンと一緒に。"
+  note: "K2 は 50 mcg で、多くの試験用量の半分。吸収のための追加成分は、証拠よりマーケティングが勝っている。"
+  url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'

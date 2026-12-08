@@ -1,0 +1,18 @@
+# 单品卡片：Centrum Silver 男士 50+ 复合维生素（中文版）
+- name: Centrum Silver 男士 50+ 复合维生素，200 片
+  badge: 每天 10 美分
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-mens-50-plus-200-tablets.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 每天一片，200 天用量
+    - 含维生素 D3、B 族维生素和锌，专为 50 岁以上男性配制
+    - 主打记忆与认知支持
+    - 约 $19.12，折合每天约 $0.10
+  tip: "默认的 50+ 男士复合维生素：覆盖广、一天一片，背后是几十年的信任。"
+  note: "剂量中等、药片偏大；记忆宣称靠的是 B6、B12 和锌，而不是认知试验。"
+  url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20'

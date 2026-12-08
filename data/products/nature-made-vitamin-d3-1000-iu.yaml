@@ -1,0 +1,17 @@
+# Single-product data for the Nature Made Vitamin D3 1000 IU review.
+- name: Nature Made Vitamin D3, 1,000 IU (25 mcg), 300 Softgels
+  badge: USP Verified
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-d3-1000-iu-300-softgels.jpg
+  stars: 4
+  meta:
+    - 1,000 IU (25 mcg) vitamin D3 per softgel
+    - 300 softgels, a 300-day supply
+    - USP Verified for potency and purity
+    - About $16, roughly $0.05 per day
+  tip: "The maintenance dose most adults actually need, from the brand pharmacists recommend most, at a nickel a day."
+  note: "One thousand IU will not correct a real deficiency quickly; if your level is low, you need a higher dose for a few months."
+  url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'

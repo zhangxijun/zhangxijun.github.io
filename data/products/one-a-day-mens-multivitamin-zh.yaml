@@ -1,0 +1,18 @@
+# 单品卡片：One A Day 男士复合维生素（中文版）
+- name: One A Day 男士复合维生素，200 片
+  badge: 每天 7 美分
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-multivitamin-200-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 每天一片，200 天用量
+    - 含维生素 A、C、D、E、B 族维生素、锌等
+    - 主打免疫、肌肉与体力支持
+    - 约 $13.99，折合每天约 $0.07
+  tip: "默认的男士复合维生素：覆盖广、一天一片，价格低到不构成不买的理由。"
+  note: "剂量温和、药片偏大；它是每天的保险，不是治疗配方。"
+  url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20'

@@ -1,0 +1,17 @@
+# Single-product data for the Dr. Berg D3 & K2 review.
+- name: Dr. Berg Vitamin D3 & K2, 5,000 IU + 50 mcg MK-7, 60 Capsules
+  badge: D3 + K2 with MCT
+  retailer: Amazon
+  image: /images/brands/dr-berg/drberg-d3-k2-5000-iu-60-capsules.jpg
+  stars: 3
+  meta:
+    - 5,000 IU vitamin D3 with 50 mcg vitamin K2 as MK-7
+    - Adds vitamin B6, zinc, magnesium, MCT oil and ox bile
+    - 60 capsules, a 60-day supply at one a day
+    - About $17.99, roughly $0.30 per day
+  tip: "A D3 + K2 capsule with an absorption story: MCT oil, bile salts and minerals alongside the vitamins."
+  note: "The K2 dose is 50 mcg, half of what most trials use, and the absorption extras have more marketing than evidence behind them."
+  url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'

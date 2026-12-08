@@ -1,0 +1,18 @@
+# Single-product data for the Pure Encapsulations D3 & K2 review.
+- name: Pure Encapsulations Vitamin D3 & K2, 4,000 IU / 100 mcg, 120 Capsules
+  badge: Clean-label D3 + K2
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/pure-encapsulations-d3-k2-120-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 4,000 IU vitamin D3 with 100 mcg vitamin K2 as MK-7
+    - 120 capsules, a four-month supply at one a day
+    - Hypoallergenic, non-GMO, gluten-free
+    - About $32.40, roughly $0.27 per day
+  tip: "The clean-label version: a middle dose of D3, a full 100 mcg of MK-7, and no unnecessary excipients."
+  note: "Four thousand IU is still a high daily dose, and the price is roughly double a mainstream D3 softgel."
+  url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20'

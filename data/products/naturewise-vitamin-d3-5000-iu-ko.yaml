@@ -1,0 +1,18 @@
+# 단일 제품 카드: NatureWise 비타민 D3 5000 IU (한국어판)
+- name: NatureWise 비타민 D3, 5,000 IU(125 mcg), 미니 소프트젤 360정
+  badge: 하루 4센트
+  retailer: Amazon
+  image: /images/brands/naturewise/naturewise-vitamin-d3-5000-iu-360-mini-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 미니 소프트젤 한 알에 비타민 D3 5,000 IU(125 mcg)
+    - 360정, 하루 한 알로 꼭 1년치
+    - 냉압착 올리브 오일 베이스, NSF 성분 인증
+    - 약 $14.99, 하루 약 $0.04
+  tip: "하루 5,000 IU를 가장 저렴하고 믿을 만하게 먹는 방법. 미니 소프트젤, 올리브 오일, NSF 성분 인증."
+  note: "고용량을 1년 먹는 것은 긴 약속이다. 5,000 IU가 필요하다고 단정하지 말고 25(OH)D 수치를 먼저 재야 한다."
+  url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'

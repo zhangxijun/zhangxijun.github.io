@@ -1,0 +1,17 @@
+# 单品卡片：Nature Made 维生素 D3 1000 IU（中文版）
+- name: Nature Made 维生素 D3，1,000 IU（25 mcg），300 粒软胶囊
+  badge: USP 认证
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-d3-1000-iu-300-softgels.jpg
+  stars: 4
+  meta:
+    - 每粒软胶囊含 1,000 IU（25 mcg）维生素 D3
+    - 300 粒，300 天用量
+    - USP 认证，检测效力与纯度
+    - 约 $16，折合每天约 $0.05
+  tip: "多数成年人真正需要的维持剂量，来自药剂师最常推荐的品牌，每天 5 美分。"
+  note: "一千 IU 无法快速纠正真正的缺乏；如果水平偏低，你需要更高的剂量并坚持几个月。"
+  url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'

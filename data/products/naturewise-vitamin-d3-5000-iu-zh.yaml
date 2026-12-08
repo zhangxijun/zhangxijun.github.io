@@ -1,0 +1,18 @@
+# 单品卡片：NatureWise 维生素 D3 5000 IU（中文版）
+- name: NatureWise 维生素 D3，5,000 IU（125 mcg），360 粒迷你软胶囊
+  badge: 每天 4 美分
+  retailer: Amazon
+  image: /images/brands/naturewise/naturewise-vitamin-d3-5000-iu-360-mini-softgels.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 每粒迷你软胶囊含 5,000 IU（125 mcg）维生素 D3
+    - 360 粒，每天一粒就是一整年
+    - 冷压橄榄油基底，NSF 成分认证
+    - 约 $14.99，折合每天约 $0.04
+  tip: "每天吃 5,000 IU 最便宜又可信的方式：迷你软胶囊、橄榄油，加上 NSF 成分认证。"
+  note: "高剂量吃一年是很长的承诺；请先测 25(OH)D 水平，不要假设自己一定需要 5,000 IU。"
+  url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00GB85JR4?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# 단일 제품 카드: MaryRuth's 리퀴드 멀티비타민 + 헤어그로스 (한국어판)
+- name: MaryRuth's 리퀴드 멀티비타민 + 헤어그로스, 복숭아망고 맛, 15.22 fl oz
+  badge: 10,000 mcg 비오틴
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-multivitamin-hair-growth-15-22-oz.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 루스트리바와 10,000 mcg 비오틴을 담은 리퀴드 멀티비타민
+    - 15.22 fl oz, 약 15회분(1회 1온스)
+    - 18세 이상, 복숭아망고 맛
+    - 약 $39.95, 1회분 약 $2.66
+  tip: "모발 성장 성분을 중심으로 만든 리퀴드 멀티비타민. 정제를 삼키지 않는 여성을 겨냥한다."
+  note: "한 병에 15회분뿐이라 여기서 가장 비싼 데일리 멀티비타민 중 하나이며, 10,000 mcg 비오틴은 검사 수치도 흔든다."
+  url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'

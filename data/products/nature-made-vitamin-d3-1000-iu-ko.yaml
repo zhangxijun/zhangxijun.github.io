@@ -1,0 +1,17 @@
+# 단일 제품 카드: Nature Made 비타민 D3 1000 IU (한국어판)
+- name: Nature Made 비타민 D3, 1,000 IU(25 mcg), 소프트젤 300정
+  badge: USP 인증
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-d3-1000-iu-300-softgels.jpg
+  stars: 4
+  meta:
+    - 소프트젤 한 알에 비타민 D3 1,000 IU(25 mcg)
+    - 300정, 300일분
+    - 함량과 순도를 시험한 USP 인증
+    - 약 $16, 하루 약 $0.05
+  tip: "대부분 성인에게 정말 필요한 유지 용량. 약사가 가장 많이 권하는 브랜드에서 하루 5센트로."
+  note: "1,000 IU로는 진짜 결핍을 빨리 고칠 수 없다. 수치가 낮다면 몇 달간 더 높은 용량이 필요하다."
+  url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'

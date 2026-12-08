@@ -1,0 +1,17 @@
+# 단일 제품 카드: Dr. Berg D3 & K2 (한국어판)
+- name: Dr. Berg 비타민 D3 & K2, 5,000 IU + 50 mcg MK-7, 60캡슐
+  badge: MCT를 더한 D3 + K2
+  retailer: Amazon
+  image: /images/brands/dr-berg/drberg-d3-k2-5000-iu-60-capsules.jpg
+  stars: 3
+  meta:
+    - 5,000 IU 비타민 D3와 50 mcg 비타민 K2(MK-7)
+    - 비타민 B6, 아연, 마그네슘, MCT 오일, 소담즙 추가
+    - 60캡슐, 하루 한 알로 60일분
+    - 약 $17.99, 하루 약 $0.30
+  tip: "'흡수'를 내세우는 D3 + K2 캡슐. MCT 오일, 담즙염, 미네랄을 비타민과 함께."
+  note: "K2는 50 mcg로 대부분 시험 용량의 절반. 흡수용 추가 성분은 근거보다 마케팅이 앞선다."
+  url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0B4BG1WDM?tag=ibetterlife-20'

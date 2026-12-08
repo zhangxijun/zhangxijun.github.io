@@ -1,0 +1,17 @@
+# 単品カード：Nature Made ビタミン D3 1000 IU（日本語版）
+- name: Nature Made ビタミン D3、1,000 IU（25 mcg）、ソフトジェル300粒
+  badge: USP 認証
+  retailer: Amazon
+  image: /images/brands/nature-made/nature-made-vitamin-d3-1000-iu-300-softgels.jpg
+  stars: 4
+  meta:
+    - ソフトジェル1粒にビタミン D3 1,000 IU（25 mcg）
+    - 300粒、300日分
+    - 力価と純度を試験した USP 認証
+    - 約 $16、1日あたり約 $0.05
+  tip: "多くの成人に本当に必要な維持量。薬剤師が最も薦めるブランドから、1日5セントで。"
+  note: "1,000 IU では本当の不足をすぐには直せない。値が低いなら数か月は高用量が必要。"
+  url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B004U3Y8OM?tag=ibetterlife-20'

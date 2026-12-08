@@ -1,0 +1,18 @@
+# 单品卡片：MaryRuth's 液体复合维生素 + 生发配方（中文版）
+- name: MaryRuth's 液体复合维生素 + 生发配方，桃子芒果味，15.22 液量盎司
+  badge: 10,000 mcg 生物素
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-multivitamin-hair-growth-15-22-oz.jpg
+  stars: 3
+  rating: 4.5
+  meta:
+    - 含 Lustriva 与 10,000 mcg 生物素的液体复合维生素
+    - 15.22 液量盎司，约 15 份（每份一盎司）
+    - 18 岁以上适用，桃子芒果味
+    - 约 $39.95，折合每份约 $2.66
+  tip: "围绕一个生发成分打造的液体复合维生素，面向不肯吞药片的女性。"
+  note: "一瓶只有 15 份，是这里最贵的日常复合维生素之一；10,000 mcg 生物素还会干扰实验室检查。"
+  url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20'

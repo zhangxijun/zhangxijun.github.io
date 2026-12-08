@@ -30,6 +30,43 @@ products. For 8-10 product comparisons use the `cps-article` skill instead.
 - Graphics helpers: `.trae/skills/cps-deal/assets/` (`deal-thumb.ps1`, `deal-header.ps1`,
   `new-deal.ps1`).
 
+## Standing requirements (all content)
+
+**English first, then translate for meaning, not words.** Write the English version first and treat
+it as the authoritative text: a professional nutritionist explaining what each pick is, why the deal
+is worth it and who should skip it. Only when the English is final, produce ZH, JA and KO versions.
+Translation is rewriting, not transliteration — aim for 信达雅: faithful to every fact, natural in
+the target language, polished enough to read like native editorial copy. Never carry English word
+order or idioms across.
+
+**Learn from good writing you find.** When research turns up a genuinely well-written deal post or
+review (Wirecutter, BarBend, Examine, Consumer Reports, a strong brand journal), study how it opens,
+how it frames value, how it handles caveats and how it places links. Borrow the moves, never the
+sentences, and never repeat a claim the label or a study does not support.
+
+**More affiliate links, placed in context.** A deal post should link every one of the six picks and
+add 2-3 contextual links in the body: the full review of a pick, the runner-up in the same category,
+the refill or accessory mentioned in "How to use". Every Amazon URL ends with `tag=ibetterlife-20`,
+every iHerb URL with `rcode=RZK388`, and each points at an exact `/dp/<ASIN>` or `/pr/<slug>/<id>`
+page — never a search page. Keep it readable: at most one affiliate link per paragraph.
+
+**Resize every downloaded product image to about 400x400.** Save pick photos and card thumbs at
+roughly 400x400 px so the repo stays small. Fit the product on a square white canvas (letterbox,
+never crop the label) and save as JPEG quality 85:
+
+```powershell
+Add-Type -AssemblyName System.Drawing
+$src=[System.Drawing.Image]::FromFile($in); $b=New-Object System.Drawing.Bitmap 400,400
+$g=[System.Drawing.Graphics]::FromImage($b); $g.Clear([System.Drawing.Color]::White)
+$g.InterpolationMode='HighQualityBicubic'
+$s=[Math]::Min(400/$src.Width,400/$src.Height); $w=[int]($src.Width*$s); $h=[int]($src.Height*$s)
+$g.DrawImage($src,[int]((400-$w)/2),[int]((400-$h)/2),$w,$h); $g.Dispose(); $src.Dispose()
+$e=[System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders()|Where-Object{$_.MimeType -eq 'image/jpeg'}
+$p=New-Object System.Drawing.Imaging.EncoderParameters 1
+$p.Param[0]=New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.Imaging.Encoder]::Quality),85
+$b.Save($out,$e,$p); $b.Dispose()
+```
+
 ## Propose the six picks before writing
 
 When the user names a promotion, do not write the post yet. Research the sale and reply with the

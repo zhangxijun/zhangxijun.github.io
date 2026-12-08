@@ -1,0 +1,18 @@
+# 단일 제품 카드: Nature's Way 삼부쿠스 엘더베리 구미 (한국어판)
+- name: Nature's Way Sambucus 엘더베리 이뮨 구미, 60정(30회분)
+  badge: 엘더베리 3,200 mg 상당
+  retailer: Amazon
+  image: /images/brands/natures-way/natures-way-sambucus-elderberry-gummies-60-count.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 하루 2정, 30회분, 4세 이상
+    - 64:1 흑엘더베리 추출물, 열매 3,200 mg 상당
+    - 비타민 C 90 mg, 비타민 D3, 아연
+    - 약 $14.97, 하루 약 $0.50
+  tip: "어른과 아이가 함께 먹을 수 있는 가족용 이뮨 구미. 1회 약 50센트."
+  note: "엘더베리는 열매 3,200 mg 상당의 64:1 추출물이지만, 감기 시험의 표준화 추출물 600~900 mg보다 훨씬 적다."
+  url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'

@@ -1,0 +1,18 @@
+# Single-product data for the Nature's Way Sambucus elderberry gummies review.
+- name: Nature's Way Sambucus Elderberry Immune Gummies, 60 Gummies (30 Servings)
+  badge: 3,200 mg elderberry equivalent
+  retailer: Amazon
+  image: /images/brands/natures-way/natures-way-sambucus-elderberry-gummies-60-count.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 2 gummies a day, 30 servings, ages 4 and up
+    - 64:1 black elderberry extract, equal to 3,200 mg of berries
+    - 90 mg vitamin C, plus vitamin D3 and zinc
+    - About $14.97, roughly $0.50 per day
+  tip: "A household immune gummy that adults and children can share, at about fifty cents a serving."
+  note: "The elderberry is a 64:1 extract equal to 3,200 mg of berries, far below the 600 to 900 mg of standardized extract used in cold trials."
+  url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'

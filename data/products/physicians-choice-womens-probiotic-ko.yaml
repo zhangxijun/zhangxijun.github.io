@@ -1,0 +1,20 @@
+# 단일 제품 카드: Physician's Choice 여성 프로바이오틱스 (한국어판)
+- name: Physician's Choice 여성 프로바이오틱스, 500억 CFU, 30캡슐
+  badge: 500억 CFU + 크랜베리
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-womens-probiotic-50-billion-30-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 500억 CFU, 6균주, 하루 한 알
+    - 유기농 프리바이오틱스 + ProCran 크랜베리 추출물
+    - 지연 방출 베지 캡슐 30정, 냉장 불필요
+    - 약 $24.97, 하루 약 $0.83
+  tip: "일반 락토바실러스 배합에 크랜베리를 더한 여성용. 하루 비용은 같은 브랜드 600억과 같다."
+  note: "6균주에 CFU는 총량만 표시. L. crispatus 등을 연구 용량으로 원한다면 이 제품이 아니다."
+  url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-women-s-probiotic-50-billion-cfus-30-capsules/114956?rcode=RZK388'

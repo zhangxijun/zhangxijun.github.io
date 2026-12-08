@@ -1,0 +1,20 @@
+# Single-product data for the Physician's Choice Women's Probiotic review.
+- name: Physician's Choice Women's Probiotic, 50 Billion CFU, 30 Capsules
+  badge: 50 billion CFU + cranberry
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-womens-probiotic-50-billion-30-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 50 billion CFU across 6 strains, one capsule a day
+    - Organic prebiotic blend plus ProCran cranberry extract
+    - 30 delayed-release veggie capsules, shelf-stable
+    - About $24.97, roughly $0.83 per day
+  tip: "A women's probiotic that adds cranberry to the usual lactobacillus blend, at the same daily cost as the brand's 60 billion."
+  note: "Six strains and one total CFU number; if you need L. crispatus or L. rhamnosus at a studied dose, this is not that product."
+  url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-women-s-probiotic-50-billion-cfus-30-capsules/114956?rcode=RZK388'

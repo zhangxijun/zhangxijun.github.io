@@ -1,0 +1,18 @@
+# Single-product data for the Magnesium Breakthrough 4.0 review.
+- name: BIOptimizers Magnesium Breakthrough 4.0, 7 Forms, 60 Capsules
+  badge: 500 mg magnesium, 7 forms
+  retailer: Amazon
+  image: /images/brands/bioptimizers/magnesium-breakthrough-4-0-60-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 500 mg elemental magnesium per 2-capsule serving
+    - Seven forms, including bisglycinate, malate, citrate and taurate
+    - 60 capsules, 30 servings, plus 2 mg vitamin B6
+    - About $39.95, roughly $1.33 per serving
+  tip: "The multi-form magnesium marketed for sleep, with a dose high enough to matter."
+  note: "A proprietary blend hides how much of the 500 mg is cheap oxide, and the cost per serving is eight times a plain glycinate."
+  url: 'https://www.amazon.com/dp/B08WPLW4VN?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08WPLW4VN?tag=ibetterlife-20'

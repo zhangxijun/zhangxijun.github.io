@@ -1,0 +1,20 @@
+# 单品卡片：Garden of Life 女性每日一次益生菌（中文版）
+- name: Garden of Life Dr. Formulated 女性每日一次益生菌，500 亿 CFU，30 粒植物胶囊
+  badge: 500 亿 CFU，16 种菌株
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-dr-formulated-once-daily-probiotics-for-women-50-billion-cfu-30-veggie-caps.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 500 亿 CFU、16 种菌株，每天一粒
+    - 含罗伊氏乳杆菌与发酵乳杆菌，针对阴道健康研究
+    - 有机全食物益生元纤维混合物
+    - 约 $29.73，折合每天约 $0.99
+  tip: "Garden of Life 每日一次益生菌的女性版，卖点就落在那两种与阴道健康相关的菌株上。"
+  note: "30 粒就是 30 天，而且女性版比普通 300 亿版本贵几美元。"
+  url: 'https://www.amazon.com/dp/B00Y8MP4G6?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00Y8MP4G6?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/garden-of-life-dr-formulated-probiotics-once-daily-women-s-50-billion-30-vegetarian-capsules/64442?rcode=RZK388'

@@ -1,0 +1,18 @@
+# 单品卡片：Nature's Way 接骨木软糖（中文版）
+- name: Nature's Way Sambucus 接骨木免疫软糖，60 粒（30 份）
+  badge: 相当于 3200 毫克接骨木果
+  retailer: Amazon
+  image: /images/brands/natures-way/natures-way-sambucus-elderberry-gummies-60-count.jpg
+  stars: 4
+  rating: 4.8
+  meta:
+    - 每天 2 粒，30 份，4 岁以上可吃
+    - 64:1 黑接骨木提取物，相当于 3200 毫克果实
+    - 90 毫克维生素 C，另含维生素 D3 和锌
+    - 约 $14.97，折合每天约 $0.50
+  tip: "大人小孩能一起吃的大瓶装免疫软糖，每份五毛钱。"
+  note: "接骨木是 64:1 提取物，相当于 3200 毫克果实，但远低于感冒试验里 600–900 毫克标准化提取物的用量。"
+  url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20'

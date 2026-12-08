@@ -1,0 +1,20 @@
+# 单品卡片：Physician's Choice 女性益生菌（中文版）
+- name: Physician's Choice 女性益生菌，500 亿 CFU，30 粒
+  badge: 500 亿 CFU + 蔓越莓
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-womens-probiotic-50-billion-30-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 500 亿 CFU、6 种菌株，每天一粒
+    - 有机益生元混合物，外加 ProCran 蔓越莓提取物
+    - 30 粒缓释植物胶囊，无需冷藏
+    - 约 $24.97，折合每天约 $0.83
+  tip: "在常规乳杆菌配方里加了蔓越莓的女性益生菌，每日成本和同品牌 600 亿那款一样。"
+  note: "6 种菌株共用一个总菌数；如果你要的是临床剂量的 L. crispatus 或鼠李糖乳杆菌，这不是那款产品。"
+  url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-women-s-probiotic-50-billion-cfus-30-capsules/114956?rcode=RZK388'

@@ -1,0 +1,18 @@
+# Single-product data for the MaryRuth's lymphatic support drops review.
+- name: MaryRuth's Organic Lymphatic Support Herbal Blend, 1 fl oz (30 mL), 30 Servings
+  badge: 6 organic herbs
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-organic-lymphatic-support-1-fl-oz.jpg
+  stars: 3
+  rating: 4.4
+  meta:
+    - 1 mL a day, about 30 servings per bottle
+    - 1,180 mg organic blend with echinacea, elderberry, yarrow, thyme, blue vervain and myrrh
+    - USDA Organic, vegan, alcohol-free, non-GMO
+    - About $22.99, roughly $0.77 per day
+  tip: "The TikTok lymphatic drops: a traditional bitter herbal tincture, not a proven way to move lymph."
+  note: "No human trial shows these herbs drain lymph, and the blend is a proprietary mix with no individual amounts."
+  url: 'https://www.amazon.com/dp/B084QD29LR?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B084QD29LR?tag=ibetterlife-20'

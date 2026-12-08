@@ -1,0 +1,20 @@
+# 単品カード：Physician's Choice 女性用プロバイオティクス（日本語版）
+- name: Physician's Choice 女性用プロバイオティクス、500億 CFU、30カプセル
+  badge: 500億 CFU + クランベリー
+  retailer: Amazon
+  image: /images/brands/physicians-choice/physicians-choice-womens-probiotic-50-billion-30-capsules.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 500億 CFU、6菌株、1日1粒
+    - オーガニックプレバイオティクス＋ProCran クランベリー抽出物
+    - 遅延放出ベジカプセル30粒、冷蔵不要
+    - 約 $24.97、1日あたり約 $0.83
+  tip: "通常のラクトバチルス配合にクランベリーを足した女性用。1日のコストは同ブランドの600億と同じ。"
+  note: "6菌株でCFUは合計のみ。L. crispatus などを研究用量で求める人向けの製品ではない。"
+  url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B07B8BSGPL?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/physician-s-choice-women-s-probiotic-50-billion-cfus-30-capsules/114956?rcode=RZK388'

@@ -22,6 +22,44 @@ brand's About page. It is to answer four questions a shopper already has:
 - Amazon Associates tag `ibetterlife-20`, iHerb referral code `RZK388`.
 - Brand palette: emerald `#059669`, deep green `#064e3b`, mint `#ecfdf5`.
 
+## Standing requirements (all content)
+
+**English first, then translate for meaning, not words.** Write the English version first and treat
+it as the authoritative text: a professional nutritionist explaining what the brand makes, how it
+differs and who it suits. Only when the English is final, produce ZH, JA and KO versions. Translation
+is rewriting, not transliteration — aim for 信达雅: faithful to every fact, natural in the target
+language, polished enough to read like native editorial copy. Never carry English word order or
+idioms across.
+
+**Learn from good writing you find.** When research turns up a genuinely well-written brand profile
+or review (Wirecutter, BarBend, Examine, Consumer Reports, a strong brand journal), study how it
+opens, how it frames the brand's real edge, how it handles caveats and how it places links. Borrow
+the moves, never the sentences, and never repeat a claim the label or a study does not support.
+
+**More affiliate links, placed in context.** Beyond the product grid and closing buttons, add
+contextual links in the profile body: the hero product in "What they are known for", the rival in
+"How it compares", the starter product in "Where to start". Every Amazon URL ends with
+`tag=ibetterlife-20`, every iHerb URL with `rcode=RZK388`, and each points at an exact `/dp/<ASIN>`
+or `/pr/<slug>/<id>` page — never a search page. Keep it readable: at most one affiliate link per
+paragraph.
+
+**Resize every downloaded product image to about 400x400.** Save brand-page photos at roughly
+400x400 px so the repo stays small. Fit the product on a square white canvas (letterbox, never crop
+the label) and save as JPEG quality 85:
+
+```powershell
+Add-Type -AssemblyName System.Drawing
+$src=[System.Drawing.Image]::FromFile($in); $b=New-Object System.Drawing.Bitmap 400,400
+$g=[System.Drawing.Graphics]::FromImage($b); $g.Clear([System.Drawing.Color]::White)
+$g.InterpolationMode='HighQualityBicubic'
+$s=[Math]::Min(400/$src.Width,400/$src.Height); $w=[int]($src.Width*$s); $h=[int]($src.Height*$s)
+$g.DrawImage($src,[int]((400-$w)/2),[int]((400-$h)/2),$w,$h); $g.Dispose(); $src.Dispose()
+$e=[System.Drawing.Imaging.ImageCodecInfo]::GetImageEncoders()|Where-Object{$_.MimeType -eq 'image/jpeg'}
+$p=New-Object System.Drawing.Imaging.EncoderParameters 1
+$p.Param[0]=New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.Imaging.Encoder]::Quality),85
+$b.Save($out,$e,$p); $b.Dispose()
+```
+
 ## Step 1: research before writing
 
 Never write from memory. Collect these first, and keep the source of each fact:

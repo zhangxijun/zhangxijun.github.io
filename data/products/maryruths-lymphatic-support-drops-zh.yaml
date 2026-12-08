@@ -1,0 +1,18 @@
+# 单品卡片：MaryRuth's 淋巴支持滴剂（中文版）
+- name: MaryRuth's 有机淋巴支持草本混合液，1 液量盎司（30 毫升），30 份
+  badge: 6 种有机草本
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-organic-lymphatic-support-1-fl-oz.jpg
+  stars: 3
+  rating: 4.4
+  meta:
+    - 每天 1 毫升，一瓶约 30 份
+    - 1180 毫克有机混合物：松果菊、接骨木、西洋蓍草、百里香、蓝马鞭草、没药
+    - USDA 有机、纯素、无酒精、非转基因
+    - 约 $22.99，折合每天约 $0.77
+  tip: "TikTok 上的「淋巴排毒」滴剂：一款传统苦味草本酊剂，不是被证实的淋巴引流方法。"
+  note: "没有任何人体试验证明这些草本能推动淋巴，而且复合配方不标各味草本的单独剂量。"
+  url: 'https://www.amazon.com/dp/B084QD29LR?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B084QD29LR?tag=ibetterlife-20'

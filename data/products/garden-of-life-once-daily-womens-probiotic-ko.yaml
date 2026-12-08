@@ -1,0 +1,20 @@
+# 단일 제품 카드: Garden of Life 여성용 데일리 프로바이오틱스 (한국어판)
+- name: Garden of Life Dr. Formulated 여성용 데일리 프로바이오틱스, 500억 CFU, 30캡슐
+  badge: 500억 CFU, 16균주
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-dr-formulated-once-daily-probiotics-for-women-50-billion-cfu-30-veggie-caps.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 500억 CFU, 16균주, 하루 한 알
+    - 질 건강 연구에 등장하는 L. reuteri와 L. fermentum 포함
+    - 유기농 전식품 프리바이오틱스 섬유
+    - 약 $29.73, 하루 약 $0.99
+  tip: "Garden of Life 데일리 한 알의 여성용 버전. 질 건강 주장의 근거가 되는 두 균주가 들어 있다."
+  note: "30캡슐은 30일분. 여성용은 일반 300억 버전보다 몇 달러 비싸다."
+  url: 'https://www.amazon.com/dp/B00Y8MP4G6?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00Y8MP4G6?tag=ibetterlife-20'
+    - store: iHerb
+      url: 'https://www.iherb.com/pr/garden-of-life-dr-formulated-probiotics-once-daily-women-s-50-billion-30-vegetarian-capsules/64442?rcode=RZK388'

@@ -41,7 +41,7 @@ Against Sports Research, Vital Proteins doses higher per scoop — 20 g versus 1
 
 ## 3. Popular products
 
-The brand's iHerb and Amazon catalogs overlap only partly, and several flavour and size variants are sold on one channel but not the other. Twelve products below cover the formats that can be verified on both, rather than padding the list to fifteen with duplicates of the same powder.
+The brand's iHerb and Amazon catalogs overlap only partly, and several flavour and size variants are sold on one channel but not the other. Eleven products below cover the formats that can be verified on both, rather than padding the list with duplicates of the same powder.
 
 ### 3.1 Collagen peptides
 
@@ -85,15 +85,9 @@ Ten grams of collagen plus hyaluronic acid and vitamin C, built around skin and 
 
 #### Matcha Collagen, 297 g
 
-{{< product-grid data="vital-proteins" item="11" >}}
-
-Ten grams of collagen blended with matcha, for people who already drink green tea daily. Again a half dose relative to the plain powder at a higher price; the matcha is the premium, not the protein.
-
-#### Bone Broth Collagen, Chicken, 454 g
-
 {{< product-grid data="vital-proteins" item="10" >}}
 
-Chicken bone broth powder blended with collagen, savory and mixed into hot water or soup. It is the option for people who do not want collagen in coffee. Despite the joint-oriented marketing, bone broth collagen is not a meaningful source of glucosamine or chondroitin.
+Ten grams of collagen blended with matcha, for people who already drink green tea daily. Again a half dose relative to the plain powder at a higher price; the matcha is the premium, not the protein.
 
 ### 3.3 Creamers and gummies
 
@@ -119,7 +113,7 @@ Four gummies deliver 2.5 g of collagen, plus vitamin C and zinc. That is one ten
 
 #### Collagen Water, Lemon Slice, 8 Pack
 
-{{< product-grid data="vital-proteins" item="12" >}}
+{{< product-grid data="vital-proteins" item="11" >}}
 
 Eight bottles at 10 g of collagen each, ready to drink with no mixing. It costs several times the powder per gram of collagen. The only good reason to buy it is that you will not scoop powder at all.
 

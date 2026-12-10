@@ -1,7 +1,6 @@
 # NatureWise brand page product cards (English).
 # Rendered by {{< product-grid data="naturewise" item="N" >}}
 # Product images: /images/brands/naturewise/<slugified-name>.jpg
-# Retailer buttons use exact-name search links; verify before swapping to /dp/ or /pr/.
 - name: NatureWise Turmeric Curcumin with BioPerine, 500 mg, 120 Capsules
   badge: The flagship turmeric
   retailer: Amazon
@@ -70,39 +69,22 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+berberine&rcode=RZK388
 
-- name: NatureWise Ashwagandha 500 mg, 120 Capsules
+- name: NatureWise Ashwagandha 500 mg, 60 Capsules
   badge: Root extract
   retailer: Amazon
-  image: /images/brands/naturewise/naturewise-ashwagandha-500-mg-120-capsules.jpg
+  image: /images/brands/naturewise/naturewise-ashwagandha-500-mg-60-capsules.jpg
   meta:
-    - 120 capsules (120 servings)
+    - 60 capsules (60 servings)
     - 500 mg ashwagandha root per capsule
-    - Vegan capsule
+    - Vegan capsule, non-GMO
   tip: "500 mg of plain root, not a standardised KSM-66 or Sensoril extract."
   note: "Unstandardised root means the withanolide content varies by batch; a branded extract costs more but is consistent."
-  url: https://www.amazon.com/s?k=naturewise+ashwagandha+500+mg+120+capsules&i=hpc&tag=ibetterlife-20
+  url: https://www.amazon.com/NatureWise-Ashwagandha-L-Theanine-Rhodiola-Everyday/dp/B076W7GTHV?tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+ashwagandha+500+mg+120+capsules&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/NatureWise-Ashwagandha-L-Theanine-Rhodiola-Everyday/dp/B076W7GTHV?tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+ashwagandha&rcode=RZK388
-
-- name: NatureWise Collagen Peptides Unflavored, 454 g
-  badge: Budget collagen powder
-  retailer: Amazon
-  image: /images/brands/naturewise/naturewise-collagen-peptides-unflavored-454-g.jpg
-  meta:
-    - 454 g tub (about 45 servings at 10 g)
-    - 10 g hydrolyzed bovine collagen per scoop
-    - Unflavored, dissolves in hot or cold liquid
-  tip: "A 10 g scoop rather than Vital Proteins' 20 g, but at a much lower cost per gram."
-  note: "Collagen peptides are an incomplete protein; they supplement intake rather than replace a protein source."
-  url: https://www.amazon.com/s?k=naturewise+collagen+peptides+unflavored+454+g&i=hpc&tag=ibetterlife-20
-  links:
-    - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+collagen+peptides+unflavored+454+g&i=hpc&tag=ibetterlife-20
-    - store: iHerb
-      url: https://www.iherb.com/search?kw=naturewise+collagen+peptides&rcode=RZK388
 
 - name: NatureWise Liquid Collagen, 473 mL
   badge: Drinkable collagen
@@ -121,20 +103,20 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+liquid+collagen&rcode=RZK388
 
-- name: NatureWise Omega-3 Fish Oil 2,000 mg, 120 Softgels
-  badge: Basic fish oil
+- name: NatureWise Omega 3 Fish Oil 1000mg with Vitamin E, EPA & DHA, 180 Softgels
+  badge: Standard-dose fish oil
   retailer: Amazon
-  image: /images/brands/naturewise/naturewise-omega-3-fish-oil-2000-mg-120-softgels.jpg
+  image: /images/brands/naturewise/naturewise-omega-3-fish-oil-1000-mg-with-vitamin-e-180-softgels.jpg
   meta:
-    - 120 softgels (60 servings at 2 softgels)
-    - 2,000 mg fish oil per serving
-    - Molecularly distilled, no fishy aftertaste claim
-  tip: "Label the total oil, not the EPA and DHA; check those numbers before comparing."
-  note: "A budget fish oil; concentrated brands deliver more EPA and DHA per softgel for a similar price."
-  url: https://www.amazon.com/s?k=naturewise+omega-3+fish+oil+2000+mg+120+softgels&i=hpc&tag=ibetterlife-20
+    - 180 softgels (90 servings at 2 softgels)
+    - 1,000 mg fish oil per 2 softgels with EPA, DHA and vitamin E
+    - Molecularly distilled
+  tip: "180 softgels is a three-month supply at two a day; check the EPA and DHA numbers before comparing."
+  note: "Total fish oil weight on the label is not the EPA plus DHA; those are the two numbers that matter."
+  url: https://www.amazon.com/dp/B0C5F4PN8R?tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+omega-3+fish+oil+2000+mg+120+softgels&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/dp/B0C5F4PN8R?tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+omega-3+fish+oil&rcode=RZK388
 
@@ -155,37 +137,37 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+vitamin+d3+5000&rcode=RZK388
 
-- name: NatureWise Vitamin C 1,000 mg, 240 Tablets
-  badge: Bulk vitamin C
+- name: NatureWise Vitamin C 1000mg Supplement, Immune Support, 120 Vegan Capsules
+  badge: Daily vitamin C
   retailer: Amazon
-  image: /images/brands/naturewise/naturewise-vitamin-c-1000-mg-240-tablets.jpg
+  image: /images/brands/naturewise/naturewise-vitamin-c-1000-mg-120-tablets.jpg
   meta:
-    - 240 tablets (240 servings)
-    - 1,000 mg vitamin C (ascorbic acid) per tablet
-    - Vegan, non-GMO
-  tip: "One tablet is a gram, which is the dose used in most immune studies."
+    - 120 vegan capsules (120 servings)
+    - 1,000 mg vitamin C per capsule
+    - Immune support formula
+  tip: "One capsule a day is a full gram, which is the dose used in most immune studies."
   note: "Ascorbic acid can upset an empty stomach; a buffered form costs more but is gentler."
-  url: https://www.amazon.com/s?k=naturewise+vitamin+c+1000+mg+240+tablets&i=hpc&tag=ibetterlife-20
+  url: https://www.amazon.com/dp/B0DB3MDK8B?tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+vitamin+c+1000+mg+240+tablets&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/dp/B0DB3MDK8B?tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+vitamin+c+1000&rcode=RZK388
 
-- name: NatureWise Magnesium Glycinate, 120 Capsules
+- name: NatureWise Magnesium Glycinate 625mg, Sleep & Muscle Support, 30 Capsules
   badge: Chelated magnesium
   retailer: Amazon
-  image: /images/brands/naturewise/naturewise-magnesium-glycinate-120-capsules.jpg
+  image: /images/brands/naturewise/naturewise-magnesium-glycinate-30-capsules.jpg
   meta:
-    - 120 capsules (60 servings at 2 capsules)
-    - 200 mg elemental magnesium as glycinate per 2 capsules
-    - Gentle on the stomach
-  tip: "The glycinate form at a mid-market price, which is unusual for a budget brand."
-  note: "Two capsules for 200 mg; check whether the label says elemental magnesium or the compound weight."
-  url: https://www.amazon.com/s?k=naturewise+magnesium+glycinate+120+capsules&i=hpc&tag=ibetterlife-20
+    - 30 capsules (30 servings)
+    - 625 mg magnesium glycinate per capsule
+    - Sleep and muscle support formula
+  tip: "Glycinate is one of the better-absorbed magnesium forms and is gentle on the stomach."
+  note: "625 mg is the compound weight, not elemental magnesium; elemental dose is lower, so check the label carefully."
+  url: https://www.amazon.com/gp/aw/d/B0DZS2QSH9?tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+magnesium+glycinate+120+capsules&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/gp/aw/d/B0DZS2QSH9?tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+magnesium+glycinate&rcode=RZK388
 
@@ -206,23 +188,6 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+probiotics+30+billion&rcode=RZK388
 
-- name: NatureWise Apple Cider Vinegar 1,000 mg, 120 Capsules
-  badge: ACV without the shot
-  retailer: Amazon
-  image: /images/brands/naturewise/naturewise-apple-cider-vinegar-1000-mg-120-capsules.jpg
-  meta:
-    - 120 capsules (60 servings at 2 capsules)
-    - 1,000 mg apple cider vinegar powder per 2 capsules
-    - With cayenne and lemon, no liquid
-  tip: "Capsules avoid the taste and the tooth enamel contact that liquid ACV causes."
-  note: "Evidence for ACV on weight or blood sugar is weak and mostly from small studies."
-  url: https://www.amazon.com/s?k=naturewise+apple+cider+vinegar+1000+mg+120+capsules&i=hpc&tag=ibetterlife-20
-  links:
-    - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+apple+cider+vinegar+1000+mg+120+capsules&i=hpc&tag=ibetterlife-20
-    - store: iHerb
-      url: https://www.iherb.com/search?kw=naturewise+apple+cider+vinegar&rcode=RZK388
-
 - name: NatureWise Melatonin 5 mg, 120 Tablets
   badge: Higher-dose melatonin
   retailer: Amazon
@@ -239,20 +204,3 @@
       url: https://www.amazon.com/s?k=naturewise+melatonin+5+mg+120+tablets&i=hpc&tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=naturewise+melatonin+5+mg&rcode=RZK388
-
-- name: NatureWise CoQ10 100 mg, 120 Softgels
-  badge: Budget CoQ10
-  retailer: Amazon
-  image: /images/brands/naturewise/naturewise-coq10-100-mg-120-softgels.jpg
-  meta:
-    - 120 softgels (120 servings)
-    - 100 mg ubiquinone per softgel
-    - Oil-based softgel
-  tip: "Four months of CoQ10 at the standard 100 mg dose for a low price."
-  note: "Ubiquinone needs fat to absorb; take it with a meal. Ubiquinol is the pricier pre-converted form."
-  url: https://www.amazon.com/s?k=naturewise+coq10+100+mg+120+softgels&i=hpc&tag=ibetterlife-20
-  links:
-    - store: Amazon
-      url: https://www.amazon.com/s?k=naturewise+coq10+100+mg+120+softgels&i=hpc&tag=ibetterlife-20
-    - store: iHerb
-      url: https://www.iherb.com/search?kw=naturewise+coq10&rcode=RZK388

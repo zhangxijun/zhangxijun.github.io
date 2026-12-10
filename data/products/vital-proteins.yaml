@@ -155,23 +155,6 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=vital+proteins+collagen+creamer+coconut&rcode=RZK388
 
-- name: Vital Proteins Bone Broth Collagen, Chicken, 454 g
-  badge: Broth plus collagen
-  retailer: Amazon
-  image: /images/brands/vital-proteins/vital-proteins-bone-broth-collagen-chicken-454-g.jpg
-  meta:
-    - 454 g tub (about 30 servings at 15 g)
-    - Chicken bone broth powder blended with collagen
-    - Savory, mixes into hot water or soup
-  tip: "The savory option for people who do not want collagen in coffee."
-  note: "Bone broth collagen is not a meaningful source of glucosamine or chondroitin despite the joint marketing."
-  url: https://www.amazon.com/s?k=vital+proteins+bone+broth+collagen+chicken+454+g&i=hpc&tag=ibetterlife-20
-  links:
-    - store: Amazon
-      url: https://www.amazon.com/s?k=vital+proteins+bone+broth+collagen+chicken+454+g&i=hpc&tag=ibetterlife-20
-    - store: iHerb
-      url: https://www.iherb.com/search?kw=vital+proteins+bone+broth+collagen&rcode=RZK388
-
 - name: Vital Proteins Matcha Collagen, 297 g
   badge: Collagen plus matcha
   retailer: Amazon

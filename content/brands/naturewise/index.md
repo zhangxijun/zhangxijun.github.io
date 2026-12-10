@@ -11,7 +11,7 @@ founded: 2012
 hq: Southern California
 parent: Independently held
 price_tier: Mid
-best_for: Turmeric blends, berberine, collagen powder, budget basics
+best_for: Turmeric blends, berberine, collagen, budget basics
 amazon: https://www.amazon.com/s?k=naturewise&i=hpc&tag=ibetterlife-20
 iherb: https://www.iherb.com/c/naturewise?rcode=RZK388
 ---
@@ -69,75 +69,57 @@ A spice blend with saffron added, shifting the marketing from joints toward mood
 
 500 mg berberine HCl per capsule, the plant compound most often compared to metformin in blood-sugar research. The dose is meaningful, and so is the caution: berberine interacts with several medications and is not for use in pregnancy. Clear it with a clinician before starting.
 
-#### Ashwagandha 500 mg, 120 Capsules
+#### Ashwagandha 500 mg, 60 Capsules
 
 {{< product-grid data="naturewise" item="5" >}}
 
-500 mg of plain ashwagandha root, not a standardised KSM-66 or Sensoril extract. Unstandardised root means the withanolide content varies batch to batch. A branded extract costs more but is the version used in most trials.
+500 mg of plain ashwagandha root per capsule, not a standardised KSM-66 or Sensoril extract. Unstandardised root means the withanolide content varies batch to batch. A branded extract costs more but is the version used in most trials. The 60-count bottle here is a two-month supply at one capsule a day.
 
 ### 3.3 Collagen
 
-#### Collagen Peptides Unflavored, 454 g
-
-{{< product-grid data="naturewise" item="6" >}}
-
-A 10 g scoop of hydrolysed bovine collagen at a much lower cost per gram than Vital Proteins' 20 g scoop. The dose is smaller, so you may need two scoops for a 20 g serving. Collagen peptides are an incomplete protein and supplement intake rather than replace a protein source.
-
 #### Liquid Collagen, 473 mL
 
-{{< product-grid data="naturewise" item="7" >}}
+{{< product-grid data="naturewise" item="6" >}}
 
 Drinkable collagen with vitamin C, no mixing required. Liquid formats cost far more per gram of collagen than powder, and many are mostly water and flavour. Compare the collagen grams per serving, not the bottle size.
 
 ### 3.4 Basics
 
-#### Omega-3 Fish Oil 2,000 mg, 120 Softgels
+#### Omega 3 Fish Oil 1000mg with Vitamin E, EPA & DHA, 180 Softgels
 
-{{< product-grid data="naturewise" item="8" >}}
+{{< product-grid data="naturewise" item="7" >}}
 
-A budget fish oil labelled by total oil weight, not by EPA and DHA. Check those two numbers before comparing: concentrated brands often deliver more omega-3 per softgel at a similar price.
+1,000 mg fish oil per two softgels with added vitamin E, molecularly distilled. The 180-count bottle is a three-month supply at two a day. As with all fish oils, look past the total oil weight on the label to the EPA and DHA numbers — those are the two omega-3s that matter.
 
 #### Vitamin D3 5,000 IU, 360 Softgels
 
-{{< product-grid data="naturewise" item="9" >}}
+{{< product-grid data="naturewise" item="8" >}}
 
 A full year of 5,000 IU D3 softgels in olive oil for one of the lowest prices per softgel. That is a correction dose, not a maintenance dose — test your level rather than taking it indefinitely.
 
-#### Vitamin C 1,000 mg, 240 Tablets
+#### Vitamin C 1000mg Supplement, Immune Support, 120 Vegan Capsules
+
+{{< product-grid data="naturewise" item="9" >}}
+
+1,000 mg vitamin C per vegan capsule, one a day, for a 120-day supply. Ascorbic acid at this dose is standard in most immune studies. It can upset an empty stomach; a buffered form costs more but is gentler.
+
+#### Magnesium Glycinate 625mg, Sleep & Muscle Support, 30 Capsules
 
 {{< product-grid data="naturewise" item="10" >}}
 
-1,000 mg ascorbic acid per tablet, 240 servings. One tablet is a full gram, the dose used in most immune studies. Ascorbic acid can upset an empty stomach; a buffered form costs more but is gentler.
-
-#### Magnesium Glycinate, 120 Capsules
-
-{{< product-grid data="naturewise" item="11" >}}
-
-200 mg elemental magnesium as glycinate per two capsules, at a mid-market price that is unusual for a budget brand. Check the label wording carefully: it should state elemental magnesium, not the compound weight, or the real dose is lower than it looks.
-
-#### CoQ10 100 mg, 120 Softgels
-
-{{< product-grid data="naturewise" item="15" >}}
-
-100 mg ubiquinone per oil-based softgel, 120 servings, at a low price. Ubiquinone needs dietary fat to absorb, so take it with a meal. Ubiquinol is the pricier pre-converted form for people over 60.
+625 mg magnesium glycinate per capsule, once daily. Glycinate is one of the better-absorbed magnesium forms and is gentler on the stomach than oxide. The label number is compound weight, not elemental magnesium, so the real elemental dose is lower than 625 mg — check before comparing with other brands.
 
 ### 3.5 Gut and lifestyle
 
 #### Probiotics 30 Billion CFU, 30 Delayed-Release Capsules
 
-{{< product-grid data="naturewise" item="12" >}}
+{{< product-grid data="naturewise" item="11" >}}
 
 30 billion CFU in delayed-release capsules, shelf-stable. Delayed-release matters more than the raw CFU number for surviving stomach acid. The weakness is strain disclosure: brands that name specific strains are easier to match to research.
 
-#### Apple Cider Vinegar 1,000 mg, 120 Capsules
-
-{{< product-grid data="naturewise" item="13" >}}
-
-1,000 mg apple cider vinegar powder per two capsules with cayenne and lemon. Capsules avoid the taste and the tooth-enamel contact that liquid ACV causes. Evidence for ACV on weight or blood sugar is weak and mostly from small studies.
-
 #### Melatonin 5 mg, 120 Tablets
 
-{{< product-grid data="naturewise" item="14" >}}
+{{< product-grid data="naturewise" item="12" >}}
 
 5 mg melatonin per tablet, above the 0.5 to 3 mg dose most sleep trials used. If you have not taken melatonin before, start lower; higher doses mainly add next-day grogginess rather than better sleep.
 
@@ -160,4 +142,4 @@ Three limits. First, no independent seal: the quality case rests on the brand's 
 
 ## 6. Buying notes
 
-Buy NatureWise for the turmeric with BioPerine and the berberine, where the formulas are focused and the price is fair. Skip the flavoured turmeric blends, the unstandardised ashwagandha and the fish oil, where specialists beat it on dose transparency. On Amazon, the same product is often sold at several prices by different third-party sellers, so check that the listing ships from NatureWise or Amazon rather than an unknown reseller before buying.
+Buy NatureWise for the turmeric with BioPerine and the berberine, where the formulas are focused and the price is fair. Skip the flavoured turmeric blends and the unstandardised ashwagandha, where specialists beat it on dose transparency. On Amazon, the same product is often sold at several prices by different third-party sellers, so check that the listing ships from NatureWise or Amazon rather than an unknown reseller before buying.

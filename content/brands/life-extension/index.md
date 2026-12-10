@@ -91,17 +91,17 @@ One capsule for 500 mg of magnesium from oxide, citrate and succinate — one of
 
 ### 3.4 Vitamins
 
-#### Vitamin D3 5,000 IU, 100 Softgels
+#### Vitamin D3 5,000 IU, 60 Softgels
 
 {{< product-grid data="life-extension" item="8" >}}
 
 5,000 IU per oil-based softgel, the standard short-term dose for correcting a low blood level. It is not meant for indefinite daily use without testing; 1,000 to 2,000 IU is the maintenance range for most adults.
 
-#### Vitamin B12 Methylcobalamin 1,000 mcg, 90 Nuggets
+#### Vitamin B12 Methylcobalamin 500 mcg, 100 Nuggets
 
 {{< product-grid data="life-extension" item="9" >}}
 
-1,000 mcg methylcobalamin in a cherry lozenge. Lozenge delivery bypasses the stomach, which is the entire point for people whose B12 absorption is impaired by metformin or acid reducers. Swallowing it whole wastes that advantage.
+500 mcg methylcobalamin in a cherry lozenge. Lozenge delivery bypasses the stomach, which is the entire point for people whose B12 absorption is impaired by metformin or acid reducers. Swallowing it whole wastes that advantage.
 
 #### BioActive Folate and Vitamin B12, 90 Vegetarian Capsules
 
@@ -109,11 +109,11 @@ One capsule for 500 mg of magnesium from oxide, citrate and succinate — one of
 
 1,000 mcg L-methylfolate plus 300 mcg methylcobalamin, both already in active form. It is the pair most often used for homocysteine and nerve support. If you already take a methylated B complex, this duplicates two of its ingredients.
 
-#### Vitamin K2 (MK-7) 100 mcg, 90 Vegetarian Capsules
+#### Vitamin K2 (MK-7) 45 mcg, 90 Vegetarian Capsules
 
 {{< product-grid data="life-extension" item="11" >}}
 
-100 mcg MK-7 per capsule, once a day. MK-7 has a longer half-life than MK-4, so a single daily capsule is enough. Anyone on warfarin should clear vitamin K with their doctor first, because it interacts directly.
+45 mcg MK-7 per capsule, once a day. MK-7 has a longer half-life than MK-4, so a single daily capsule is enough. Anyone on warfarin should clear vitamin K with their doctor first, because it interacts directly.
 
 ### 3.5 Sleep and specialty
 

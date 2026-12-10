@@ -121,37 +121,37 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=life+extension+neuro-mag&rcode=RZK388
 
-- name: Life Extension Vitamin D3 5,000 IU, 100 Softgels
+- name: Life Extension Vitamin D3 5,000 IU, 60 Softgels
   badge: Correction-dose D3
   retailer: Amazon
-  image: /images/brands/life-extension/life-extension-vitamin-d3-5000-iu-100-softgels.jpg
+  image: /images/brands/life-extension/life-extension-vitamin-d3-5000-iu-60-softgels.jpg
   meta:
-    - 100 softgels (100 servings)
+    - 60 softgels (60 servings)
     - 5,000 IU vitamin D3 per softgel
     - Oil-based softgel
   tip: "5,000 IU is the standard short-term correction dose for a low blood level."
   note: "Not for indefinite daily use without testing; 1,000 to 2,000 IU is the maintenance range for most adults."
-  url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+100+softgels&i=hpc&tag=ibetterlife-20
+  url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+60+softgels&i=hpc&tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+100+softgels&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/s?k=life+extension+vitamin+d3+5000+iu+60+softgels&i=hpc&tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=life+extension+vitamin+d3+5000&rcode=RZK388
 
-- name: Life Extension Vitamin B12 Methylcobalamin 1,000 mcg, 90 Nuggets
+- name: Life Extension Vitamin B12 Methylcobalamin 500 mcg, 100 Nuggets
   badge: Methyl B12 lozenges
   retailer: Amazon
-  image: /images/brands/life-extension/life-extension-vitamin-b12-methylcobalamin-1000-mcg-90-nuggets.jpg
+  image: /images/brands/life-extension/life-extension-vitamin-b12-methylcobalamin-500-mcg-100-nuggets.jpg
   meta:
-    - 90 chewable nuggets (90 servings)
-    - 1,000 mcg methylcobalamin per nugget
+    - 100 chewable nuggets (100 servings)
+    - 500 mcg methylcobalamin per nugget
     - Cherry flavour, dissolves in the mouth
   tip: "The methyl form matters for anyone with a B12 absorption problem, including metformin users."
   note: "Lozenge delivery bypasses the stomach, which is the point; swallowing them whole wastes the advantage."
-  url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+1000+mcg+90+nuggets&i=hpc&tag=ibetterlife-20
+  url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+500+mcg+100+nuggets&i=hpc&tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+1000+mcg+90+nuggets&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/s?k=life+extension+vitamin+b12+methylcobalamin+500+mcg+100+nuggets&i=hpc&tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=life+extension+b12+methylcobalamin&rcode=RZK388
 
@@ -172,20 +172,20 @@
     - store: iHerb
       url: https://www.iherb.com/search?kw=life+extension+bioactive+folate&rcode=RZK388
 
-- name: Life Extension Vitamin K2 (MK-7) 100 mcg, 90 Vegetarian Capsules
+- name: Life Extension Vitamin K2 (MK-7) 45 mcg, 90 Vegetarian Capsules
   badge: MK-7 for arteries and bone
   retailer: Amazon
-  image: /images/brands/life-extension/life-extension-vitamin-k2-mk-7-100-mcg-90-vegetarian-capsules.jpg
+  image: /images/brands/life-extension/life-extension-vitamin-k2-mk-7-45-mcg-90-vegetarian-capsules.jpg
   meta:
     - 90 vegetarian capsules (90 servings)
-    - 100 mcg vitamin K2 as MK-7 per capsule
+    - 45 mcg vitamin K2 as MK-7 per capsule
     - Once daily
   tip: "MK-7 has a longer half-life than MK-4, so one capsule a day is enough."
   note: "Check with a doctor if you take warfarin; vitamin K interacts with it directly."
-  url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+100+mcg+90+capsules&i=hpc&tag=ibetterlife-20
+  url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+45+mcg+90+capsules&i=hpc&tag=ibetterlife-20
   links:
     - store: Amazon
-      url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+100+mcg+90+capsules&i=hpc&tag=ibetterlife-20
+      url: https://www.amazon.com/s?k=life+extension+vitamin+k2+mk-7+45+mcg+90+capsules&i=hpc&tag=ibetterlife-20
     - store: iHerb
       url: https://www.iherb.com/search?kw=life+extension+vitamin+k2+mk-7&rcode=RZK388
 

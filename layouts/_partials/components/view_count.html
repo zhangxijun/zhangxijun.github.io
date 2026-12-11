@@ -1,7 +1,10 @@
-{{- /* GoatCounter per-page view count. Hidden until a site code is configured. */ -}}
+{{- /* GoatCounter per-page view count. Hidden until a site code is configured.
+
+  浏览量暂时只在大于 0 时显示：
+  - 分隔用的「·」放进同一个 span，避免数字隐藏后留下一个孤零零的点
+  - 读取到的数字为 0 或无效时直接 return，整段（含分隔点）都不出现 */ -}}
 {{- with site.Params.ibetterlife.goatcounter }}
-<span class="mx-1">·</span>
-<span class="wc-views" data-site="{{ . }}" data-path="{{ $.RelPermalink }}" hidden></span>
+<span class="wc-views mx-1" data-site="{{ . }}" data-path="{{ $.RelPermalink }}" hidden></span>
 <script>
   (function () {
     var el = document.currentScript.previousElementSibling;
@@ -10,9 +13,11 @@
     fetch(url)
       .then(function (r) { return r.json(); })
       .then(function (d) {
-        if (!d || !d.count) return;
+        // 只保留数字再判断，GoatCounter 有时返回 "0"、有时返回空串或带千分位
+        var digits = d && String(d.count || "").replace(/[^0-9]/g, "");
+        if (!digits || parseInt(digits, 10) === 0) return;
         var template = '{{ i18n "view_count" "__COUNT__" | safeJS }}';
-        el.textContent = template.replace("__COUNT__", d.count);
+        el.textContent = "· " + template.replace("__COUNT__", d.count);
         el.hidden = false;
       })
       .catch(function () {});

@@ -381,6 +381,26 @@ powershell -ExecutionPolicy Bypass -File .trae/skills/cps-article/assets/cover-t
 local preview server, never open the page in a browser, and never take screenshots to confirm
 layout, tables, images or CTA styling. File-level checks and the build below are enough.
 
+### 发布前图片检查清单
+
+每次推送前逐项检查，任何一项失败都先修复再发布：
+
+- **封面文字无乱码**：逐张查看本次新增或重做的封面，标题不得出现 `param(`、`$m`、
+  `ToUpper()` 等脚本片段或其他乱码。批量生成时使用明确的中英文标题；不要在 PowerShell 5
+  的 `-replace` 中传入 `{ param($m) ... }` 脚本块来生成标题。可把多张封面拼成一张检查图，
+  一次性核对。
+- **商品图路径与品牌目录一致**：数据卡中的 `image:` 必须指向真实存在的
+  `/images/brands/<brand-slug>/<file>.jpg`，品牌目录、文件名和扩展名都要完全一致。不要把
+  One A Day、MaryRuth's 等其他品牌的图片留在 Vitafusion 目录；移动文件后同时检查旧路径是否
+  仍被其他数据卡引用。
+- **商品图尺寸与真实格式合规**：本次新增或替换的商品图必须能正常解码，统一为 400×400、
+  白底、JPEG quality 85。使用 Pillow / System.Drawing 检查真实格式和尺寸，不能只看 `.jpg`
+  后缀；缩放时居中补白，不裁掉瓶身或标签。
+- **全站本地图片引用零缺失**：扫描 `data/products/*.yaml` 中所有以 `/images/` 开头的引用，
+  映射到 `static/` 后逐个 `Test-Path`，缺失数必须为 0。新增、移动、重命名图片后都要重跑。
+- **发布目录包含修复后的资源**：Hugo 构建成功后，除检查文章 HTML 中的图片路径外，还要确认
+  `public/` 下对应图片实际存在；不能只验证源文件存在。
+
 1. `hugo --noBuildLock --gc --minify` — zero errors. This is a compile check, not a visual review.
 2. Check `public/blog/<slug>/index.html` contains the card and the affiliate parameter
    (`rcode=RZK388` or `tag=ibetterlife-20`).

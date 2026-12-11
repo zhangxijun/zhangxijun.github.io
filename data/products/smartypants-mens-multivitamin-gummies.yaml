@@ -1,0 +1,16 @@
+# Single-product data for the SmartyPants Men's Plus Multivitamin Gummies review.
+- name: SmartyPants Men's Plus Multivitamin Gummies, Raspberry Lemonade, 90 Gummies
+  badge: 19 nutrients + 104 mg omega-3s
+  retailer: Amazon
+  image: /images/brands/smartypants/smartypants-mens-multivitamin-gummies.jpg
+  meta:
+    - 90 gummies; 3 per day for a 30-day supply
+    - Vitamin D3 40 mcg (1,600 IU) and zinc 11 mg per serving
+    - 104 mg total omega-3s, including 55 mg DHA and 28 mg EPA
+    - 3 g added sugar; no iron, calcium or magnesium
+  tip: "A one-bottle option for men who want a gummy multi with methylfolate, methylcobalamin and algal omega-3s."
+  note: "The omega-3 dose is modest, and three gummies a day means each bottle lasts only 30 days."
+  url: 'https://www.amazon.com/dp/B0DM3G925Y?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0DM3G925Y?tag=ibetterlife-20'

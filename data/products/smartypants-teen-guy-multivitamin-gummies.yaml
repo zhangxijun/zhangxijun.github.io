@@ -1,0 +1,15 @@
+- name: SmartyPants Teen Guy Plus Multivitamin Gummies, Pineapple Orange, 60 Gummies
+  badge: 23 daily nutrients
+  retailer: Amazon
+  image: /images/brands/smartypants/smartypants-teen-guy-multivitamin-gummies.jpg
+  meta:
+    - 60 gummies; 2 daily; 30-day supply
+    - 23 daily nutrients; 65 mg total Omega-3 per serving
+    - 20 mcg (800 IU) vitamin D3; 45 mg DHA
+    - Official site: $28.99 before shipping on December 11, 2026
+  tip: "For ages 13–18 who want a gummy instead of swallowing tablets or capsules."
+  note: "Only 65 mg total Omega-3; no iron, calcium or magnesium, and 3 g added sugar per serving."
+  url: "https://www.amazon.com/dp/B0DV7YKYHM?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0DV7YKYHM?tag=ibetterlife-20"

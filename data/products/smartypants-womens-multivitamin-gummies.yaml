@@ -1,0 +1,15 @@
+- name: SmartyPants Women's Plus Multivitamin Gummies, 90 Count
+  badge: 21 nutrients + omega-3 + CoQ10
+  retailer: Amazon
+  image: /images/brands/smartypants/smartypants-womens-multivitamin-gummies.jpg
+  meta:
+    - 90 gummies; 3 per day; 30-day supply
+    - 104 mg total omega-3s and 30 mg CoQ10 per serving
+    - Methylfolate and methylcobalamin; no iron, calcium or magnesium
+    - Brand-site one-time price $29.99 on December 11, 2026, before shipping
+  tip: "A chewable three-in-one routine for women who want a multi with modest omega-3 and CoQ10 amounts."
+  note: "Three gummies per day; 3 g added sugar and bovine gelatin; not a prenatal or high-dose omega-3."
+  url: 'https://www.amazon.com/dp/B0DCZX7XSJ?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0DCZX7XSJ?tag=ibetterlife-20'

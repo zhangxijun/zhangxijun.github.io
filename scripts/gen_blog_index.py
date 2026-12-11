@@ -56,6 +56,7 @@ BRAND_FROM_SLUG = {
     'resilia': 'Resilia',
     'ritual': 'Ritual',
     'sports-research': 'Sports Research',
+    'smartypants': 'SmartyPants',
     'thorne': 'Thorne',
     'triquetra': 'Triquetra Health',
     'vital-proteins': 'Vital Proteins',

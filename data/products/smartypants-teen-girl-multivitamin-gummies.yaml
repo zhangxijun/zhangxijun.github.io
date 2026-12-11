@@ -1,0 +1,15 @@
+- name: SmartyPants Teen Girl Plus Multivitamin Gummies, Mango Orange, 60 Gummies
+  badge: 2000 IU vitamin D3 + methylfolate
+  retailer: Amazon
+  image: /images/brands/smartypants/smartypants-teen-girl-multivitamin-gummies.jpg
+  meta:
+    - 60 gummies / 30-day supply (2 daily, ages 13-18)
+    - 21 daily nutrients; 65 mg omega-3s with 45 mg DHA
+    - 400 mcg DFE folate as methylfolate; B12 as methylcobalamin
+    - Certified Gluten Free and Certified Free From 9 major allergens
+  tip: "For teens who prefer a two-gummy routine and have already assessed their mineral needs."
+  note: "No iron, calcium, or magnesium; 3 g added sugar per serving."
+  url: "https://www.amazon.com/dp/B0DV7YFT2M?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0DV7YFT2M?tag=ibetterlife-20"

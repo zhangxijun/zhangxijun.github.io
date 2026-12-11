@@ -1,0 +1,15 @@
+- name: OLLY Kids Multivitamin & Probiotic Gummy, Digestive Support, 100 Count
+  badge: Multivitamin + probiotic in one gummy
+  retailer: Amazon
+  image: /images/brands/olly/olly-kids-multivitamin-probiotic.jpg
+  meta:
+    - 100 gummies / 50-day supply (2 per day for ages 4+)
+    - 'Ages 2-3: 1 per day; ages 4+: 2 per day'
+    - Built-in probiotic for digestive support
+    - Gluten-free, non-GMO, no synthetic colors or flavors
+  tip: "The only kids gummy that stacks a daily probiotic into the multivitamin — saves a separate supplement."
+  note: "Contains added sugar and glucose syrup as the first two ingredients; about 2-3 g sugar per serving."
+  url: "https://www.amazon.com/dp/B07H8M6YDK?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B07H8M6YDK?tag=ibetterlife-20"

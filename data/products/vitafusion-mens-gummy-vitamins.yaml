@@ -1,0 +1,15 @@
+- name: Vitafusion Men's Multivitamin Gummies, Yummy Berry Flavor, 120 Gummy Vitamins
+  badge: Men-specific, berry flavor, gluten-free
+  retailer: Amazon
+  image: /images/brands/vitafusion/vitafusion-mens-gummy-vitamins.jpg
+  meta:
+    - 120 gummies / ~60-day supply (2 per day)
+    - For adult men, vitamin D3 and B12 highlighted
+    - Gluten-free, non-GMO
+    - Berry flavor, sugar + glucose syrup sweetened
+  tip: "Men who prefer gummies over tablets and want a men-specific formula without thinking about it."
+  note: "Men's gummy vitamins still contain sugar — about 2-3 g per serving from glucose syrup."
+  url: "https://www.amazon.com/dp/B0DQQRDPKK?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0DQQRDPKK?tag=ibetterlife-20"

@@ -1,0 +1,15 @@
+- name: MaryRuth's Kids Multivitamin Gummies, Sugar-Free, Ages 4+, 60 Count
+  badge: Sugar-free, methylated Bs, kid-friendly
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-kids-sugar-free-gummies.jpg
+  meta:
+    - 60 gummies / 60-day supply (1 per day)
+    - Ages 4+
+    - Methylated folate (5-MTHF) + methylcobalamin B12
+    - Sweetened with erythritol + xylitol, 0 g sugar
+  tip: "The only sugar-free kids gummy that also uses methylated B vitamins — good for MTHFR kids."
+  note: "Erythritol-based sweeteners can cause mild digestive upset if consumed in large quantities."
+  url: "https://www.amazon.com/dp/B07WMX9N2D?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B07WMX9N2D?tag=ibetterlife-20"

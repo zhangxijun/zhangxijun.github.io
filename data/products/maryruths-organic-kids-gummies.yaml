@@ -1,0 +1,15 @@
+- name: MaryRuth's USDA Organic Multivitamin Gummies, Ages 4+, Vegan, Non-GMO, 60 Count
+  badge: USDA Organic, vegan, methylated Bs
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-organic-kids-gummies.jpg
+  meta:
+    - 60 gummies / 30-day supply (2 per day)
+    - Ages 4+
+    - USDA Organic certified, vegan, non-GMO
+    - Contains organic cane sugar and organic glucose syrup
+  tip: "For parents who want organic everything — this is the only kids gummy with USDA Organic certification."
+  note: "The 'organic' sugar is still sugar; about 3-4 g per serving. If sugar-free matters, get the MaryRuth's sugar-free version."
+  url: "https://www.amazon.com/dp/B0BGMGWP14?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0BGMGWP14?tag=ibetterlife-20"

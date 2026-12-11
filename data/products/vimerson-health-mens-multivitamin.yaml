@@ -1,0 +1,17 @@
+# Single-product card: Vimerson Health Men's Daily Multivitamin (English).
+# Rendered by {{< product-grid data="vimerson-health-mens-multivitamin" item="1" >}}
+- name: Vimerson Health Men's Daily Multimineral Multivitamin Supplement, 60 Capsules
+  badge: Iron-free, methylated B vitamins + herbal blends
+  retailer: Amazon
+  image: /images/brands/vimerson-health/vimerson-health-mens-multivitamin-60-capsules.jpg
+  meta:
+    - 60 vegetarian capsules / 30-day supply (2 per day)
+    - Iron-free, fortified with 5-MTHF folate and methylcobalamin B12
+    - Three proprietary blends: antioxidant fruits, immune support, men's health
+    - GMP-certified facility, third-party tested, vegan, non-GMO
+  tip: "Iron-free and methylated Bs make this a sensible choice for men who already get iron from food."
+  note: "Proprietary blends mean no public dose per herb — you know the category, not the milligrams."
+  url: "https://www.amazon.com/dp/B01KE592JU?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B01KE592JU?tag=ibetterlife-20"

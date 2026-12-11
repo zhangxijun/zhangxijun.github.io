@@ -1,0 +1,15 @@
+- name: Nature Made GLP-1 Companion Health Pack, 30 Count, 30 Day Supply
+  badge: GLP-1-specific, 30 daily packets, $0.44/day
+  retailer: Amazon
+  image: /images/brands/nature/nature-made-glp1-companion.jpg
+  meta:
+    - 30 packets / 30-day supply (1 packet per day)
+    - Formulated for GLP-1 weight loss users
+    - Contains vitamin D3, B12, calcium, magnesium
+    - Gluten-free
+  tip: "The only multivitamin explicitly formulated for GLP-1 users — cheap insurance against nutrient gaps."
+  note: "GLP-1 users should still get blood work; this is broad coverage, not targeted replacement."
+  url: "https://www.amazon.com/dp/B0FMJ5T8S9?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0FMJ5T8S9?tag=ibetterlife-20"

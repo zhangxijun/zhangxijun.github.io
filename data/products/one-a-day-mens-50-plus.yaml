@@ -1,0 +1,15 @@
+- name: One A Day Men's 50+ Healthy Advantage Multivitamin, 200 Count
+  badge: Iron-free, lycopene for prostate, 200 days
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-50-plus.jpg
+  meta:
+    - 200 tablets / 200-day supply
+    - Iron-free (appropriate for men 50+)
+    - Added lycopene for prostate support
+    - Amazon's Choice badge
+  tip: "The best basic 50+ formula if you want zero-thought daily coverage and lycopene for prostate health."
+  note: "Lycopene is included but at undisclosed dose — you are paying for the category, not verified milligrams."
+  url: "https://www.amazon.com/dp/B09KF8MKB8?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B09KF8MKB8?tag=ibetterlife-20"

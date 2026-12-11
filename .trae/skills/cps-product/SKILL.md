@@ -14,6 +14,74 @@ to answer "is this specific bottle worth buying?" — not to rank ten of them.
 | Length | 1,800-2,500 words | **900-1,500 words** | 300-500 words |
 | Reader question | "which one should I buy?" | **"is this one any good?"** | "what is on sale now?" |
 
+## 0. 先检查：这个产品写过吗？
+
+在动手写之前，必须先确认项目里是否已经有过该产品的文章或数据卡。跳过这一步等于重复劳动。
+
+### 检查方法
+
+1. **从 URL 提取唯一标识**：
+   - Amazon: `/dp/<ASIN>` 或 `/gp/product/<ASIN>` → 记下 ASIN
+   - iHerb: `/pr/<slug>/<id>` → 记下 `<id>`（数字）
+   - 其他平台: 记下产品名称里最独特的关键词（品牌 + 活性成分 + 规格）
+
+2. **全文项目搜索**（PowerShell 或工具链）：
+   ```powershell
+   # 搜 ASIN（Amazon）
+   Select-String -Path "e:\ibetterlife\content\blog\*\*.md","e:\ibetterlife\data\products\*.yaml" -Pattern "<ASIN>" -SimpleMatch
+   # 搜 iHerb product ID
+   Select-String -Path "e:\ibetterlife\content\blog\*\*.md","e:\ibetterlife\data\products\*.yaml" -Pattern "<ID>" -SimpleMatch
+   # 搜品牌 + 产品关键词
+   Select-String -Path "e:\ibetterlife\content\blog\*\*.md","e:\ibetterlife\data\products\*.yaml" -Pattern "vimerson|vimerson health"
+   ```
+
+3. **判断结果**：
+   | 搜索结果 | 行动 |
+   |---|---|
+   | 同一 ASIN / product ID 已存在 | **停止，告知用户已写过**，附上已写文章路径 |
+   | 同品牌同品类但不同产品 | 继续写（不同产品独立文章） |
+   | 无任何匹配 | 继续写（全新产品） |
+
+4. **品牌页面和数据卡也一并检查**：
+   ```powershell
+   Test-Path "e:\ibetterlife\content\brands\<brand-slug>\index.md"
+   Test-Path "e:\ibetterlife\data\products\<brand-slug>.yaml"
+   ```
+   如果品牌页面不存在，单品 blog 仍然可以写（数据卡 key 用 `<product-slug>` 而不是 `<brand-slug>`），只是不纳入品牌对照表。
+
+### 为什么这一步不可省
+
+- ASIN / iHerb product ID 是产品的唯一身份证，重复写等于浪费时间
+- 同一品牌的不同产品不冲突（例如 Nature Made D3 和 Nature Made B12 各有各的文章）
+- 写新文章前先跑对照表脚本 `python scripts/gen_blog_index.py`，确认一下
+
+## 0.5 写完后：更新两个本地索引
+
+单品 blog 写完并通过 Hugo 构建验证后，必须更新两个本地索引文件（都以 `.` 开头，git 自动忽略，不发布到 GitHub）：
+
+```powershell
+# 更新单品 blog 索引（品牌、产品、类别、购物链接）
+python scripts/gen_blog_index.py
+
+# 更新品牌-产品对照表（如果新建了品牌页面或品牌数据卡）
+python scripts/gen_brand_index.py
+```
+
+两个脚本的作用：
+
+| 脚本 | 输出 | 作用 |
+|---|---|---|
+| `gen_blog_index.py` | `.blog-product-index.md` | 扫描所有 `content/blog/*/index.md`，提取 frontmatter（title, tags, sidebar_products, dates）和正文里的 `product-grid data="..."`，按类别和品牌分组列出 |
+| `gen_brand_index.py` | `.brand-product-index.md` | 扫描所有 `data/products/<brand>.yaml` 和对应 `content/brands/<brand>/index.md`，列出每个品牌页面下的全部产品卡和单品 blog 匹配关系 |
+
+更新时机：
+
+- **每次新建单品 blog** → 跑 `gen_blog_index.py`
+- **每次新建品牌页面或品牌数据卡** → 跑两个
+- **每次修改产品名称、链接或规格** → 视情况跑对应脚本
+
+这样两个索引文件始终保持最新，方便以后查"哪些产品写过、哪些品牌有哪些数据卡"。
+
 ## Site facts
 
 - Domain `https://ibetterlife.com`, English (US), readers are US shoppers.

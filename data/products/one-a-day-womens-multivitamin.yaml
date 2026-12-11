@@ -1,0 +1,15 @@
+- name: One A Day Multivitamin for Women, Complete Women's Vitamins, 200 Count
+  badge: 200 days, iron included, cheap coverage
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-womens-multivitamin.jpg
+  meta:
+    - 200 tablets / 200-day supply
+    - Includes iron (important for reproductive-age women)
+    - Contains biotin, calcium, folic acid, zinc
+    - One tablet per day, with food
+  tip: "The cheapest way for women to cover basic micronutrients — if you can swallow a tablet."
+  note: "Iron means this formula is not suitable for men or postmenopausal women without iron deficiency."
+  url: "https://www.amazon.com/dp/B09QBKGDLS?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B09QBKGDLS?tag=ibetterlife-20"

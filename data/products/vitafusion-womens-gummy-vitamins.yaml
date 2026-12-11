@@ -1,0 +1,15 @@
+- name: Vitafusion Women's Complete Gummy Vitamins, Yummy Berry Flavor, 120 Gummies
+  badge: Gummy form, gluten-free, biotin + calcium
+  retailer: Amazon
+  image: /images/brands/vitafusion/vitafusion-womens-gummy-vitamins.jpg
+  meta:
+    - 120 gummies / ~60-day supply (2 per day)
+    - Gluten-free, dairy-free
+    - Contains biotin, calcium, zinc, vitamins A, B, C, D, E
+    - Berry flavor, sweetened with sugar + glucose syrup
+  tip: "If you hate swallowing pills, this is one of the better-tasting gummy options for women."
+  note: "Gummy vitamins contain added sugar — about 2-3 g per serving from glucose syrup and sugar."
+  url: "https://www.amazon.com/dp/B0DR8KDZDS?tag=ibetterlife-20"
+  links:
+    - store: Amazon
+      url: "https://www.amazon.com/dp/B0DR8KDZDS?tag=ibetterlife-20"

@@ -1,0 +1,18 @@
+# Single-product data for the Garden of Life Organics Prenatal Gummies review.
+- name: Garden of Life Organics Prenatal Multivitamin Gummies, Berry, 120 Gummies
+  badge: USDA organic gummies
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-organics-prenatal-gummies-120-gummies.jpg
+  stars: 3
+  rating: 4.3
+  meta:
+    - 120 gummies, four a day, 30-day supply
+    - 100% DV folate from organic lemon peel, 800 IU vegan D3 from lichen
+    - B6, B12, 9 organic whole fruits; no synthetic colors or preservatives
+    - About $35.69, roughly $1.19 per day
+  tip: "Certified organic gummy folate and D3 for people who prefer a chewable, animal-free prenatal."
+  note: "Four gummies a day, 30 days per bottle, no iron and about $1.19 a day."
+  url: 'https://www.amazon.com/dp/B06XSD99V3?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B06XSD99V3?tag=ibetterlife-20'

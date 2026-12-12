@@ -1,0 +1,18 @@
+# Single-product data for the Garden of Life Organics Prenatal Multivitamin review.
+- name: Garden of Life Organics Prenatal Multivitamin, 90 Tablets (30 Servings)
+  badge: Organic folate + 27 mg iron
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-organics-prenatal-multivitamin-90-tablets.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 90 tablets, three a day, 30-day supply
+    - 100% DV folate from organic lemon peel, vegan D3 from lichen, 27 mg iron
+    - 30+ organic fruits, vegetables and herbs; ginger, peppermint and lemon blend
+    - About $35.69, roughly $1.19 per day
+  tip: "USDA organic folate, D3 and a full 27 mg of iron with a stomach-soothing ginger blend."
+  note: "Three tablets a day and only 30 days per bottle; more expensive than the Once Daily version."
+  url: 'https://www.amazon.com/dp/B00K5NELM0?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00K5NELM0?tag=ibetterlife-20'

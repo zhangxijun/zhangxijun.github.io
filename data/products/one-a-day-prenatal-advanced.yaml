@@ -1,0 +1,18 @@
+# Single-product data for the One A Day Prenatal Advanced review.
+- name: One A Day Prenatal Advanced, 60 Softgels + 60 Tablets (120 Count Set)
+  badge: Choline + DHA + folic acid
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-prenatal-advanced-120-count.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 60-day supply: one softgel + one tablet daily
+    - Four brain-building nutrients: choline, DHA, folic acid and iron
+    - "#1 OB/GYN multivitamin choice; free of 7 major allergens"
+    - About $30.18, roughly $0.50 per day
+  tip: "One of the few drugstore prenatals that bundles choline with DHA, folic acid and iron - two pills, 60 days."
+  note: "Two pills a day (a softgel and a tablet), and the softgel contains gelatin, so it is not vegetarian."
+  url: 'https://www.amazon.com/dp/B084PHB9WZ?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B084PHB9WZ?tag=ibetterlife-20'

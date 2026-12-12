@@ -1,0 +1,18 @@
+# Single-product data for the MaryRuth's Postnatal & Prenatal Liquid Multivitamin review.
+- name: MaryRuth's Postnatal & Prenatal Liquid Multivitamin, Berry, 16 fl oz
+  badge: Methylfolate, no pills
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-postnatal-prenatal-liquid-multivitamin-16-oz.jpg
+  stars: 3
+  rating: 4.2
+  meta:
+    - 16 fl oz, 1 fl oz (2 tbsp) a day, about 16-day supply
+    - 600 mcg folate as Calcium L-5-MTHF, choline bitartrate, B complex
+    - Vegan, sugar-free, gluten-free; Clean Label Project certified
+    - About $21.10, roughly $1.32 per day
+  tip: "A no-pill liquid with methylfolate and choline for before, during and after pregnancy."
+  note: "Only about 16 days per bottle makes it the priciest per day here; taste and sediment vary."
+  url: 'https://www.amazon.com/dp/B0FJB9S3LH?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0FJB9S3LH?tag=ibetterlife-20'

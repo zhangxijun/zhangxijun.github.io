@@ -1,0 +1,18 @@
+# Single-product data for the MegaFood Baby & Me 2 Prenatal review.
+- name: MegaFood Baby & Me 2 Prenatal Multivitamin, 120 Tablets
+  badge: 300 mg choline + methyl folate
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-baby-and-me-2-prenatal-120-tablets.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 120 tablets, two a day, 60-day supply
+    - 300 mg choline, methyl folate, 18 mg fermented iron bisglycinate
+    - Methylated B12, vitamin D3, plus 330 mg of real food per serving
+    - About $55.18, roughly $0.92 per day
+  tip: "The choline leader among prenatals - 300 mg in a food-based, stomach-friendly formula."
+  note: "Two tablets a day and about $0.92 a day; more expensive than drugstore options."
+  url: 'https://www.amazon.com/dp/B01CQ3E6HG?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B01CQ3E6HG?tag=ibetterlife-20'

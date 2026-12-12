@@ -1,0 +1,18 @@
+# Single-product data for the New Chapter One Daily Prenatal review.
+- name: New Chapter One Daily Prenatal Multivitamin, 30 Tablets
+  badge: Methylfolate + ginger
+  retailer: Amazon
+  image: /images/brands/new-chapter/new-chapter-one-daily-prenatal-30-tablets.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 30 tablets, one a day, 30-day supply
+    - Methylfolate and choline, clinical-dose ginger for morning sickness
+    - Non-GMO, 100% vegetarian, Kosher, gluten-free; take on an empty stomach
+    - About $10.83, roughly $0.36 per day
+  tip: "Methylfolate, choline and ginger in one tablet - gentle enough for an empty stomach."
+  note: "Only 30 days per bottle; no DHA in this formula, so add an omega-3 separately."
+  url: 'https://www.amazon.com/dp/B08RLCCQHQ?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08RLCCQHQ?tag=ibetterlife-20'

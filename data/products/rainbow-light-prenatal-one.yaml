@@ -1,0 +1,18 @@
+# Single-product data for the Rainbow Light Prenatal One+ review.
+- name: Rainbow Light Prenatal One Multivitamin + Probiotics, 150 Tablets
+  badge: 150-day supply
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-prenatal-one-150-tablets.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 150 tablets, one a day, 150-day supply
+    - 600 mcg DFE folate, 27 mg iron, spirulina and kale superfoods
+    - Probiotic blend with Bacillus coagulans, ginger and peppermint
+    - About $35.99, roughly $0.24 per day
+  tip: "Folate, iron and probiotics in one tablet, with a 150-day supply that beats every other price here."
+  note: "One large tablet a day; the probiotic and ginger may not be enough for severe morning sickness."
+  url: 'https://www.amazon.com/dp/B00115BJ30?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00115BJ30?tag=ibetterlife-20'

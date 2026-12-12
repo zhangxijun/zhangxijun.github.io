@@ -1,0 +1,18 @@
+# Single-product data for the One A Day Prenatal Vitamins review.
+- name: One A Day Prenatal Multivitamin with Folic Acid, Iron & Omega-3 DHA, 30 Softgels
+  badge: One softgel a day
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-prenatal-vitamins-30-softgels.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 30 softgels, one a day, 30-day supply
+    - 100% DV iron and vitamin D, 235 mg omega-3 (DHA)
+    - "#1 OB/GYN multivitamin choice; free of dairy, gluten and artificial sweeteners"
+    - About $14.97, roughly $0.50 per day
+  tip: "One softgel covers folic acid, iron and DHA - the simplest drugstore prenatal for a month."
+  note: "Only 30 softgels per bottle and no choline; the softgel contains gelatin."
+  url: 'https://www.amazon.com/dp/B00I97GQV8?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B00I97GQV8?tag=ibetterlife-20'

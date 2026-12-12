@@ -1,0 +1,18 @@
+# Single-product data for the New Chapter One Daily Prenatal 35+ review.
+- name: New Chapter One Daily Prenatal Multivitamin 35+, 30 Tablets
+  badge: Methylfolate, one a day
+  retailer: Amazon
+  image: /images/brands/new-chapter/new-chapter-one-daily-prenatal-35-plus-30-tablets.jpg
+  stars: 4
+  rating: 4.7
+  meta:
+    - 30 tablets, one a day, 30-day supply
+    - Methylfolate and choline, organic ginger for morning sickness
+    - Non-GMO, 100% vegetarian, Kosher, gluten-free; empty-stomach friendly
+    - About $10.83, roughly $0.36 per day
+  tip: "A one-tablet prenatal with methylfolate and choline tailored for women 35 and older."
+  note: "Only 30 tablets per bottle and the 35+ formula is not the right choice under 35."
+  url: 'https://www.amazon.com/dp/B08RL95NJX?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08RL95NJX?tag=ibetterlife-20'

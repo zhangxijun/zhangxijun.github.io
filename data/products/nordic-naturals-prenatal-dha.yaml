@@ -1,0 +1,18 @@
+# Single-product data for the Nordic Naturals Prenatal DHA review.
+- name: Nordic Naturals Prenatal DHA, Omega-3 + Vitamin D3, Unflavored, 90 Softgels
+  badge: "#1 selling omega-3 brand"
+  retailer: Amazon
+  image: /images/brands/nordic-naturals/nordic-naturals-prenatal-dha-90-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 90 softgels, two a day, 45-day supply
+    - DHA + EPA omega-3s and 1,000 IU vitamin D3
+    - Triglyceride form for absorption; unflavored, no fishy burps
+    - About $25.19, roughly $0.56 per day
+  tip: "A purity-tested omega-3 with DHA and D3 - the DHA add-on to pair with a separate prenatal multivitamin."
+  note: "Omega-3 plus D3 only, not a complete prenatal; two softgels a day for 45 days."
+  url: 'https://www.amazon.com/dp/B0058ABILW?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B0058ABILW?tag=ibetterlife-20'

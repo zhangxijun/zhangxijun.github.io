@@ -1,0 +1,18 @@
+# Single-product data for the Vitafusion Prenatal Gummies review.
+- name: Vitafusion Prenatal Vitamin Gummies for Women, 90 Count
+  badge: 50 mg DHA + folate
+  retailer: Amazon
+  image: /images/brands/vitafusion/vitafusion-prenatal-gummies-90-gummies.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 90 gummies, two a day, 45-day supply
+    - 100% DV folate, 50 mg DHA, biotin, iodine and vitamin D
+    - No iron added; raspberry lemonade flavor
+    - About $17.99, roughly $0.40 per day
+  tip: "A tasty gummy prenatal with folate and DHA for people who cannot stomach pills - and it skips iron on purpose."
+  note: "No iron, added sugar, and only 45 days per bottle."
+  url: 'https://www.amazon.com/dp/B003IP8BC8?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B003IP8BC8?tag=ibetterlife-20'

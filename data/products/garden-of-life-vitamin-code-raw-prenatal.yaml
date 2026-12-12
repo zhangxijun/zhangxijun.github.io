@@ -1,0 +1,18 @@
+# Single-product data for the Garden of Life Vitamin Code Raw Prenatal review.
+- name: Garden of Life Vitamin Code Raw Prenatal Multivitamin, 180 Capsules (60 Day Supply)
+  badge: Raw, whole-food prenatal
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-vitamin-code-raw-prenatal-180-capsules.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 180 capsules, three a day, 60-day supply
+    - 100% DV folate and D3, 27 mg gentle iron
+    - 20+ organic fruits and vegetables, probiotics; Non-GMO, NSF gluten-free, Kosher
+    - About $35.69, roughly $0.59 per day
+  tip: "A raw, food-based prenatal with folate, iron and probiotics that you can open and mix into water."
+  note: "Three capsules a day for 60 days; not a one-pill option and iron is present."
+  url: 'https://www.amazon.com/dp/B005JAT3TU?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B005JAT3TU?tag=ibetterlife-20'

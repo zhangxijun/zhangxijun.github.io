@@ -1,0 +1,18 @@
+# Single-product data for the MegaFood Baby & Me 2 Prenatal Minis review.
+- name: MegaFood Baby & Me 2 Prenatal Multivitamin Minis, 120 Mini Tablets
+  badge: 300 mg choline, mini tablets
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-baby-and-me-2-prenatal-minis-120-mini-tablets.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 120 mini tablets, four a day, 30-day supply
+    - 300 mg choline, 18 mg iron, methyl folate, 24 nutrients
+    - 45% smaller tablet than regular Baby & Me 2; take any time
+    - About $55.18, roughly $1.84 per day
+  tip: "The same choline-rich formula as regular Baby & Me 2, but in a 45% smaller tablet."
+  note: "Four mini tablets a day and the highest per-day cost here at roughly $1.84."
+  url: 'https://www.amazon.com/dp/B08SRDP1BR?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B08SRDP1BR?tag=ibetterlife-20'

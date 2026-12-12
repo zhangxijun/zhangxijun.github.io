@@ -1,0 +1,18 @@
+# Single-product data for the Garden of Life Organics Prenatal Once Daily review.
+- name: Garden of Life Organics Prenatal Once Daily Multivitamin, 30 Tablets
+  badge: One a day, USDA organic
+  retailer: Amazon
+  image: /images/brands/garden-of-life/garden-of-life-organics-prenatal-once-daily-30-tablets.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 30 tablets, one a day, 30-day supply
+    - 100% DV folate from organic lemon peel, vegan D3 from lichen
+    - 18 mg iron, B complex, 30+ organic fruits, vegetables and herbs
+    - About $21.33, roughly $0.71 per day
+  tip: "USDA organic folate and D3 in a single daily tablet - a clean, simple prenatal at a fair price."
+  note: "Only 30 days per bottle and 18 mg of iron, which is lower than some prenatals."
+  url: 'https://www.amazon.com/dp/B016O9HCHE?tag=ibetterlife-20'
+  links:
+    - store: Amazon
+      url: 'https://www.amazon.com/dp/B016O9HCHE?tag=ibetterlife-20'

@@ -1,11 +1,13 @@
 # 単品カード：Nature Made 妊婦用マルチビタミン + DHA（日本語版）
 - name: Nature Made 妊婦用マルチビタミン 200 mg DHA 入り、110ソフトジェル
-  badge: 1粒に DHA 入り
+  # badge は最大の強み。# は YAML ではコメント扱いになるため引用符で囲む
+  badge: "Amazon 妊婦用ビタミン部門 1位"
   retailer: Amazon
   image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
   stars: 4
   rating: 4.7
   meta:
+    - "Amazon ベストセラーランキング「妊婦用ビタミン」1位（2026年12月12日確認）"
     - 葉酸と 200 mg DHA 入りの妊婦用マルチビタミン
     - ソフトジェル110粒、1日1粒で110日分
     - USP 認証、グルテンフリー

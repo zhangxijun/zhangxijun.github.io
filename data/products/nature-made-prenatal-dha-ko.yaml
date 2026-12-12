@@ -1,11 +1,13 @@
 # 단일 제품 카드: Nature Made 임산부 종합비타민 + DHA (한국어판)
 - name: Nature Made 임산부 종합비타민, 200 mg DHA 함유, 110 소프트젤
-  badge: 한 알에 DHA까지
+  # badge는 가장 큰 판매 포인트. YAML에서 #은 주석이 되므로 전체를 따옴표로 감쌈
+  badge: "아마존 임산부 비타민 베스트셀러 1위"
   retailer: Amazon
   image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
   stars: 4
   rating: 4.7
   meta:
+    - "아마존 베스트셀러 '임산부 비타민' 1위 (2026년 12월 12일 확인)"
     - 엽산과 200 mg DHA를 담은 임산부 종합비타민
     - 소프트젤 110정, 하루 한 알로 110일분
     - USP 인증, 글루텐 프리

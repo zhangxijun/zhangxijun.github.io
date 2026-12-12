@@ -1,11 +1,13 @@
 # Single-product data for the Nature Made Prenatal + DHA review.
 - name: Nature Made Prenatal Multivitamin with 200 mg DHA, 110 Softgels
-  badge: One softgel with DHA
+  # badge 是商品最强卖点；# 在 YAML 里会变成注释，所以整句加引号
+  badge: "Amazon #1 in Prenatal Vitamins"
   retailer: Amazon
   image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
   stars: 4
   rating: 4.7
   meta:
+    - "Amazon Best Sellers #1 in Prenatal Vitamins (as of Dec 12, 2026)"
     - Prenatal multivitamin with folic acid and 200 mg DHA
     - 110 softgels, 110-day supply, one a day
     - USP Verified, gluten-free

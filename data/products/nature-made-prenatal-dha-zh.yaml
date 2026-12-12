@@ -1,11 +1,13 @@
 # 单品卡片：Nature Made 孕期复合维生素 + DHA（中文版）
 - name: Nature Made 孕期复合维生素，含 200 mg DHA，110 粒软胶囊
-  badge: 一粒软胶囊自带 DHA
+  # badge 是商品最强卖点；# 在 YAML 里会变成注释，所以整句加引号
+  badge: "亚马逊孕期维生素畅销榜第 1"
   retailer: Amazon
   image: /images/brands/nature-made/nature-made-prenatal-with-dha-110-softgels.jpg
   stars: 4
   rating: 4.7
   meta:
+    - "亚马逊 Best Sellers 孕期维生素类第 1（2026 年 12 月 12 日核实）"
     - 孕期复合维生素，含叶酸与 200 mg DHA
     - 110 粒软胶囊，每天一粒，110 天量
     - USP 认证，无麸质

@@ -98,5 +98,25 @@
     .bs-logo span{font-size:17px}
     .bs-body table{display:block;overflow-x:auto;white-space:nowrap}
   }
+  /* Dark mode: every colour above is a light-theme value written into the template,
+     so each one needs a paired override or the text disappears on the dark background. */
+  .dark .bs-crumb{color:#94a3b8}
+  .dark .bs-crumb a{color:#34d399}
+  .dark .bs-hero h1{color:#f1f5f9}
+  .dark .bs-tagline{color:#94a3b8}
+  .dark .bs-logo-img{background:#1e293b;border-color:#334155;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+  .dark .bs-facts{background:#1e293b;border-color:#334155}
+  .dark .bs-facts dt{color:#34d399}
+  .dark .bs-facts dd{color:#e2e8f0}
+  .dark .bs-body{color:#cbd5e1}
+  .dark .bs-body h2{color:#6ee7b7}
+  .dark .bs-body h3{color:#a7f3d0}
+  .dark .bs-body h4{color:#6ee7b7}
+  .dark .bs-body a{color:#34d399}
+  .dark .bs-body strong{color:#f1f5f9}
+  .dark .bs-body img{border-color:#334155;background:#1e293b}
+  .dark .bs-body th{background:#064e3b;color:#ecfdf5}
+  .dark .bs-body td{border-bottom-color:#334155}
+  .dark .bs-body tbody tr:nth-child(even){background:#1e293b}
 </style>
 {{ end }}

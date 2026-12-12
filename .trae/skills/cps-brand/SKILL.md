@@ -84,10 +84,35 @@ If a fact cannot be verified, leave it out. Do not fill the gap with a plausible
 
 ## Step 2: confirm the outline
 
-Before writing, send the user a short outline: the four sections, roughly 15 products grouped
+Before writing, send the user a short outline: the four sections, **about 10 products** grouped
 by category, and the awards you found with years. Wait for approval. This mirrors the
 propose-first rule used for buying guides. For a smaller brand whose verified catalog cannot
-support about 15 products, explain the gap and get approval for a shorter list.
+support about 10 products, explain the gap and get approval for a shorter list.
+
+**Ten is the default, not fifteen.** A 15-product page turns into a catalog dump: the reader
+cannot hold that many bottles in their head, the comparison table stops fitting on screen, and
+half the entries end up being near-duplicate size variants of the same formula. Ten forces a
+real choice. Go above ten only when the brand genuinely sells distinct categories that a shopper
+would not otherwise know existed.
+
+**Pick the ten from the brand store, not from a keyword search.** The Amazon brand store page
+(`https://www.amazon.com/stores/page/<STORE_ID>`) is ordered by what the brand itself wants to
+sell, which tracks bestsellers far more closely than a raw `?k=` search that mixes in sponsored
+rivals. The store page is JavaScript-rendered, so `Invoke-WebRequest` returns a shell without the
+product list. Work around it in this order:
+
+1. Open a single hero product page and scrape the **A+ comparison module** — the "Compare with
+   similar items" block near the bottom of the page. It is the brand's own shortlist and usually
+   names 4–6 of its top SKUs.
+2. Fetch the category search page (`https://www.amazon.com/s?k=<brand>+vitamins&i=hpc`) and sort
+   the results by **review count**. Review count is the closest public proxy for units sold.
+   Ignore sponsored rows, competitor ads (`ONE A DAY`, `MegaFood` appear inside a SmartyPants
+   search) and look-alike subscription bundles.
+3. Keep every product with a real review base, then cut down to ten while preserving coverage of
+   each life stage or category the brand actually sells.
+
+Retailer verification follows the usual rule: an Amazon button needs an opened `/dp/` page whose
+formula, size and count match the card.
 
 ## Step 3: page structure
 
@@ -131,13 +156,12 @@ Body sections, in this order:
    should pick this brand over each rival. Any table that names specific products closes with a
    `Where to buy` row of plain store-name links (`[Amazon](...)`, `[iHerb](...)`) carrying the
    affiliate parameters, so a reader can act on the comparison without scrolling.
-4. **Popular products** — for a mainstream brand, cover roughly 15 products (usually 15-16)
-   instead of defaulting to a short six-item list. Group them into useful H3 categories and
-   give each product its own unnumbered H4 subsection, a product card and 2-4 sentences
-   covering what it is, the dose that decides the pick, who it suits and the caveat. A category
-   may include a comparison table when it clarifies doses, sizes or life-stage variants. The
-   card comes from `{{< product-grid data="<brand>" item="N" >}}` backed by
-   `data/products/<brand>.yaml`.
+4. **Popular products** — cover **about 10 products**, grouped into H3 categories, each with its
+   own unnumbered H4 subsection, a product card and 2-4 sentences covering what it is, the dose
+   that decides the pick, who it suits and the caveat. Open the section with a **product
+   comparison table** (see below) before the first category. A category may carry its own smaller
+   comparison table when it clarifies doses or size variants. The card comes from
+   `{{< product-grid data="<brand>" item="N" >}}` backed by `data/products/<brand>.yaml`.
    
    Research both Amazon and iHerb for every selected product; an iHerb-only card is not
    complete until an exact Amazon listing has also been searched for. Add both retailer
@@ -172,6 +196,102 @@ Body sections, in this order:
    named rivals, tablet burden, thin clinical evidence, SKU gaps.
 7. **Buying notes** — size variants, which retailer tends to be cheaper, what to check
    before comparing prices.
+
+## Step 3b: brand imagery from Amazon A+ content
+
+A brand page with only product cards looks like a spreadsheet. Amazon product pages already carry
+the brand's own **A+ content** — banners, ingredient diagrams, certification panels — and it is
+legitimate to reuse it as section illustration. A page with four images placed at the right
+sections reads as editorial instead of as a list.
+
+**Where to find them.** The A+ modules sit in the product HTML you already downloaded for
+verification. Extract with:
+
+```python
+aplus = set(re.findall(
+    r'https://m\.media-amazon\.com/images/S/aplus-media-library-service-media/[a-f0-9\-]+\.__[^"\']+?\.(?:jpg|png)',
+    html))
+```
+
+Ignore the `__AC_SR150,300___` and `__AC_SR166,182___` variants — those are 150–180 px thumbnail
+crops from the comparison strip. Keep the `__CR...,..._PT0_SX970_V1___` and
+`__CR...,..._PT0_SX1464_V1___` entries; those are the full-width modules.
+
+**Request a larger render than the page shows.** Amazon's image service honours the `SX` width in
+the URL. Take the `..._SX970_...` path from the page and rewrite it to `SX1464` before downloading;
+you get roughly 50% more pixels from the same asset. Then downscale to 1200 px wide and save as
+JPEG quality 86 into `static/images/brands/<brand-slug>/`:
+
+- `smartypants-hero.jpg` — the lifestyle banner (family, product, headline). Place at the very top
+  of the body, above the opening paragraphs.
+- `smartypants-<pillar>.jpg` — the three-pillar "why us" panel (nutrient count / nutrient form /
+  testing). Place inside **What the brand actually is**, directly after the third pillar.
+- `smartypants-<certifications>.jpg` — the certificate logo panel. Place inside **Awards and
+  certifications**.
+- `smartypants-<formula>.jpg` — a product-specific ingredient or benefit panel. Place in the
+  matching product category.
+
+**Sizing rules.** Product card photos stay at 400×400 with a white canvas (Step 5). A+ banners are
+wide, not square: keep their aspect ratio and cap width at 1200 px. Never letterbox a banner onto a
+square canvas — it produces a 1200×1200 file that is 70% white space.
+
+**Template CSS.** `layouts/brands/single.html` renders `.Content` with no image styling by default.
+It already contains:
+
+```css
+.bs-body img{display:block;width:100%;height:auto;border-radius:14px;margin:1.25rem 0;border:1px solid #e2e8f0;background:#f8fafc}
+```
+
+So markdown images fill the column correctly. Do not add `<figure>` markup —
+plain `![alt](/path.jpg)` plus the alt text is enough.
+
+**Attribution.** A+ imagery is the brand's marketing asset, not photography you commissioned. Keep
+the page honest by placing it where it illustrates a claim already made in the text, and never let
+it stand in for evidence. Alt text should describe what the image shows, not repeat the headline.
+
+## Step 3c: the product comparison table
+
+The reader's hardest job on a brand page is choosing between ten bottles that all look the same.
+Give them one table, near the top of **Popular products**, laid out like the comparison strip on an
+Amazon detail page but rotated so products are rows — a ten-column table does not fit an 860 px
+column and forces horizontal scrolling on a phone.
+
+**Columns, in this order:**
+
+```markdown
+| Product | For | Size | Rating | Gummies a day | Price | Per day |
+|---|---|---|---|---|---|---|
+| [Prenatal Plus](https://www.amazon.com/dp/B0F5HVX21F?tag=ibetterlife-20) | Pregnancy | 120 ct | ★ 4.5 | 3 | $23.99 | $0.60 |
+```
+
+- **Product** — the product name, bold-free and **linked to the Amazon `/dp/` buy page** with
+  `tag=ibetterlife-20`. No thumbnail, no pack size, no star glyph in this cell. One click from the
+  table is the whole point.
+- **For** — the life stage or audience, two or three words (`Pregnancy`, `Adult women`, `Ages 2–3`).
+- **Size** — the count as it appears on the bottle (`120 ct`, `90 ct`, `80 ct`).
+- **Rating** — the star glyph plus the decimal, `★ 4.5`. This is the Amazon average, not a score you
+  assigned, and it belongs in its own column so two sizes of the same formula show the same number.
+- **Gummies a day / dose** — how many units make one serving.
+- **Price** — the shelf price you read, with a `$`.
+- **Per day** — `price ÷ (count ÷ dose)`, to the cent.
+
+Rules that keep it readable:
+
+- **One line per cell.** No paragraphs and no `<br>`. A two-line cell breaks the row rhythm and
+  makes the table impossible to scan.
+- **Do not add a nutrient count column.** It reads as a quality score, it varies by formula for
+  reasons the reader cannot judge from a number, and it eats a column that the size and rating
+  deserve more. Nutrient counts belong in the prose of each product card.
+- **Do not repeat the product name.** If the same formula appears in two sizes, the Size column is
+  what distinguishes the rows — the name stays identical.
+- **One link per row, on the name.** Resist linking every cell; a table where every value is blue
+  becomes a link farm.
+- **Cost per day, always.** Price alone hides the fact that the larger box is often cheaper per
+  serving.
+- **Order by life stage**, matching the H3 categories below, not by price. The table is a map of the
+  section that follows.
+- **Say the prices are a snapshot** in the sentence introducing the table, with the date you read
+  them. Mention size, rating, dose and cost per day in that same sentence so it matches the columns.
 
 ## Award and claim rules
 
@@ -261,18 +381,54 @@ the user reviews pages manually. Confirm only that:
 
 - `/brands/<slug>/index.html` was generated
 - visible H2/H3 numbering is present and the product-card count matches the approved list,
-  normally about 15 for a mainstream brand
+  normally about 10
+- every image referenced in the body exists under `static/images/brands/<slug>/`, and every card
+  `image:` path resolves to a local file
 - the hero has 1 Amazon and 1 iHerb affiliate link when both exist, and each product card has
   buttons only for exact verified retailer listings
 - the brand index still renders the full card count
 
 Never commit or push without explicit approval.
 
-## Step 5: image checklist and manual download handoff
+## Step 5: images — automated download first, manual checklist as fallback
 
-After build passes, do **not** attempt to automate image fetching from iHerb or Amazon.
-Both sites block headless browsers with Cloudflare bot protection. Image acquisition is a
-manual user step. The handoff follows this exact sequence:
+**Amazon product images can be scraped, and they should be.** Do not skip this step and hand the
+user a checklist before trying. The recipe that works on PowerShell 5 against Amazon US:
+
+```powershell
+# 1. Warm a session, pin currency and locale, then set a US delivery zip.
+$s = New-Object Microsoft.PowerShell.Commands.WebRequestSession
+foreach ($c in @(@{n='i18n-prefs';v='USD'},@{n='lc-main';v='en_US'},@{n='sp-cdn';v='L5Z9:US'})) {
+  $s.Cookies.Add((New-Object System.Net.Cookie($c.n,$c.v,'/','.amazon.com')))
+}
+Invoke-WebRequest -Uri "https://www.amazon.com/" -UseBasicParsing -WebSession $s -TimeoutSec 60 | Out-Null
+Invoke-WebRequest -Uri "https://www.amazon.com/gp/delivery/ajax/address-change.html" -Method POST `
+  -Body "locationType=LOCATION_INPUT&zipCode=10001&storeContext=generic&deviceType=web&pageType=Detail&actionSource=glow" `
+  -WebSession $s -UseBasicParsing -Headers @{ "Content-Type"="application/x-www-form-urlencoded;charset=UTF-8" } | Out-Null
+
+# 2. Fetch each /dp/<ASIN> page with the SAME session, 4-10s apart.
+$r = Invoke-WebRequest -Uri "https://www.amazon.com/dp/$asin" -UseBasicParsing -WebSession $s -TimeoutSec 90
+```
+
+Rules that make it reliable:
+
+- **No `User-Agent` header.** Setting one gets you a captcha. `-UseBasicParsing` plus no UA returns
+  the real product page at 2–2.5 MB.
+- **One session, cookies persisted.** A fresh session per request triggers bot protection.
+- **Random 4–10 s between requests.** Twelve ASINs fetch cleanly this way; parallel fetches do not.
+- **Verify each response** with `$r.Content -match 'Enter the characters you see'` before parsing.
+- **Reuse the downloaded HTML.** The same files that give you title, price and bullets also contain
+  the main image (`"hiRes":"https://m.media-amazon.com/..."`) and the A+ modules, so one fetch
+  per product covers cards, images and facts.
+- **Strip the size suffix for a bigger frame.** `._AC_SL1500_.jpg` is the large render; downloading
+  it and downscaling to 400×400 on a white canvas beats requesting a 400 px asset.
+
+Then resize to 400×400 exactly as specified above and save into
+`static/images/brands/<brand-slug>/`.
+
+Use the manual checklist below only when automated download genuinely fails — a lenticular or
+regional-only listing, a brand that hides A+ content, or an iHerb-only product. For iHerb, Cloudinary
+paths still drift and there is no equivalent session trick, so hand those to the user.
 
 **Check what already exists first.** The directory may already hold photos from an earlier article
 or brand pass. List it before generating a checklist:

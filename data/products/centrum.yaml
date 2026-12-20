@@ -1,0 +1,258 @@
+# Centrum brand page product cards (English).
+# Rendered by {{< product-grid data="centrum" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-20; they move, so treat them as a snapshot.
+
+- name: Centrum Multivitamin for Adults 18+, 200 Tablets
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-adults-200-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$12.36 on Amazon (about $0.06 per day)
+    - 23 micronutrients, iron, D3, B12
+  tip: "23 micronutrients, one tablet a day, 200 days in the bottle for about six cents a day."
+  note: 8,693 Amazon ratings at 4.7 — the value pick of the whole line.
+  url: https://www.amazon.com/dp/B09BVYY7XR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09BVYY7XR?tag=ibetterlife-20
+
+- name: Centrum Multivitamin for Women 18+, 250 Tablets
+  badge: Women 18+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-womens-250-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 250 tablets (250-day supply)
+    - ~$24.95 on Amazon (about $0.10 per day)
+    - 23 micronutrients, iron, biotin, D3, B6, B12
+  tip: "23 micronutrients with 100% DV or more of iron, biotin and vitamins D3, B6 and B12."
+  note: 5,454 Amazon ratings at 4.7; the 250-count is an eight-month supply.
+  url: https://www.amazon.com/dp/B09BRJNF61?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09BRJNF61?tag=ibetterlife-20
+
+- name: Centrum Multivitamin for Men 18+, 250 Tablets
+  badge: Men 18+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-mens-250-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 250 tablets (250-day supply)
+    - ~$24.95 on Amazon (about $0.10 per day)
+    - B vitamins, vitamin C, E, beta-carotene, zinc
+  tip: "A men's panel built around B vitamins, vitamins C and E, beta-carotene and zinc."
+  note: 7,217 Amazon ratings at 4.7; the bullet list does not headline iron.
+  url: https://www.amazon.com/dp/B09BW24R2B?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09BW24R2B?tag=ibetterlife-20
+
+- name: Centrum Silver Women's 50+ Multivitamin, 200 Tablets
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-womens-50-plus-200-tablets.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$19.29 on Amazon (about $0.10 per day)
+    - D3, B vitamins, calcium, lycopene, zinc
+  tip: "The 50+ women's default: D3, B6, B12, calcium and lycopene in one tablet a day."
+  note: 37,460 Amazon ratings at 4.8 — the most-reviewed bottle on this page.
+  url: https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09KCCVL9V?tag=ibetterlife-20
+
+- name: Centrum Silver Men's 50+ Multivitamin, 200 Tablets
+  badge: Men 50+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-silver-mens-50-plus-200-tablets.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$19.12 on Amazon (about $0.10 per day)
+    - D3, B vitamins, zinc, lutein
+  tip: "The 50+ men's formula: D3, B vitamins, zinc and lutein for heart, eye and brain support."
+  note: 31,330 Amazon ratings at 4.8; one tablet daily with food.
+  url: https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09KCD4D7F?tag=ibetterlife-20
+
+- name: Centrum Minis Silver Multivitamin for Adults 50+, 320 Tablets
+  badge: Half-size tablet
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-minis-silver-adults-50-plus-320.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 320 tablets (160-day supply at 2 a day)
+    - ~$16.98 on Amazon (about $0.11 per day)
+    - 24 nutrients, 50% smaller than standard tablets
+  tip: "The same 50+ formula in a tablet half the size — two small tablets a day instead of one large one."
+  note: 27,846 Amazon ratings at 4.7; the dose is two tablets, not one.
+  url: https://www.amazon.com/dp/B08FVZ3C19?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08FVZ3C19?tag=ibetterlife-20
+
+- name: Centrum MultiGummies for Women 18+, 170 Count
+  badge: Gummy, women
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-multigummies-women-170.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 170 gummies (85-day supply at 2 a day)
+    - ~$13.97 on Amazon (about $0.16 per day)
+    - 100% DV of B12, D and biotin
+  tip: "Two gummies a day with 100% DV of B12, D and biotin, plus vitamin A, C, E and zinc."
+  note: 7,588 Amazon ratings at 4.5; 2 gummies a day, so the bottle is 85 days.
+  url: https://www.amazon.com/dp/B08YS29PYW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08YS29PYW?tag=ibetterlife-20
+
+- name: Centrum MultiGummies for Men 18+, 170 Count
+  badge: Gummy, men
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-multigummies-men-170.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 170 gummies (85-day supply at 2 a day)
+    - ~$11.99 on Amazon (about $0.14 per day)
+    - B12, D, biotin, vitamins A, C, E, zinc
+  tip: "The men's gummy: two a day with B12, D, biotin and antioxidant vitamins C, E and zinc."
+  note: 5,156 Amazon ratings at 4.4; the lowest-rated adult gummy here.
+  url: https://www.amazon.com/dp/B08YS68XG2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08YS68XG2?tag=ibetterlife-20
+
+- name: Centrum MultiGummies Multi + Omega-3, 110 Count
+  badge: Gummy + omega-3
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-multigummies-omega-3-110.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 110 gummies (55-day supply at 2 a day)
+    - ~$17.89 on Amazon (about $0.33 per day)
+    - EPA and DHA omega-3s plus the multivitamin
+  tip: "A multivitamin gummy with EPA and DHA omega-3s, so the fish oil is in the same chew."
+  note: 2,447 Amazon ratings at 4.6; at $0.33 a day it is the priciest gummy on this page.
+  url: https://www.amazon.com/dp/B08YS3DW5G?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08YS3DW5G?tag=ibetterlife-20
+
+- name: Centrum Kids Multivitamin Gummies, Tropical Punch, 150 Count
+  badge: Ages 4+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-kids-multigummies-150.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 150 gummies (150-day supply at 1 a day)
+    - ~$16.99 on Amazon (about $0.11 per day)
+    - 11 nutrients, ages 4 and up
+  tip: "One tropical-punch gummy a day for ages 4 and up, with 11 nutrients, vitamins C and E, and B vitamins."
+  note: 4,137 Amazon ratings at 4.8; gelatin-free, gluten-free and vegetarian.
+  url: https://www.amazon.com/dp/B0B6WQ7NK8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0B6WQ7NK8?tag=ibetterlife-20
+
+- name: Centrum Prenatal Multivitamin Gummies, 60 Count
+  badge: Maternal health
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-prenatal-gummies-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 gummies (30-day supply at 2 a day)
+    - ~$16.99 on Amazon (about $0.57 per day)
+    - Folic acid, DHA, iodine, 10 other nutrients
+  tip: "Folic acid, DHA and iodine in a mixed-berry gummy — the prenatal without a tablet."
+  note: 1,199 Amazon ratings at 4.7; two gummies a day, so a bottle is 30 days.
+  url: https://www.amazon.com/dp/B0BTDRQXJM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BTDRQXJM?tag=ibetterlife-20
+
+- name: Centrum Age Defy for Women 35+, 60 Tablets
+  badge: New, 35+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-age-defy-women-35-plus-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (30-day supply at 2 a day)
+    - ~$19.96 on Amazon (about $0.67 per day)
+    - Resveratrol, niacin, 2x antioxidants
+  tip: "A high-potency 35+ formula with resveratrol and niacin, dosed at two tablets a day."
+  note: 345 Amazon ratings at 4.6; the newest and most expensive per day in the line.
+  url: https://www.amazon.com/dp/B0G2LD687C?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0G2LD687C?tag=ibetterlife-20
+
+- name: Centrum Age Defy for Men 35+, 60 Tablets
+  badge: New, 35+
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-age-defy-men-35-plus-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (30-day supply at 2 a day)
+    - ~$19.96 on Amazon (about $0.67 per day)
+    - Resveratrol, niacin, 2x antioxidants
+  tip: "The men's 35+ counterpart: resveratrol, niacin and double the antioxidant vitamins of Centrum Adults."
+  note: 176 Amazon ratings at 4.7; the thinnest review base of the 15 bottles here.
+  url: https://www.amazon.com/dp/B0G2LD65BZ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0G2LD65BZ?tag=ibetterlife-20
+
+- name: Centrum Complete Multivitamin + Hot Flash Support, 30 Count
+  badge: Menopause support
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-hot-flash-support-30.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 30 tablets (30-day supply)
+    - ~$19.98 on Amazon (about $0.67 per day)
+    - geniVida, 19 essential nutrients
+  tip: "A complete multivitamin with geniVida, studied for hot flash frequency over 12 weeks."
+  note: 1,434 Amazon ratings at 4.5; 30 tablets to a bottle, so it is the priciest per day here.
+  url: https://www.amazon.com/dp/B0CWS2X9MY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CWS2X9MY?tag=ibetterlife-20
+
+- name: Centrum Nutrient Replenish Complete Multivitamin, 180 Tablets
+  badge: For GLP-1 users
+  retailer: Amazon
+  image: /images/brands/centrum/centrum-nutrient-replenish-180.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 mini tablets (180-day supply)
+    - ~$20.98 on Amazon (about $0.12 per day)
+    - 22 nutrients, for low-calorie diets
+  tip: "22 nutrients in a mini tablet, formulated for the nutrient gaps of GLP-1 users and low-calorie diets."
+  note: 1,232 Amazon ratings at 4.8; one mini tablet a day, six months in the bottle.
+  url: https://www.amazon.com/dp/B0FQW8QBKF?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0FQW8QBKF?tag=ibetterlife-20

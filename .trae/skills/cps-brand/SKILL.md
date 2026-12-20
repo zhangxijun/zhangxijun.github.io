@@ -85,9 +85,10 @@ If a fact cannot be verified, leave it out. Do not fill the gap with a plausible
 ## Step 2: confirm the outline
 
 Before writing, send the user a short outline: the four sections, **about 10 products** grouped
-by category, and the awards you found with years. Wait for approval. This mirrors the
-propose-first rule used for buying guides. For a smaller brand whose verified catalog cannot
-support about 10 products, explain the gap and get approval for a shorter list.
+by category, and the awards you found with years. If the brand runs its own product finder or
+quiz, include the How-to-choose section in the outline too (see Step 3d). Wait for approval. This
+mirrors the propose-first rule used for buying guides. For a smaller brand whose verified catalog
+cannot support about 10 products, explain the gap and get approval for a shorter list.
 
 **Ten is the default, not fifteen.** A 15-product page turns into a catalog dump: the reader
 cannot hold that many bottles in their head, the comparison table stops fitting on screen, and
@@ -156,6 +157,11 @@ Body sections, in this order:
    should pick this brand over each rival. Any table that names specific products closes with a
    `Where to buy` row of plain store-name links (`[Amazon](...)`, `[iHerb](...)`) carrying the
    affiliate parameters, so a reader can act on the comparison without scrolling.
+   **If the brand runs its own product finder or quiz** (Centrum's "Choose Your Centrum", Ritual's
+   quiz, a "find your formula" wizard), insert a **How to choose** section between *How it
+   compares* and *Popular products* — see Step 3d. It is optional: skip it when no such tool
+   exists, and keep the numbering contiguous either way (on Centrum the quiz section is `3.` and
+   *Popular products* becomes `4.`).
 4. **Popular products** — cover **about 10 products**, grouped into H3 categories, each with its
    own unnumbered H4 subsection, a product card and 2-4 sentences covering what it is, the dose
    that decides the pick, who it suits and the caveat. Open the section with a **product
@@ -292,6 +298,52 @@ Rules that keep it readable:
   section that follows.
 - **Say the prices are a snapshot** in the sentence introducing the table, with the date you read
   them. Mention size, rating, dose and cost per day in that same sentence so it matches the columns.
+
+## Step 3d: the brand's own product finder
+
+When the brand's site has a product recommendation tool — Centrum's "Choose Your Centrum" quiz,
+Ritual's build-your-plan quiz, a "find your formula" wizard — that tool is a ready-made decision
+tree written by the brand's own product team. Turn it into a **How to choose** section between
+*How it compares* and *Popular products*. It is optional: skip it when no such tool exists, and
+keep the H2 numbering contiguous either way (on Centrum the section is `3.` and *Popular products*
+becomes `4.`).
+
+**Extract the questions, not the results.** The quiz results step is JavaScript and will not come
+back through a fetch. The questions and their option lists do. Fetch the quiz page with WebFetch
+and record, for each step, the heading and every option verbatim:
+
+- Centrum, for example: primary health goal (18 options: General Wellness, Growth & Development,
+  Bone Health, Brain Function, Energy, Eye Health, Hair Skin Nails, Heart Health, Immune Health,
+  Metabolism, Muscle Function, Mental Focus, Maternal Health, Physical Stress Support, Hot Flash
+  Support, Sleep Quality Support, Occasional Stress & Anxiety Support, Menopause Support), age
+  (5–17, 18–29, 30–39, 40–49, 50–59, 60+), gender (Female, Male, Non-Binary), format (Tablet,
+  Gummy, Liquid).
+
+**Write the section in three parts:**
+
+1. **The questions, numbered** — the goal question first (it is the one that changes the
+   recommendation most), then age, gender, format. Quote the option lists; do not paraphrase them.
+2. **A mapping table** — `| Your answer | What it points to | Bottle on this page |`. Every row
+   links to the matching H4 product heading below. Cover the age bands and goals that the products
+   on the page can actually answer, and say plainly when a quiz answer points to a product that is
+   not on Amazon (Centrum's Liquid format, for example) instead of forcing a match.
+3. **What the quiz cannot tell you** — one short paragraph. These tools never ask about
+   medications, iron status, pregnancy, or supplements the reader already takes. Tell the reader
+   to treat the result as a shortlist and check the label for the dose they are already getting.
+
+**Anchor links need explicit IDs.** Hugo's default heading IDs will not match short labels like
+`#kids`, so append an attribute to each H4:
+
+```markdown
+#### Centrum Kids MultiGummies, Tropical Punch, 150 count {#kids}
+```
+
+Goldmark parses the attribute and the heading keeps its normal text. `hugo --minify` writes the id
+without quotes (`<h4 id=kids>`), so verify with a regex that accepts both `id="kids"` and `id=kids`.
+
+**Keep the mapping honest.** The quiz is marketing, not clinical triage. Do not present it as a
+recommendation engine that accounts for the reader's health — present it as the brand's own
+shortcut, and pair every mapping with the caveat paragraph.
 
 ## Award and claim rules
 

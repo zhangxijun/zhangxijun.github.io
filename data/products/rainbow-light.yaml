@@ -1,0 +1,173 @@
+# Rainbow Light brand page product cards (English).
+# Rendered by {{< product-grid data="rainbow-light" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-20; they move, so treat them as a snapshot.
+
+- name: Rainbow Light Women's One+ Real Food Nutrients, 150 Caplets
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-womens-one-150-caplets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 caplets (150-day supply)
+    - ~$39.99 on Amazon (about $0.27 per day)
+    - 20+ nutrients, 800 mcg folic acid, 6 mg iron, 800 IU D3
+  tip: "The flagship: 20+ vitamins and minerals plus superfoods, enzymes and a probiotic in one caplet."
+  note: 18,258 Amazon ratings at 4.6; the 150-count is the cheapest way to buy the formula.
+  url: https://www.amazon.com/dp/B0009KNLV6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0009KNLV6?tag=ibetterlife-20
+
+- name: Rainbow Light Men's One+ Real Food Nutrients, 150 Caplets
+  badge: Most reviewed
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-mens-one-150-caplets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 caplets (150-day supply)
+    - ~$39.97 on Amazon (about $0.27 per day)
+    - 20+ nutrients, B complex, zinc, lycopene
+  tip: "20+ nutrients plus a men's botanical blend with ashwagandha, green tea extract and lycopene."
+  note: 19,059 Amazon ratings at 4.6 — the most-reviewed bottle in the catalog.
+  url: https://www.amazon.com/dp/B0007YCC7S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0007YCC7S?tag=ibetterlife-20
+
+- name: Rainbow Light Women's One+ 50 Plus, 150 Caplets
+  badge: Women 50+
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-womens-one-50-plus-150-caplets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 150 caplets (150-day supply)
+    - ~$39.99 on Amazon (about $0.27 per day)
+    - 50 mcg D3, red-algae calcium, 400 mcg DFE folate
+  tip: "Built for menopause support: 2,000 IU D3, plant calcium and 400 mcg DFE folate in one caplet."
+  note: 4.7 from 1,868 ratings, the highest-rated adult bottle on this page.
+  url: https://www.amazon.com/dp/B0BHBMPFB4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BHBMPFB4?tag=ibetterlife-20
+
+- name: Rainbow Light Men's One+ 50 Plus, 150 Caplets
+  badge: Men 50+
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-mens-one-50-plus-150-caplets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 150 caplets (150-day supply)
+    - ~$39.99 on Amazon (about $0.27 per day)
+    - 20+ nutrients, 50 mcg D3, 11 mg zinc
+  tip: "The 50+ men's panel: 20+ nutrients, 2,000 IU D3, 75 mg calcium and 75 mg magnesium."
+  note: 1,100 Amazon ratings at 4.7; the thinnest review base of the four One+ bottles.
+  url: https://www.amazon.com/dp/B0BHBL38XC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BHBL38XC?tag=ibetterlife-20
+
+- name: Rainbow Light Prenatal One+ Real Food Nutrients, 150 Caplets
+  badge: Best value prenatal
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-prenatal-one-150-caplets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 caplets (150-day supply)
+    - ~$35.99 on Amazon (about $0.24 per day)
+    - 600 mcg DFE folate, 27 mg iron
+  tip: "600 mcg DFE folate and 27 mg iron in one vegan caplet, plus a probiotic-ginger blend."
+  note: No DHA, and the folate is folic acid rather than methylfolate — add a DHA softgel separately.
+  url: https://www.amazon.com/dp/B00115BJ30?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00115BJ30?tag=ibetterlife-20
+
+- name: Rainbow Light Prenatal Daily Duo (Prenatal One+ & DHA), 30 Caplets + 30 Softgels
+  badge: Multivitamin + DHA
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-prenatal-daily-duo.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 caplets + 30 softgels (30-day supply)
+    - ~$29.99 on Amazon (about $1.00 per day)
+    - 250 mg DHA + 57 mg EPA per softgel
+  tip: "Prenatal One+ and a 250 mg DHA softgel in one box, so you do not need a second bottle."
+  note: Four times the daily cost of the 150-count caplet alone; cheaper to buy them separately.
+  url: https://www.amazon.com/dp/B001HCDTCG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001HCDTCG?tag=ibetterlife-20
+
+- name: Rainbow Light Kids One+ Chewable Multivitamin, 90 Tablets
+  badge: Ages 1+
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-kids-one-90-chewables.jpg
+  stars: 4
+  rating: 4.2
+  meta:
+    - 90 chewable tablets (90-day supply)
+    - ~$25.37 on Amazon (about $0.28 per day)
+    - Fruit punch, 1 star-shaped tablet a day
+  tip: "One star-shaped chewable a day with iron, B vitamins, a herbal blend and probiotics, for ages 1+."
+  note: Lowest rating in the line (4.2); the brand's own review page reports tablets arriving broken.
+  url: https://www.amazon.com/dp/B000EEBWHM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000EEBWHM?tag=ibetterlife-20
+
+- name: Rainbow Light Active Health Teen, 90 Caplets
+  badge: Ages 13+
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-active-health-teen-90-caplets.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 90 caplets (30-day supply at 3 a day)
+    - ~$35.99 on Amazon (about $1.20 per day)
+    - Iron, DermaComplex, 14-strain probiotic blend
+  tip: "A teen formula with iron, a DermaComplex herbal blend and a 14-strain probiotic."
+  note: The 30-day supply assumes 3 caplets a day; the directions allow 1 to 3.
+  url: https://www.amazon.com/dp/B000EEBWJA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000EEBWJA?tag=ibetterlife-20
+
+- name: Rainbow Light Counter Attack Immune Defense, 90 Caplets
+  badge: Immune support
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-counter-attack-90-caplets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 caplets (45-day supply at 2 a day)
+    - ~$36.12 on Amazon (about $0.80 per day)
+    - Vitamin C, zinc, three herbal blends
+  tip: "High-potency vitamin C and zinc plus three herbal blends, taken two caplets a day."
+  note: Can be taken on an empty stomach; concentrated use is 2 caplets twice a day.
+  url: https://www.amazon.com/dp/B001DJDNM4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001DJDNM4?tag=ibetterlife-20
+
+- name: Rainbow Light Calcium Magnesium + Vegan D3, 180 Caplets
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/rainbow-light/rainbow-light-calcium-magnesium-d3-180-caplets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 caplets (180-day supply)
+    - ~$27.99 on Amazon (about $0.16 per day)
+    - 2:1 calcium-to-magnesium ratio, 500 IU vegan D3
+  tip: "A 2:1 calcium-to-magnesium ratio with 500 IU vegan D3 in one caplet, for about 16 cents a day."
+  note: Also sold as a 90-count bottle; the 180-count is the better value.
+  url: https://www.amazon.com/dp/B001HCHWNI?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001HCHWNI?tag=ibetterlife-20

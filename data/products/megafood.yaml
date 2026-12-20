@@ -1,0 +1,328 @@
+# MegaFood brand page product cards (English).
+# Rendered by {{< product-grid data="megafood" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-20; they move, so treat them as a snapshot.
+# Order matches the page: Blood Builder (1-3), One Daily (4-9), Baby & Me 2 (10-12),
+# Magnesium (13-14), Vitamins B/C/D (15-16), Omega (17), Probiotics & Digestion (18-19).
+
+- name: Blood Builder Iron, 180 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-blood-builder-iron-180-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 tablets (180-day supply, 1 tablet a day)
+    - ~$45.99 on Amazon (about $0.26 per day)
+    - 26 mg iron bisglycinate with B12, folate, vitamin C and beet root
+  tip: "The flagship: 26 mg of gentle iron bisglycinate a day, with B12, folate and vitamin C for absorption — one tablet, any time, even on an empty stomach."
+  note: 23,007 Amazon ratings at 4.6 — the most-reviewed MegaFood bottle on Amazon.
+  url: https://www.amazon.com/dp/B002N0KTJC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002N0KTJC?tag=ibetterlife-20
+
+- name: Blood Builder Iron, 90 ct
+  badge: Iron
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-blood-builder-iron-90-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 tablets (90-day supply, 1 tablet a day)
+    - ~$28.99 on Amazon (about $0.32 per day)
+    - Same 26 mg iron bisglycinate formula as the 180-count
+  tip: "The same Blood Builder tablet in a 90-day bottle — the size to buy if you want to try the formula before committing to 180 tablets."
+  note: 14,055 Amazon ratings at 4.7; costs $0.06 more per day than the 180-count.
+  url: https://www.amazon.com/dp/B000F4ZRCC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000F4ZRCC?tag=ibetterlife-20
+
+- name: Blood Builder Mini Tablets, 72 ct
+  badge: Mini
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-blood-builder-mini-72-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 72 mini tablets (36-day supply, 2 mini tablets a day)
+    - ~$16.99 on Amazon (about $0.47 per day)
+    - 26 mg iron per serving — 2 minis equal 1 regular tablet
+  tip: "The easy-to-swallow version: two mini tablets make one regular serving of Blood Builder, 26 mg of iron."
+  note: 17,063 Amazon ratings at 4.7; the cheapest way in, but the priciest per day at $0.47.
+  url: https://www.amazon.com/dp/B089HGM4VR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B089HGM4VR?tag=ibetterlife-20
+
+- name: One Daily Multivitamin for Women, 90 ct
+  badge: Women 18+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-one-daily-women-90-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 tablets (90-day supply, 1 tablet a day)
+    - ~$46.99 on Amazon (about $0.52 per day)
+    - 22 nutrients plus 275 mg real food, with 9 mg iron
+  tip: "The standard women's One Daily: 22 nutrients, 9 mg of iron to offset menstrual loss, and 275 mg of real blueberry, cranberry and broccoli per tablet."
+  note: 3,092 Amazon ratings at 4.7; the 40+ and 55+ versions below cut the iron and change the nutrient mix.
+  url: https://www.amazon.com/dp/B00014HFV2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00014HFV2?tag=ibetterlife-20
+
+- name: One Daily Multivitamin for Women 40+, 60 ct
+  badge: Women 40+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-one-daily-women-40-plus-60-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$37.99 on Amazon (about $0.63 per day)
+    - 22 nutrients, 4.5 mg iron, food and herb blend
+  tip: "For women 40+: the iron drops to 4.5 mg, and the formula adds a nourishing food and herb blend with extra B vitamins."
+  note: 2,715 Amazon ratings at 4.7; one tablet daily, any time of day.
+  url: https://www.amazon.com/dp/B0026RWG9S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0026RWG9S?tag=ibetterlife-20
+
+- name: One Daily Multivitamin for Women 55+, 60 ct
+  badge: Women 55+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-one-daily-women-55-plus-60-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$29.99 on Amazon (about $0.50 per day)
+    - 19 nutrients, methylated B12 and methyl folate
+  tip: "The 55+ formula trims to 19 nutrients and uses methylated B12 and methyl folate — the forms the body can use without converting."
+  note: 4,148 Amazon ratings at 4.7 — the most-reviewed of the four women's One Daily bottles.
+  url: https://www.amazon.com/dp/B07FF2NLKT?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07FF2NLKT?tag=ibetterlife-20
+
+- name: One Daily Multivitamin for Men, 90 ct
+  badge: Men 18+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-one-daily-men-90-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 tablets (90-day supply, 1 tablet a day)
+    - ~$46.99 on Amazon (about $0.52 per day)
+    - 21 nutrients plus 238 mg real food, no iron
+  tip: "The men's One Daily: 21 nutrients with B12 and B6 for energy metabolism, vitamin C and zinc for immunity, D3 for muscle and bone, plus 238 mg of real food."
+  note: 2,265 Amazon ratings at 4.7; the men's 40+ bottle below is the same format with a different nutrient mix.
+  url: https://www.amazon.com/dp/B00014G874?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00014G874?tag=ibetterlife-20
+
+- name: One Daily Multivitamin for Men 40+, 60 ct
+  badge: Men 40+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-one-daily-men-40-plus-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$37.99 on Amazon (about $0.63 per day)
+    - 21 nutrients with magnesium glycinate, methyl B12 and methyl folate
+  tip: "For men 40+: 21 nutrients including magnesium glycinate, methyl B12 and methyl folate, with real food and eleuthero root."
+  note: 1,953 Amazon ratings at 4.6; the priciest One Daily per day at $0.63.
+  url: https://www.amazon.com/dp/B0026S0EX2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0026S0EX2?tag=ibetterlife-20
+
+- name: Kids One Daily Multivitamin, 30 ct
+  badge: Kids 5+
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-kids-one-daily-30-mini-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 30 mini tablets (30-day supply, 1 mini tablet a day)
+    - ~$15.99 on Amazon (about $0.53 per day)
+    - 21 nutrients plus 83 mg real food, for ages 5+
+  tip: "A mini tablet for kids 5+: 21 nutrients with D3, zinc and B vitamins, 83 mg of real orange, blueberry and carrot, and no sweeteners or flavourings."
+  note: 2,040 Amazon ratings at 4.6; the only kids' bottle in this set, at $0.53 a day.
+  url: https://www.amazon.com/dp/B004PF4OTO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B004PF4OTO?tag=ibetterlife-20
+
+- name: Baby & Me 2 Prenatal Vitamins, 60 ct
+  badge: Pregnancy
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-baby-and-me-2-prenatal-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (30-day supply, 2 tablets a day)
+    - ~$29.97 on Amazon (about $1.00 per day)
+    - 23 nutrients, methyl folate, choline and 330 mg real food
+  tip: "Doctor-formulated for before and during pregnancy: methyl folate and choline (2.5x more choline than the leading prenatal), 23 nutrients and 330 mg of real food."
+  note: 6,855 Amazon ratings at 4.6; two tablets a day, so the 120-count below is cheaper per day.
+  url: https://www.amazon.com/dp/B01CQ3E4AK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01CQ3E4AK?tag=ibetterlife-20
+
+- name: Baby & Me 2 Prenatal Vitamins, 120 ct
+  badge: Value size
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-baby-and-me-2-prenatal-120-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 tablets (60-day supply, 2 tablets a day)
+    - ~$55.96 on Amazon (about $0.93 per day)
+    - Same 23-nutrient formula as the 60-count
+  tip: "The 60-day bottle of the same prenatal — $0.07 a day cheaper than the 60-count and the size to buy once you know the formula suits you."
+  note: 6,855 Amazon ratings at 4.6 shared with the 60-count listing.
+  url: https://www.amazon.com/dp/B01CQ3E6HG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01CQ3E6HG?tag=ibetterlife-20
+
+- name: Baby & Me 2 Postnatal Vitamins, 60 ct
+  badge: Postnatal
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-baby-and-me-2-postnatal-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (30-day supply, 2 tablets a day)
+    - ~$29.99 on Amazon (about $1.00 per day)
+    - Moringa leaf, methyl folate, choline, iodine, chromium
+  tip: "The postnatal counterpart: built for breastfeeding with moringa leaf for lactation support, methyl folate, choline, iodine and vitamin D3."
+  note: 2,794 Amazon ratings at 4.6; two tablets a day, any time, even on an empty stomach.
+  url: https://www.amazon.com/dp/B08L5JF3M5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08L5JF3M5?tag=ibetterlife-20
+
+- name: Magnesium Glycinate, Malate, Citrate 300 mg, 60 ct
+  badge: Magnesium
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-magnesium-300mg-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (30-day supply, 2 capsules a day)
+    - ~$15.99 on Amazon (about $0.53 per day)
+    - 300 mg magnesium from three chelated forms, plus 50 mg spinach
+  tip: "Three absorbable forms — glycinate, malate and citrate — for 300 mg of magnesium a serving, aimed at sleep, muscle relaxation and calm."
+  note: 4,558 Amazon ratings at 4.7; the 120-count bottle is $29.99, about $0.25 a day.
+  url: https://www.amazon.com/dp/B081FXFHLJ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B081FXFHLJ?tag=ibetterlife-20
+
+- name: Relax + Calm Magnesium Soft Chews, Grape, 30 ct
+  badge: Soft chews
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-relax-calm-magnesium-soft-chews-30-count.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 30 soft chews (15-day supply, 2 chews a day)
+    - ~$13.99 on Amazon (about $0.93 per day)
+    - 250 mg magnesium citrate and malate per serving
+  tip: "A chewable magnesium for adults and teens 14+: 250 mg from citrate and malate, grape flavoured, individually wrapped, no gelatin or artificial sweeteners."
+  note: 3,967 Amazon ratings at 4.5; two chews a day makes the 30-count a 15-day supply.
+  url: https://www.amazon.com/dp/B086P4T6SX?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B086P4T6SX?tag=ibetterlife-20
+
+- name: Vitamin D3 & K2 5000 IU, 60 Mini Capsules
+  badge: Highest rated
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-vitamin-d3-k2-5000-iu-60-mini-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 mini capsules (60-day supply, 1 capsule a day)
+    - ~$21.99 on Amazon (about $0.37 per day)
+    - 5000 IU (125 mcg) D3 with K2, plus 10 mg real cabbage
+  tip: "The highest-rated bottle on this page: 5000 IU of D3 with K2 for bones and immune support, one mini capsule with food."
+  note: 1,966 Amazon ratings at 4.8; the label positions it for higher vitamin D needs or deficiency confirmed by a doctor.
+  url: https://www.amazon.com/dp/B08HPKGN8R?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08HPKGN8R?tag=ibetterlife-20
+
+- name: Vitamin B12 Energy Gummies, USDA Organic, Cranberry, 70 ct
+  badge: Gummy
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-vitamin-b12-energy-gummies-70-count.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 70 gummies (35-day supply, 2 gummies a day)
+    - ~$13.99 on Amazon (about $0.40 per day)
+    - Methyl B12 with organic cranberry, pectin-based
+  tip: "Methyl B12 in a gummy for adults, teens and kids 4+: organic cranberry, pectin instead of gelatin, no synthetic dyes or high-fructose corn syrup."
+  note: 748 Amazon ratings at 4.5; a ginger flavour version exists at the same price.
+  url: https://www.amazon.com/dp/B088GDD8H7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B088GDD8H7?tag=ibetterlife-20
+
+- name: Omega-3 Fish Oil 2000 mg, 90 Softgels
+  badge: Omega
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-omega-3-fish-oil-2000mg-90-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 softgels (45-day supply, 2 softgels a day)
+    - ~$32.99 on Amazon (about $0.73 per day)
+    - 2000 mg fish oil with 1200 mg EPA and DHA
+  tip: "A 2000 mg fish oil with 1200 mg EPA and DHA per two-softgel serving, lemon-oil infused to cut the fishy aftertaste and burps."
+  note: 314 Amazon ratings at 4.7; the newest Omega bottle in the line, so the review base is still building.
+  url: https://www.amazon.com/dp/B0F8PKJCWB?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0F8PKJCWB?tag=ibetterlife-20
+
+- name: MegaFlora Probiotic, 20 Billion, 30 Mini Capsules
+  badge: Probiotic
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-megaflora-probiotic-30-mini-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 30 mini capsules (30-day supply, 1 capsule a day)
+    - ~$21.99 on Amazon (about $0.73 per day)
+    - 20 billion CFUs, 14 strains including B. lactis and L. acidophilus
+  tip: "The base MegaFlora: 20 billion CFUs across 14 strains, one capsule a day with food — store it in the fridge or freezer."
+  note: 930 Amazon ratings at 4.5; the line's original probiotic, now sold next to the 50 billion women's version.
+  url: https://www.amazon.com/dp/B001MA8HUM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001MA8HUM?tag=ibetterlife-20
+
+- name: MegaFlora Women's Probiotic with Cranberry, 60 ct
+  badge: Women's probiotic
+  retailer: Amazon
+  image: /images/brands/megafood/megafood-megaflora-womens-probiotic-60-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30-day supply, 2 capsules a day)
+    - ~$35.99 on Amazon (about $1.20 per day)
+    - 50 billion CFUs, 14 strains, cranberry and prebiotic roots
+  tip: "A women's probiotic: 50 billion CFUs from 14 strains with cranberry and prebiotic beet, burdock and dandelion roots for vaginal and urinary tract support."
+  note: 449 Amazon ratings at 4.6; acid-resistant strains, refrigerate or freeze.
+  url: https://www.amazon.com/dp/B0160DN72I?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0160DN72I?tag=ibetterlife-20

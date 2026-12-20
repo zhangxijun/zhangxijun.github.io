@@ -1,0 +1,190 @@
+# One A Day brand page product cards (English).
+# Rendered by {{< product-grid data="one-a-day" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-20; they move, so treat them as a snapshot.
+
+- name: One A Day Multivitamin for Men, 200 Tablets
+  badge: Men 18+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-multivitamin-200-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$15.49 on Amazon (about $0.08 per day)
+    - 19 nutrients, 6 key functions
+  tip: "19 nutrients in one tablet a day — physical energy, immune, muscle, cell, heart and blood pressure support."
+  note: 59,403 Amazon ratings at 4.7 — the most-reviewed bottle on this page.
+  url: https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001F71XAI?tag=ibetterlife-20
+
+- name: One A Day Multivitamin for Women, 200 Tablets
+  badge: Women 18+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-womens-multivitamin.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$16.97 on Amazon (about $0.08 per day)
+    - 17 nutrients, iron, biotin, calcium, folic acid
+  tip: "17 nutrients including iron, biotin, calcium and folic acid, one tablet a day."
+  note: 18,765 Amazon ratings at 4.7; the women's panel is built around bone, skin, heart and energy.
+  url: https://www.amazon.com/dp/B09QBKGDLS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09QBKGDLS?tag=ibetterlife-20
+
+- name: One A Day Women's Petites Multivitamin, 160 Tablets
+  badge: Smaller tablet
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-womens-petites-160-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 160 tablets (80-day supply at 2 a day)
+    - ~$12.94 on Amazon (about $0.16 per day)
+    - Easier to swallow, same women's formula
+  tip: "The women's formula in a smaller tablet — two petite tablets a day instead of one large one."
+  note: 37,960 Amazon ratings at 4.7; the dose is two tablets, not one.
+  url: https://www.amazon.com/dp/B004XSOJ02?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B004XSOJ02?tag=ibetterlife-20
+
+- name: One A Day Men's 50+ Healthy Advantage, 200 Tablets
+  badge: Men 50+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-mens-50-plus.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$17.97 on Amazon (about $0.09 per day)
+    - 15 nutrients, 6 concerns of aging
+  tip: "15 nutrients for the six concerns of aging — heart, immune, bone, eye, physical energy and cell health."
+  note: 17,936 Amazon ratings at 4.8; one tablet daily with food.
+  url: https://www.amazon.com/dp/B09KF8MKB8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09KF8MKB8?tag=ibetterlife-20
+
+- name: One A Day Women's 50+ Healthy Advantage, 200 Tablets
+  badge: Women 50+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-womens-50-plus-200-tablets.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 200 tablets (200-day supply)
+    - ~$16.99 on Amazon (about $0.08 per day)
+    - 15 nutrients, D, C, E, zinc, biotin, folic acid
+  tip: "15 nutrients with at least 100% DV of vitamins A, C, D, B6, B12, zinc, biotin and folic acid."
+  note: 15,336 Amazon ratings at 4.8; the 50+ formula leaves out iron.
+  url: https://www.amazon.com/dp/B09KFLWSXX?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09KFLWSXX?tag=ibetterlife-20
+
+- name: One A Day Proactive 65+ Multivitamin, 150 Tablets
+  badge: 65+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-proactive-65-plus-150-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 150 tablets (75-day supply at 2 a day)
+    - ~$11.46 on Amazon (about $0.15 per day)
+    - Calcium, magnesium, B6, B12, vitamin D
+  tip: "The 65+ formula: calcium, magnesium, B6, B12 and vitamin D, dosed at two tablets a day."
+  note: 16,477 Amazon ratings at 4.7; the lowest bottle price on this page at $11.46 for 75 days.
+  url: https://www.amazon.com/dp/B00V85GXSO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00V85GXSO?tag=ibetterlife-20
+
+- name: One A Day Women's 50+ Gummy Multivitamin, 110 Count
+  badge: Gummy, 50+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-womens-50-plus-gummy-110-count.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 110 gummies (55-day supply at 2 a day)
+    - ~$13.97 on Amazon (about $0.25 per day)
+    - Strawberry flavor, 6 concerns of aging
+  tip: "A strawberry gummy for women 50+ — two a day for eye, immune, heart and brain support."
+  note: 7,394 Amazon ratings at 4.5; two gummies a day, so 110 count is 55 days.
+  url: https://www.amazon.com/dp/B084PGN4MY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B084PGN4MY?tag=ibetterlife-20
+
+- name: One A Day Kids Multivitamin Gummies, 60 Count
+  badge: Ages 4+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-kids-multivitamin-gummies-60-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 gummies (30-day supply at 2 a day)
+    - ~$10.98 on Amazon (about $0.37 per day)
+    - Vitamins C, D, E, B6, B12 and zinc
+  tip: "Two fruit gummies a day for ages 4+, with vitamins C, D, E, B6, B12 and zinc."
+  note: 942 Amazon ratings at 4.8; two gummies a day makes the 60 count a 30-day bottle.
+  url: https://www.amazon.com/dp/B0DWH7G3X6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DWH7G3X6?tag=ibetterlife-20
+
+- name: One A Day Teen Boy's Daily Essentials Gummies, 120 Count
+  badge: Teens 12+
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-teen-boys-daily-essentials-gummies-120-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 gummies (60-day supply at 2 a day)
+    - ~$19.99 on Amazon (about $0.33 per day)
+    - 10 nutrients, biotin, folate, B vitamins
+  tip: "10 nutrients in a raspberry gummy for teen boys 12+, including biotin, folate and B vitamins."
+  note: 1,159 Amazon ratings at 4.7; part of the newer Daily Essentials gummy line.
+  url: https://www.amazon.com/dp/B0DVTYXV67?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DVTYXV67?tag=ibetterlife-20
+
+- name: One A Day Prenatal Advanced, 60 Tablets + 60 Softgels
+  badge: Pregnancy
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-prenatal-advanced-120-count.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 60-day supply (1 softgel + 1 tablet a day)
+    - ~$29.49 on Amazon (about $0.49 per day)
+    - Choline, DHA, folic acid, iron
+  tip: "Choline, DHA, folic acid and iron — the four brain-building nutrients — in a daily tablet-and-softgel pair."
+  note: 9,795 Amazon ratings at 4.5; 60 days in the set, cheaper per day than the 30-softgel bottle.
+  url: https://www.amazon.com/dp/B084PHB9WZ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B084PHB9WZ?tag=ibetterlife-20
+
+- name: One A Day Energy Daily Essentials Multivitamin, 120 Tablets
+  badge: With caffeine
+  retailer: Amazon
+  image: /images/brands/one-a-day/one-a-day-energy-daily-essentials-120-tablets.jpg
+  stars: 4
+  rating: 4.5
+  meta:
+    - 120 tablets (120-day supply)
+    - ~$19.99 on Amazon (about $0.17 per day)
+    - All 8 B vitamins plus caffeine
+  tip: "A multivitamin with all 8 B vitamins plus caffeine for mental alertness, one tablet a day."
+  note: 6,388 Amazon ratings at 4.5; the only bottle here with caffeine.
+  url: https://www.amazon.com/dp/B0DF6YL2RD?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DF6YL2RD?tag=ibetterlife-20

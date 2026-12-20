@@ -1,0 +1,464 @@
+# Nature's Way brand page product cards (English).
+# Rendered by {{< product-grid data="nature-s-way" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-20; they move, so treat them as a snapshot.
+# Order matches the page: Sambucus (1-4), Alive! (5-9), Detox (10-11), Probiotics & Digestive (12-14),
+# Stress & Sleep (15-17), Women's Health (18-19), Immune herbs (20-22), Traditional Support (23-24), Heart (25-27).
+
+- name: Sambucus Elderberry Gummies, Ages 4+, 60 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-sambucus-elderberry-gummies-60-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 gummies (30 servings, 2 a day)
+    - ~$14.97 on Amazon (about $0.50 per day)
+    - 64x elderberry extract equal to 3,200 mg berries, plus vitamin C, D3 and zinc
+  tip: "The one bottle to try first: two berry gummies a day for adults and children 4+, about $0.50 a day."
+  note: 115,409 Amazon ratings at 4.8 — the most-reviewed elderberry product on this page.
+  url: https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00MJ7VL1O?tag=ibetterlife-20
+
+- name: Sambucus Kids Elderberry Immune Gummies, Ages 2+, 60 ct
+  badge: Kids 2+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-sambucus-kids-elderberry-gummies-60-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 gummies (30–60 servings: ages 4+ take 2, ages 2–3 take 1)
+    - ~$15.11 on Amazon ($0.50 per day at 2 gummies, $0.25 for ages 2–3)
+    - Vitamin C and zinc with 64x black elderberry extract
+  tip: "The kids' version of the flagship gummy — same 64x elderberry extract with vitamin C and zinc, dosed from age 2."
+  note: 16,627 Amazon ratings at 4.8; ages 2–3 chew one gummy, ages 4+ chew two.
+  url: https://www.amazon.com/dp/B07C9K1DJ6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07C9K1DJ6?tag=ibetterlife-20
+
+- name: Sambucus Traditional Immune Syrup, 8 fl oz
+  badge: Syrup
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-sambucus-traditional-elderberry-syrup-8-fl-oz.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 8 fl oz (24 adult servings at 2 tsp a day)
+    - ~$15.98 on Amazon (about $0.67 per day)
+    - 50 mg of 64x black elderberry extract per teaspoon
+  tip: "The liquid original: 2 teaspoons a day for adults, 1 teaspoon for children 7+, mixed into water or taken straight."
+  note: 13,969 Amazon ratings at 4.7; the 8 fl oz bottle works out to about $2.00 per fl oz.
+  url: https://www.amazon.com/dp/B001E8GO6G?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001E8GO6G?tag=ibetterlife-20
+
+- name: Sambucus Kids Immune Syrup, Echinacea & Propolis, 8 fl oz
+  badge: Kids 2+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-sambucus-kids-immune-elderberry-syrup-8-fl-oz.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 8 fl oz (24–48 servings, 1–2 tsp a day)
+    - ~$22.58 on Amazon (about $0.47–$0.94 per day)
+    - Black elderberry with echinacea and propolis
+  tip: "Elderberry syrup with echinacea and propolis for children 2+: 1 teaspoon for ages 2–6, 2 teaspoons for ages 7+."
+  note: 4,665 Amazon ratings at 4.8; the priciest bottle per serving on this page.
+  url: https://www.amazon.com/dp/B001GKUH24?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001GKUH24?tag=ibetterlife-20
+
+- name: Alive! Women's 50 Plus Ultra Potency, 60 ct
+  badge: Women 50+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-alive-womens-50-plus-ultra-potency-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$16.12 on Amazon (about $0.27 per day)
+    - 200%+ DV of 10 key nutrients, methylated B12, 7 plant blends
+  tip: "One tablet a day with 200%+ Daily Value of 10 key nutrients, methylated B12 and seven plant-based blends."
+  note: 28,404 Amazon ratings at 4.6 — the most-reviewed Alive! bottle on this page.
+  url: https://www.amazon.com/dp/B003UEJAQ8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003UEJAQ8?tag=ibetterlife-20
+
+- name: Alive! Women's Ultra Multivitamin, 60 ct
+  badge: Women 18+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-alive-womens-ultra-multivitamin-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$18.00 on Amazon (about $0.30 per day)
+    - High potency with methylated B12, biotin, zinc and 7 plant blends
+  tip: "The under-50 women's formula: one tablet with high-potency B vitamins, biotin, zinc and seven plant blends."
+  note: 15,050 Amazon ratings at 4.6; the same once-daily format as the 50+ version.
+  url: https://www.amazon.com/dp/B003UEKH92?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003UEKH92?tag=ibetterlife-20
+
+- name: Alive! Men's 50 Plus Ultra Potency, 60 ct
+  badge: Men 50+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-alive-mens-50-plus-ultra-potency-60-tablets.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$18.87 on Amazon (about $0.31 per day)
+    - 200%+ DV of 10 key nutrients, methylated B12, 7 plant blends
+  tip: "Built for men 50+: heart, brain, eye, immune and cellular energy support in one tablet a day."
+  note: 12,428 Amazon ratings at 4.7; one tablet daily with food.
+  url: https://www.amazon.com/dp/B003UEH7DQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003UEH7DQ?tag=ibetterlife-20
+
+- name: Alive! Men's Ultra Multivitamin, 60 ct
+  badge: Men 18+
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-alive-mens-ultra-multivitamin-60-tablets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 tablets (60-day supply, 1 tablet a day)
+    - ~$20.64 on Amazon (about $0.34 per day)
+    - Vitamins C, E, beta-carotene, D3, zinc and B vitamins
+  tip: "The men's everyday formula: one tablet with antioxidant vitamins, D3 for muscle function and B vitamins for energy metabolism."
+  note: 8,417 Amazon ratings at 4.6; the priciest Alive! tablet here at $0.34 a day.
+  url: https://www.amazon.com/dp/B003UEH7CC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003UEH7CC?tag=ibetterlife-20
+
+- name: Alive! Women's 50+ Multivitamin Gummies, Mixed Berry, 130 ct
+  badge: Gummy
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-alive-womens-50-plus-gummies-130-count.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 130 gummies (65-day supply, 2 a day)
+    - ~$16.47 on Amazon (about $0.25 per day)
+    - 16 vitamins and minerals including calcium, biotin and lutein
+  tip: "A 65-day gummy bottle for women 50+: 16 nutrients, lutein and a superfood powder blend, pectin instead of gelatin."
+  note: 20,689 Amazon ratings at 4.6; the cheapest Alive! 50+ formula per day on this page.
+  url: https://www.amazon.com/dp/B073H8DK2J?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B073H8DK2J?tag=ibetterlife-20
+
+- name: Milk Thistle, 175 mg Extract, 60 ct
+  badge: Detox
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-milk-thistle-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (20-day supply at 3 a day)
+    - ~$14.15 on Amazon (about $0.71 per day)
+    - 175 mg extract standardized to 80% silymarin per capsule
+  tip: "Standardized milk thistle: 175 mg extract at 80% silymarin, one capsule three times a day with food."
+  note: 1,790 Amazon ratings at 4.7; 60 capsules lasts 20 days at the full three-a-day dose.
+  url: https://www.amazon.com/dp/B000RG6A92?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000RG6A92?tag=ibetterlife-20
+
+- name: Chlorofresh Liquid Chlorophyll, Mint, 16 fl oz
+  badge: Detox
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-chlorofresh-liquid-chlorophyll-16-fl-oz.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 16 fl oz (16-day supply at 2 tbsp a day)
+    - ~$10.44 on Amazon (about $0.65 per day)
+    - Chlorophyllin copper complex, 132 mg per 1 fl oz serving
+  tip: "The detox-aisle bestseller: a mint-flavored liquid chlorophyllin copper complex sold as an internal deodorant."
+  note: 11,011 Amazon ratings at 4.5; the label's 'detox' claim is antioxidant and deodorant support, not a liver cleanse.
+  url: https://www.amazon.com/dp/B00028MW1A?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00028MW1A?tag=ibetterlife-20
+
+- name: Fortify Daily Pre+Probiotic, 30 Billion CFUs, 30 ct
+  badge: Probiotic
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-fortify-daily-pre-probiotic-30-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30-day supply, 1 a day)
+    - ~$11.30 on Amazon (about $0.38 per day)
+    - 30 billion CFUs, 11 strains including HOWARU HN019
+  tip: "A 30-billion-CFU daily probiotic with 11 strains and prebiotic fiber; no refrigeration needed."
+  note: 879 Amazon ratings at 4.7; the 50+ version is $14.68 and carries 2,056 ratings.
+  url: https://www.amazon.com/dp/B00T0CVZYY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00T0CVZYY?tag=ibetterlife-20
+
+- name: Ginger Root, 1,100 mg, 240 ct
+  badge: Digestive
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-ginger-root-240-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 240 capsules (120-day supply, 2 a day)
+    - ~$16.65 on Amazon (about $0.14 per day)
+    - 1,100 mg ginger root per 2-capsule serving
+  tip: "The value pick of the herb section: 1,100 mg of ginger root per serving for digestive comfort and motion nausea."
+  note: 17,567 Amazon ratings at 4.6 — the most-reviewed single herb on this page.
+  url: https://www.amazon.com/dp/B074N99XL1?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B074N99XL1?tag=ibetterlife-20
+
+- name: Peppermint Leaf, 700 mg, 100 ct
+  badge: Digestive
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-peppermint-leaf-100-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 100 capsules (about 16 days at 2 capsules, 3 times a day)
+    - ~$7.59 on Amazon (about $0.46 per day)
+    - 700 mg peppermint leaf per 2-capsule serving
+  tip: "Cheap peppermint leaf capsules for after-meal digestive comfort — but the label asks for two capsules three times a day."
+  note: 3,881 Amazon ratings at 4.5; six capsules a day is a real capsule burden.
+  url: https://www.amazon.com/dp/B005P0EK6U?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B005P0EK6U?tag=ibetterlife-20
+
+- name: CalmAid Lavender Oil, 30 ct
+  badge: Stress
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-calmaid-lavender-oil-30-count.jpg
+  stars: 5
+  rating: 4.3
+  meta:
+    - 30 softgels (15–30 days, 1 softgel once or twice a day)
+    - ~$15.17 on Amazon (about $0.51–$1.01 per day)
+    - Silexan lavender oil, a clinically studied ingredient
+  tip: "The one herb here built on a named, clinically studied ingredient: Silexan lavender oil in a once- or twice-daily softgel."
+  note: 7,189 Amazon ratings at 4.3; the 90-count bottle is $39.99 and cheaper per softgel.
+  url: https://www.amazon.com/dp/B007TYY2JA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B007TYY2JA?tag=ibetterlife-20
+
+- name: Ashwagandha, 60 capsules
+  badge: Stress
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-ashwagandha-60-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 capsules (20–30 days at 2–3 capsules a day)
+    - ~$17.24 on Amazon (about $0.57–$0.86 per day)
+    - Traditional Ayurvedic root, Non-GMO Project Verified
+  tip: "An Ayurvedic adaptogen for everyday stress: one capsule two to three times a day with food or water."
+  note: 891 Amazon ratings at 4.5; the 60-count bottle goes fast at the full three-capsule dose.
+  url: https://www.amazon.com/dp/B0002IHEZY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0002IHEZY?tag=ibetterlife-20
+
+- name: St. John's Wort, 700 mg, 180 ct
+  badge: Mood
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-st-johns-wort-180-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 capsules (45-day supply at 4 a day)
+    - ~$14.61 on Amazon (about $0.32 per day)
+    - 700 mg St. John's wort per 2-capsule serving
+  tip: "A traditional mood herb at a low cost per day — two capsules twice daily, and the label suggests at least two months."
+  note: 5,937 Amazon ratings at 4.6; St. John's wort interacts with many prescriptions, so check with a pharmacist first.
+  url: https://www.amazon.com/dp/B00016AICS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00016AICS?tag=ibetterlife-20
+
+- name: Black Cohosh Root, 180 ct
+  badge: Women
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-black-cohosh-180-capsules.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 180 capsules (60–180 days at 1 capsule, 1–3 times a day)
+    - ~$13.95 on Amazon (about $0.08–$0.23 per day)
+    - 180-count bottle of black cohosh root
+  tip: "The most-reviewed women's herb on this page: one capsule up to three times a day, from about eight cents a day."
+  note: 19,976 Amazon ratings at 4.4; a plain root capsule, not a standardized menopause extract.
+  url: https://www.amazon.com/dp/B00CQ7PXXE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00CQ7PXXE?tag=ibetterlife-20
+
+- name: DIM-Plus, 100 mg, 60 ct
+  badge: Women
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-dim-plus-60-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 capsules (30 days for women at 2 a day)
+    - ~$13.82 on Amazon (about $0.46 per day)
+    - 100 mg BR-DIM complex per 2-capsule serving, plus a vegetable blend
+  tip: "Indolplex BR-DIM for estrogen metabolism: women take two capsules daily with food, men two capsules twice daily."
+  note: 6,906 Amazon ratings at 4.5; the dose differs by sex, so read the label before buying.
+  url: https://www.amazon.com/dp/B00016WSDK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00016WSDK?tag=ibetterlife-20
+
+- name: Black Elderberry Capsules, 1,150 mg, 100 ct
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-black-elderberry-capsules-100-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 capsules (25-day supply at 4 a day)
+    - ~$11.41 on Amazon (about $0.46 per day)
+    - 1,150 mg elder berry and flower per 2-capsule serving
+  tip: "Elderberry in a capsule: berry and flower, 1,150 mg per two capsules, with no sugar or gummy base."
+  note: 14,596 Amazon ratings at 4.7; the label asks for two capsules twice daily, not one.
+  url: https://www.amazon.com/dp/B000MXE1K0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000MXE1K0?tag=ibetterlife-20
+
+- name: Echinacea Purpurea Herb, 1,200 mg, 180 ct
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-echinacea-purpurea-180-capsules.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 capsules (20-day supply at 9 a day)
+    - ~$14.27 on Amazon (about $0.71 per day)
+    - 1,200 mg echinacea purpurea per 3-capsule serving
+  tip: "A high-rated echinacea capsule — 4.8 stars — but the label dose is three capsules three times a day."
+  note: 4,796 Amazon ratings at 4.8; the highest-rated herb on this page and the heaviest capsule count.
+  url: https://www.amazon.com/dp/B0006UII08?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0006UII08?tag=ibetterlife-20
+
+- name: Zinc Lozenges with Vitamin C & Echinacea, Wild Berry, 60 ct
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-zinc-lozenges-wild-berry-60-count.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 lozenges (60 days at 1 a day; up to 4 a day for intensive use)
+    - ~$5.04 on Amazon (about $0.08 per day)
+    - 23 mg zinc, 100 mg vitamin C and echinacea per lozenge
+  tip: "The cheapest immune pick on the page: 23 mg zinc and 100 mg vitamin C per wild-berry lozenge, about eight cents a day."
+  note: 7,416 Amazon ratings at 4.6; do not exceed four lozenges a day.
+  url: https://www.amazon.com/dp/B00024D3SK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00024D3SK?tag=ibetterlife-20
+
+- name: PAU d'Arco Inner Bark, 180 ct
+  badge: Traditional
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-pau-darco-inner-bark-180-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 capsules (45-day supply at 4 a day)
+    - ~$12.53 on Amazon (about $0.28 per day)
+    - 2,180 mg pau d'arco inner bark per 4-capsule serving
+  tip: "The South American rainforest bark that anchors the Traditional Support shelf: 2,180 mg per four-capsule serving."
+  note: 3,465 Amazon ratings at 4.7; the label allows up to 12 capsules a day for intensive use, which is a lot.
+  url: https://www.amazon.com/dp/B0009ETAKS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0009ETAKS?tag=ibetterlife-20
+
+- name: Dandelion Root, 180 capsules
+  badge: Traditional
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-dandelion-root-180-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 capsules (60-day supply, 3 a day)
+    - ~$15.99 on Amazon (about $0.27 per day)
+    - 1,575 mg dandelion root per 3-capsule serving
+  tip: "A traditional diuretic herb with one of the biggest review bases on the page: 1,575 mg of dandelion root a day."
+  note: 18,793 Amazon ratings at 4.6; it is a diuretic herb, so check with a doctor if you take blood pressure or potassium-affecting drugs.
+  url: https://www.amazon.com/dp/B0002IWCLU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0002IWCLU?tag=ibetterlife-20
+
+- name: Garlic Bulb, 580 mg, 100 ct
+  badge: Heart
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-garlic-bulb-100-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 100 capsules (33–100 days at 1 capsule, 1–3 times a day)
+    - ~$9.19 on Amazon (about $0.09–$0.28 per day)
+    - 580 mg garlic bulb per capsule; contains sulfites
+  tip: "Plain garlic bulb capsules for heart health support: 580 mg per capsule, one to three times a day."
+  note: 521 Amazon ratings at 4.6; the label notes sulfites, which matters for some people.
+  url: https://www.amazon.com/dp/B00125VPZ6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00125VPZ6?tag=ibetterlife-20
+
+- name: Hawthorn Berries, 100 ct
+  badge: Heart
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-hawthorn-berries-100-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 100 capsules (about 11 days at 9 a day)
+    - ~$9.19 on Amazon (about $0.83 per day)
+    - 1.08 g hawthorn berry per 3-capsule serving
+  tip: "The traditional hawthorn berry capsule — but the label dose is three capsules three times a day."
+  note: 2,509 Amazon ratings at 4.6; at nine capsules a day this is the costliest herb on the page per day.
+  url: https://www.amazon.com/dp/B00020HQW8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00020HQW8?tag=ibetterlife-20
+
+- name: Olive Leaf Extract, 20% Oleuropein, 60 ct
+  badge: Heart
+  retailer: Amazon
+  image: /images/brands/nature-s-way/natures-way-olive-leaf-extract-60-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30-day supply, 1 capsule twice a day)
+    - ~$14.48 on Amazon (about $0.48 per day)
+    - 250 mg extract standardized to 20% oleuropein per capsule
+  tip: "A standardized olive leaf extract — 250 mg at 20% oleuropein — one capsule twice a day with food."
+  note: 1,294 Amazon ratings at 4.6; this is the extra-strength 20% oleuropein version.
+  url: https://www.amazon.com/dp/B000F4WTGE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000F4WTGE?tag=ibetterlife-20

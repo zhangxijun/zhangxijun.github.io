@@ -1,0 +1,220 @@
+# Metagenics brand page product cards (English).
+# Rendered by {{< product-grid data="metagenics" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Vitamin D (1-2), Magnesium (3), OmegaGenics (4-6), UltraFlora (7-9), PhytoMulti & Estrovera (10-12).
+
+- name: Vitamin D3 10,000 + K, MK-7, 60 Softgels
+  badge: Highest dose
+  retailer: Amazon
+  image: /images/brands/metagenics/d3-10000-k-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 softgels (60 servings, 1 softgel)
+    - ~$32.95 on Amazon (about $0.55 a serving)
+    - 250 mcg (10,000 IU) D3 with vitamin K2 as MK-7 in coconut and MCT oil
+  tip: "A correction dose in an oil base: 10,000 IU of D3 with MK-7, in coconut and MCT oil because vitamin D is fat-soluble and absorbs better that way."
+  note: 5,823 Amazon ratings at 4.7, the most-reviewed bottle here. 10,000 IU is a short-term dose for a low result, not a daily habit. iHerb has it at $33.01.
+  url: https://www.amazon.com/dp/B00ECH40MQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00ECH40MQ?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-vitamin-d3-10-000-k-60-softgels/125357?rcode=RZK388
+
+- name: Vitamin D3 5,000 + K2, MK-7, 60 Softgels
+  badge: Daily dose
+  retailer: Amazon
+  image: /images/brands/metagenics/d3-5000-k-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 softgels (60 servings, 1 softgel)
+    - ~$29.95 on Amazon (about $0.50 a serving)
+    - 125 mcg (5,000 IU) D3 with K2 as MK-7
+  tip: "The everyday version: 5,000 IU with K2, for the eight to twelve weeks after a low vitamin D test and for people who stay on a higher maintenance dose by instruction."
+  note: 3,654 Amazon ratings at 4.7. iHerb is $30.06 for the same 60 softgels.
+  url: https://www.amazon.com/dp/B07Q599VMT?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07Q599VMT?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-vitamin-d3-5-000-k-60-softgels/125359?rcode=RZK388
+
+- name: Magnesium Glycinate, 100 mg, 120 Tablets
+  badge: Calm and sleep
+  retailer: Amazon
+  image: /images/brands/metagenics/magnesium-glycinate-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 tablets (120 servings, 1 tablet)
+    - ~$34.95 on Amazon (about $0.29 a serving)
+    - 100 mg magnesium as magnesium glycinate per tablet
+  tip: "A low-dose glycinate tablet: 100 mg each, so the dose is easy to split morning and night without loose stools, which is the reason practitioners pick the glycinate form."
+  note: 3,144 Amazon ratings at 4.7 across the 120 and 240 counts. Two or three tablets are a realistic daily dose, so the bottle is a one- to two-month supply. iHerb is $36.04.
+  url: https://www.amazon.com/dp/B009601964?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B009601964?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-magnesium-glycinate-100-mg-120-tablets/125361?rcode=RZK388
+
+- name: OmegaGenics EPA-DHA 720, 120 Softgels
+  badge: 720 mg per serving
+  retailer: Amazon
+  image: /images/brands/metagenics/omegagenics-720-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 40 servings (3 softgels, 720 mg EPA + DHA)
+    - ~$59.95 on Amazon (about $1.50 a serving)
+    - 720 mg EPA and DHA per serving, lemon-lime, purity tested
+  tip: "A concentrated fish oil at 720 mg of EPA and DHA per serving, with the lemon-lime flavour that keeps it from tasting like a harbour."
+  note: 2,355 Amazon ratings at 4.7. Three softgels a serving means the 120-count is 40 days — check the serving size before you compare it with a 1,000 mg bottle.
+  url: https://www.amazon.com/dp/B001HJYUDG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001HJYUDG?tag=ibetterlife-20
+
+- name: OmegaGenics Omega-3 1,000 mg EPA-DHA, 120 Softgels
+  badge: Best omega value
+  retailer: Amazon
+  image: /images/brands/metagenics/omegagenics-1000-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$84.95 on Amazon (about $0.71 a serving)
+    - 1,000 mg EPA and DHA per softgel, third-party tested for 200+ contaminants
+  tip: "The better buy in the omega range: one softgel delivers about 1,000 mg of EPA and DHA, so 120 softgels is 120 days at 71 cents — less than half the cost per milligram of the 720 bottle."
+  note: 1,847 Amazon ratings at 4.7. Large softgel. Usually cheaper per milligram than the 720 and the 2400.
+  url: https://www.amazon.com/dp/B00XWBFA7C?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00XWBFA7C?tag=ibetterlife-20
+
+- name: OmegaGenics EPA-DHA 2400, Lemon, 30 Servings
+  badge: Therapeutic dose
+  retailer: Amazon
+  image: /images/brands/metagenics/omegagenics-2400-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 servings (liquid, 2,400 mg EPA + DHA)
+    - ~$67.95 on Amazon (about $2.27 a serving)
+    - 2,400 mg EPA and DHA per serving in triglyceride form, lemon
+  tip: "A liquid omega at 2,400 mg of EPA and DHA a serving, triglyceride form, for a two-gram-plus protocol that would otherwise be six capsules."
+  note: 316 Amazon ratings at 4.7 — the thinnest base here. At $2.27 a serving it is the most expensive way to buy omega-3s on this page.
+  url: https://www.amazon.com/dp/B01JN14WQE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01JN14WQE?tag=ibetterlife-20
+
+- name: UltraFlora Balance Probiotic, 15 Billion CFU, 60 Capsules
+  badge: Two researched strains
+  retailer: Amazon
+  image: /images/brands/metagenics/ultraflora-balance-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$49.95 on Amazon (about $0.83 a serving)
+    - 15 billion CFU of L. acidophilus NCFM and B. lactis Bi-07
+  tip: "The everyday UltraFlora: 15 billion CFU of two strains that between them have decades of trials behind them, shelf-stable, no refrigeration."
+  note: 2,193 Amazon ratings at 4.7 across the 30, 60 and 120 counts. iHerb sells the 30-count at $26.11 and the 120-count at $89.62.
+  url: https://www.amazon.com/dp/B004GLCX2M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B004GLCX2M?tag=ibetterlife-20
+
+- name: UltraFlora Women's Probiotic, 30 Capsules
+  badge: Vaginal health
+  retailer: Amazon
+  image: /images/brands/metagenics/ultraflora-womens-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$37.95 on Amazon (about $1.27 a serving)
+    - L. rhamnosus GR-1 and L. reuteri RC-14, shelf-stable
+  tip: "The GR-1 and RC-14 strains, the pair with the largest trial base for vaginal and urinary health, in a one-a-day capsule that does not need the fridge."
+  note: 1,343 Amazon ratings at 4.7. iHerb is $37.67. Oral capsules colonise the vagina, which is the route the trials used.
+  url: https://www.amazon.com/dp/B00KGSAE6G?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00KGSAE6G?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-ultraflora-women-s-probiotic-vaginal-health-30-capsules/125356?rcode=RZK388
+
+- name: UltraFlora Spectrum, 30 Billion CFU, 30 Capsules
+  badge: 7 strains
+  retailer: Amazon
+  image: /images/brands/metagenics/ultraflora-spectrum-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$59.95 on Amazon (about $2.00 a serving)
+    - 30 billion CFU across seven Lactobacillus and Bifidobacterium strains
+  tip: "The broad one: 30 billion CFU across seven strains, for after antibiotics or when a single-strain probiotic has not moved anything."
+  note: 524 Amazon ratings at 4.7. Two dollars a capsule is the most expensive serving on this page; a 30-day course is the way to use it.
+  url: https://www.amazon.com/dp/B009D16R4U?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B009D16R4U?tag=ibetterlife-20
+
+- name: PhytoMulti Multivitamin Without Iron, 60 Tablets
+  badge: Phytonutrient multi
+  retailer: Amazon
+  image: /images/brands/metagenics/phytomulti-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60 servings, 1 tablet)
+    - ~$44.95 on Amazon (about $0.75 a serving)
+    - Vitamins and minerals plus a phytonutrient blend; no iron
+  tip: "A multivitamin with a phytonutrient blend of lutein, lycopene, resveratrol and broccoli seed rather than a plain vitamin panel, in one tablet a day."
+  note: 2,575 Amazon ratings at 4.7 across the sizes. The no-iron version is the default for men and for women past menopause; a 60-count is two months.
+  url: https://www.amazon.com/dp/B006Z12O8Y?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B006Z12O8Y?tag=ibetterlife-20
+
+- name: PhytoMulti Multivitamin with Iron, 18 mg, 60 Tablets
+  badge: With iron
+  retailer: Amazon
+  image: /images/brands/metagenics/phytomulti-iron-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60 servings, 1 tablet)
+    - ~$44.95 on Amazon (about $0.75 a serving)
+    - 18 mg iron as bisglycinate, plus the PhytoMulti phytonutrient blend
+  tip: "The same multivitamin with 18 mg of iron bisglycinate, the chelated form that is easier on the stomach — for menstruating women or anyone with a low ferritin result."
+  note: 1,151 Amazon ratings at 4.7. Do not take iron without a blood test unless a clinician has told you to. iHerb is $45.41.
+  url: https://www.amazon.com/dp/B007KL6SP8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B007KL6SP8?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-phytomulti-multivitamin-with-iron-60-tablets/125364?rcode=RZK388
+
+- name: Estrovera, 30 Tablets
+  badge: Menopause
+  retailer: Amazon
+  image: /images/brands/metagenics/estrovera-30.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 30 tablets (30 servings, 1 tablet)
+    - ~$39.95 on Amazon (about $1.33 a serving)
+    - ERr 731, a rhapontic rhubarb extract, 4 mg per tablet
+  tip: "The one product here with a patented extract: ERr 731, a rhapontic rhubarb root extract studied for hot flushes, in a one-a-day tablet."
+  note: 2,167 Amazon ratings at 4.4, the lowest score on this page. It takes four to twelve weeks to judge, and it is not a hormone. iHerb is $39.64.
+  url: https://www.amazon.com/dp/B005NKRJWE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B005NKRJWE?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/metagenics-estrovera-menopause-30-tablets/125370?rcode=RZK388

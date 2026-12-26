@@ -1,0 +1,221 @@
+# Optimum Nutrition brand page product cards (English).
+# Rendered by {{< product-grid data="optimum-nutrition" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Whey & protein (1-4), Mass & plant (5-6), Creatine (7-8),
+# Energy & pre-workout (9-10), Multivitamins (11-12).
+
+- name: Gold Standard 100% Whey, Double Rich Chocolate, 5 lb
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/gs-whey-chocolate-5lb.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 74 servings (1 scoop, 30.4 g)
+    - ~$105.99 on Amazon (about $1.43 a serving)
+    - 24 g protein, 5.5 g BCAAs, 1 g sugar, no sucralose
+  tip: "The tub the gym standard was named after: isolate, concentrate and peptides blended to 24 g of protein a scoop, instantized so it mixes in a shaker without clumps."
+  note: 101,507 Amazon ratings at 4.6, shared across the 2 lb, 5 lb and 10 lb sizes. iHerb's 5.05 lb tub is $134.64, about $1.82 a serving.
+  url: https://www.amazon.com/dp/B000QSNYGI?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000QSNYGI?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-gold-standard-100-whey-protein-double-rich-chocolate-5-05-lb-2-29-kg/27509?rcode=RZK388
+
+- name: Gold Standard 100% Isolate, Rich Vanilla, 3 lb
+  badge: Leanest whey
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/gs-isolate-3lb.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 44 servings (1 scoop)
+    - ~$89.99 on Amazon (about $2.05 a serving)
+    - 25 g protein, 1 g carbohydrate, 5.5 g BCAAs
+  tip: "Hydrolysed and ultra-filtered whey isolate: 25 g of protein and a single gram of carbohydrate a scoop, for people counting carbs or lactose."
+  note: 2,048 Amazon ratings at 4.6 — a small base next to the blend, and the price per serving is 43% higher. iHerb's 2.91 lb tub is $130.14.
+  url: https://www.amazon.com/dp/B07MMQNXTK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07MMQNXTK?tag=ibetterlife-20
+
+- name: Gold Standard 100% Casein, Chocolate Supreme, 4 lb
+  badge: Night-time protein
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/gs-casein-4lb.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 53 servings (1 heaping scoop, 34 g)
+    - ~$84.99 on Amazon (about $1.60 a serving)
+    - 24 g micellar casein, 9 g EAAs, 85 mg magnesium, 11 mg zinc
+  tip: "The first all-casein powder on the market, and still the reference: micellar casein digests over hours, so it is the 30-minutes-before-bed scoop rather than the post-workout one."
+  note: 9,284 Amazon ratings at 4.6. Thick — mix it with more water than whey, or it turns into pudding.
+  url: https://www.amazon.com/dp/B002DYJ0M0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002DYJ0M0?tag=ibetterlife-20
+
+- name: Gold Standard 24 g Protein Shake, Chocolate, 12 ct
+  badge: Ready to drink
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/gs-shake-rtd-12.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 12 bottles (12 servings)
+    - ~$22.99 on Amazon (about $1.92 a bottle)
+    - 24 g protein, 1 g sugar, 24 vitamins and minerals
+  tip: "The tub, bottled: 24 g of protein plus a vitamin panel in a shake you drink without a shaker. It exists for the commute and the locker bag, not for value."
+  note: 4,353 Amazon ratings at 4.5. At $1.92 a bottle it costs more than a scoop of the powder; iHerb sells a 4-pack at $18.75.
+  url: https://www.amazon.com/dp/B09V1S9168?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09V1S9168?tag=ibetterlife-20
+
+- name: Serious Mass Weight Gainer, Chocolate, 6 lb
+  badge: Mass gainer
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/serious-mass-chocolate-6lb.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 8 servings (2 heaping scoops, 334 g)
+    - ~$59.98 on Amazon (about $7.50 a serving)
+    - 1,250 calories, 50 g protein, 250 g+ carbohydrate
+  tip: "A 1,250-calorie shake for people who cannot eat enough to gain: 50 g of protein and more than 250 g of carbohydrate in one 334 g serving."
+  note: 19,184 Amazon ratings at 4.5, and the reviews complain about the scoop size more than the taste. iHerb's 6 lb tub is $100.65, about $12.58 a serving.
+  url: https://www.amazon.com/dp/B0015R36SK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0015R36SK?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-serious-mass-chocolate-6-lb-2-72-kg/66475?rcode=RZK388
+
+- name: Gold Standard 100% Plant Protein, Creamy Vanilla, 1.5 lb
+  badge: Vegan
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/gs-plant-1-5lb.jpg
+  stars: 4
+  rating: 4.1
+  meta:
+    - 20 servings (1 scoop)
+    - ~$34.99 on Amazon (about $1.75 a serving)
+    - Pea, rice and fava bean; all 9 essential amino acids, 0 g sugar
+  tip: "The plant entry in the Gold Standard family: pea, rice and fava blended for a complete amino profile, no artificial sweeteners, 0 g of sugar."
+  note: 1,065 Amazon ratings at 4.1, the weakest score on this page. iHerb only stocks the 1.76 lb chocolate fudge version.
+  url: https://www.amazon.com/dp/B09VM9VGCC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09VM9VGCC?tag=ibetterlife-20
+
+- name: Micronized Creatine Monohydrate Powder, Unflavored, 120 Servings
+  badge: Cheapest per gram
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/creatine-powder-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 servings (5 g a scoop, 600 g tub)
+    - ~$22.39 on Amazon (about $0.19 a serving)
+    - Pure micronized creatine monohydrate, unflavored, banned substance tested
+  tip: "The best-value supplement on this page and one of the best in the category: 5 g of micronized monohydrate for 19 cents a day, with nothing added."
+  note: 81,499 Amazon ratings at 4.6. iHerb charges $39.64 for the same 600 g.
+  url: https://www.amazon.com/dp/B002DYIZEO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002DYIZEO?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-micronized-creatine-powder-unflavored-1-32-lb-600-g/68616?rcode=RZK388
+
+- name: Micronized Creatine Monohydrate Capsules, 300 ct
+  badge: Capsule form
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/creatine-caps-300.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 150 servings (2 capsules, 2.5 g)
+    - ~$49.99 on Amazon (about $0.33 a serving)
+    - 1.25 g creatine monohydrate per capsule, no scoop or shaker needed
+  tip: "Creatine for people who will not carry powder: two capsules give 2.5 g, so a full 5 g day is four capsules. The highest-rated bottle here at 4.7."
+  note: 30,678 Amazon ratings at 4.7 — and 74% dearer per gram than the powder. iHerb's 300-count is $66.91.
+  url: https://www.amazon.com/dp/B000GIQS0W?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000GIQS0W?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-micronized-creatine-300-capsules-1-250-mg-per-capsule/116773?rcode=RZK388
+
+- name: Gold Standard Pre-Workout, Fruit Punch, 30 Servings
+  badge: 175 mg caffeine
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/pre-workout-fruit-punch.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 30 servings (1 scoop, 300 g tub)
+    - ~$24.99 on Amazon (about $0.83 a serving)
+    - 175 mg caffeine, plus beta-alanine, creatine and citrulline
+  tip: "A moderate pre-workout: 175 mg of caffeine is about two espressos, not the 350 mg some rivals load, with beta-alanine and creatine alongside."
+  note: 14,157 Amazon ratings at 4.4. iHerb stocks blueberry lemonade and green apple at $36.82, roughly 50% more.
+  url: https://www.amazon.com/dp/B00PYB2X8C?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00PYB2X8C?tag=ibetterlife-20
+
+- name: Essential Amino Energy, Concord Grape, 1 lb
+  badge: Anytime energy
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/amino-energy-grape.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 65 servings (2 scoops)
+    - ~$43.50 on Amazon (about $0.67 a serving)
+    - 100 mg caffeine and an amino acid blend per 2-scoop serving
+  tip: "Half sports drink, half coffee substitute: amino acids with 100 mg of caffeine, for the 3 p.m. slot or intra-workout sipping rather than a protein dose."
+  note: 13,819 Amazon ratings at 4.6. iHerb sells the 9.5 oz / 30-serving tub at $32.21, so check the serving count before comparing.
+  url: https://www.amazon.com/dp/B006R76WK2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B006R76WK2?tag=ibetterlife-20
+
+- name: Opti-Men Daily Multivitamin, 240 Tablets
+  badge: 80-day supply
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/opti-men-240.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 80 servings (3 tablets)
+    - ~$59.37 on Amazon (about $0.74 a day)
+    - 25 vitamins and minerals, 275 mg+ B-complex, 1 g free-form amino acids
+  tip: "The multivitamin sold to gyms: 25 vitamins and minerals plus a gram of amino acids in three tablets a day, dosed for men training rather than for a general check-up."
+  note: 23,567 Amazon ratings at 4.6. iHerb's 240-count is $86.40, the 90-count $35.92.
+  url: https://www.amazon.com/dp/B00MEVITCY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00MEVITCY?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-opti-men-multivitamin-for-active-men-240-tablets/68548?rcode=RZK388
+
+- name: Opti-Women Daily Multivitamin, 120 Capsules
+  badge: Women's formula
+  retailer: Amazon
+  image: /images/brands/optimum-nutrition/opti-women-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 servings (2 capsules)
+    - ~$29.90 on Amazon (about $0.50 a day)
+    - 22 vitamins and minerals, 600 mcg folic acid, 18 mg iron
+  tip: "The female counterpart: 22 vitamins and minerals, 600 mcg of folic acid and 18 mg of iron in two capsules — the iron is the part most gummy multis leave out."
+  note: 12,899 Amazon ratings at 4.6. Cheaper per day than Opti-Men and only two capsules. iHerb's 120-count is $38.78.
+  url: https://www.amazon.com/dp/B000GIQRW6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000GIQRW6?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/optimum-nutrition-opti-women-multivitamin-for-active-women-120-capsules/38973?rcode=RZK388

@@ -1,0 +1,199 @@
+# Carlson Labs brand page product cards (English).
+# Rendered by {{< product-grid data="carlson-labs" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Cod liver oil (1-2), Fish oil (3-5), Vitamin D & K (6-9), Kids & minerals (10-11).
+
+- name: Cod Liver Oil, Lemon, 1,100 mg Omega-3s, 500 mL
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/carlson-labs/cod-liver-lemon-500.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 100 servings (1 teaspoon, 5 mL)
+    - ~$72.25 on Amazon (about $0.72 a serving)
+    - 1,100 mg omega-3s plus vitamins A and D3 per teaspoon
+  tip: "The bottle the brand is known for: Arctic cod oil with 1,100 mg of omega-3s and the vitamins A and D3 that come with the liver, in a lemon flavour that does not taste like fish."
+  note: 12,056 Amazon ratings at 4.8. Refrigerate after opening. iHerb sells the same 500 mL at $69.83.
+  url: https://www.amazon.com/dp/B003B3P4PO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003B3P4PO?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/carlson-wild-norwegian-cod-liver-oil-natural-lemon-16-9-fl-oz-500-ml/2804?rcode=RZK388
+
+- name: Premium Cod Liver Oil, 1,000 mg, 250 Softgels
+  badge: Cheapest per softgel
+  retailer: Amazon
+  image: /images/brands/carlson-labs/cod-liver-softgels-250.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 250 softgels (250 servings)
+    - ~$60.52 on Amazon (about $0.24 a serving)
+    - 250 mg omega-3s plus vitamins A and D3 per softgel
+  tip: "Cod liver oil without the spoon: one softgel carries 250 mg of omega-3s and the A and D3, and the bottle is 250 days for $60.52."
+  note: 6,121 Amazon ratings at 4.7. The lowest omega-3 dose per serving on this page — buy it for the vitamins as much as the oil.
+  url: https://www.amazon.com/dp/B001LF39PG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001LF39PG?tag=ibetterlife-20
+
+- name: The Very Finest Fish Oil, 1,600 mg Omega-3s, Lemon, 500 mL
+  badge: Highest liquid dose
+  retailer: Amazon
+  image: /images/brands/carlson-labs/very-finest-1600-500.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 100 servings (1 teaspoon, 5 mL)
+    - ~$59.42 on Amazon (about $0.59 a serving)
+    - 1,600 mg omega-3s including EPA and DHA per teaspoon
+  tip: "The strongest liquid in the range: 1,600 mg of omega-3s in a teaspoon, no cod liver, so no vitamin A — the right bottle if you want omega-3s and nothing else."
+  note: 7,743 Amazon ratings at 4.8. iHerb has the same 500 mL at $58.58, a few dollars less.
+  url: https://www.amazon.com/dp/B001LF39RO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001LF39RO?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/carlson-norwegian-the-very-finest-fish-oil-natural-lemon-16-9-fl-oz-500-ml/2796?rcode=RZK388
+
+- name: Elite Omega-3 Gems, 1,600 mg, Lemon, 130 Softgels
+  badge: Norwegian, wild caught
+  retailer: Amazon
+  image: /images/brands/carlson-labs/elite-gems-130.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 65 servings (2 softgels, 800 mg each)
+    - ~$42.42 on Amazon (about $0.65 a serving)
+    - 1,600 mg omega-3s per serving, IFOS and IGEN Non-GMO certified
+  tip: "The flagship softgel: two lemon capsules give 1,600 mg of omega-3s, the same dose as a teaspoon of the liquid, without the bottle and the spoon."
+  note: 2,356 Amazon ratings at 4.8 on the 130-count. iHerb lists 120 and 240 counts, not this size.
+  url: https://www.amazon.com/dp/B081VWWGCZ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B081VWWGCZ?tag=ibetterlife-20
+
+- name: Maximum Omega 2000, 2,000 mg, Lemon, 90 Softgels
+  badge: 2,000 mg per serving
+  retailer: Amazon
+  image: /images/brands/carlson-labs/maximum-omega-2000.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 45 servings (2 softgels, 1,000 mg each)
+    - ~$33.92 on Amazon (about $0.75 a serving)
+    - 2,000 mg omega-3s per serving, the highest dose in the range
+  tip: "The highest-dose softgel Carlson makes: 2,000 mg of omega-3s in two capsules, for people whose cardiologist asked for a gram-plus of EPA and DHA a day."
+  note: 2,649 Amazon ratings at 4.8. The 90-count is the size to buy; the 30-count works out at $1.38 a serving. iHerb's 180-count is $87.84.
+  url: https://www.amazon.com/dp/B06XT1C1ZG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B06XT1C1ZG?tag=ibetterlife-20
+
+- name: Vitamin D3, 2,000 IU (50 mcg), 360 Softgels
+  badge: 7 cents a day
+  retailer: Amazon
+  image: /images/brands/carlson-labs/d3-2000-360.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 360 softgels (360 servings)
+    - ~$25.42 on Amazon (about $0.07 a serving)
+    - 2,000 IU (50 mcg) cholecalciferol in a small softgel
+  tip: "A year of vitamin D3 for $25.42: 2,000 IU a day in a tiny softgel, the dose most adults are told to take when a blood test comes back low."
+  note: 1,485 Amazon ratings at 4.7. iHerb stocks a 120-count, not this size.
+  url: https://www.amazon.com/dp/B001LF39UG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001LF39UG?tag=ibetterlife-20
+
+- name: Vitamin D3 + K2, 2,000 IU / 90 mcg MK-7, 120 Capsules
+  badge: D3 with K2
+  retailer: Amazon
+  image: /images/brands/carlson-labs/d3-k2-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (120 servings)
+    - ~$27.63 on Amazon (about $0.23 a serving)
+    - 50 mcg (2,000 IU) D3 with 90 mcg vitamin K2 as MK-7
+  tip: "D3 paired with K2 as MK-7, the form that lasts longest in the blood: the pairing exists because K2 directs calcium into bone rather than soft tissue."
+  note: 351 Amazon ratings at 4.6, a small base. iHerb sells the same 120 capsules at $21.36.
+  url: https://www.amazon.com/dp/B072MKTGFK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B072MKTGFK?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/carlson-vitamin-d3-k2-120-vegetarian-capsules/116233?rcode=RZK388
+
+- name: Super Daily D3, 6,000 IU (150 mcg), 365 Drops
+  badge: Highest D3 dose
+  retailer: Amazon
+  image: /images/brands/carlson-labs/super-daily-d3-6000.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 365 drops (365 servings)
+    - ~$21.23 on Amazon (about $0.06 a serving)
+    - 6,000 IU (150 mcg) in one unflavoured drop, vegetarian
+  tip: "One drop a day in food or a drink: 6,000 IU, the dose used to correct a deficiency rather than maintain, at six cents a serving."
+  note: 2,823 Amazon ratings at 4.6 across the Super Daily D3 sizes. The same bottle also comes in 1,000, 2,000 and 5,000 IU strengths.
+  url: https://www.amazon.com/dp/B078STF5XB?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B078STF5XB?tag=ibetterlife-20
+
+- name: Baby's Super Daily D3, 400 IU, 365 Drops
+  badge: For infants
+  retailer: Amazon
+  image: /images/brands/carlson-labs/baby-d3-drops.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 365 drops (365 servings)
+    - ~$12.65 on Amazon (about $0.03 a serving)
+    - 400 IU (10 mcg) in a single drop, the AAP's recommended infant intake
+  tip: "The infant version: one 400 IU drop a day, which is the amount the American Academy of Pediatrics recommends for breastfed babies, in a bottle that lasts the first year."
+  note: 4,625 Amazon ratings at 4.7. Unflavoured, so it goes into a bottle or onto a spoon without a fight.
+  url: https://www.amazon.com/dp/B003BVIBMO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003BVIBMO?tag=ibetterlife-20
+
+- name: Kid's The Very Finest Fish Oil, 800 mg, Orange, 200 mL
+  badge: For children
+  retailer: Amazon
+  image: /images/brands/carlson-labs/kids-very-finest-200.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 48 servings (1/2 teaspoon, 2.5 mL)
+    - ~$29.67 on Amazon (about $0.62 a serving)
+    - 800 mg omega-3s per half teaspoon, orange flavour
+  tip: "The children's liquid: 800 mg of omega-3s in half a teaspoon of orange oil, for ages 1 and up, with a taste that survives being mixed into yoghurt."
+  note: 707 Amazon ratings at 4.7. iHerb has the same 200 mL at $28.96 and a lemon version.
+  url: https://www.amazon.com/dp/B001LF39H4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001LF39H4?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/carlson-kid-s-norwegian-the-very-finest-fish-oil-natural-lemon-800-mg-6-7-fl-oz-200-ml/8768?rcode=RZK388
+
+- name: Chewable Iron, 30 mg, Strawberry, 120 Tablets
+  badge: Gentle iron
+  retailer: Amazon
+  image: /images/brands/carlson-labs/chewable-iron-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 tablets (120 servings)
+    - ~$17.85 on Amazon (about $0.15 a serving)
+    - 30 mg of iron per tablet in a strawberry chew
+  tip: "The iron supplement for people who cannot swallow pills: 30 mg in a strawberry chewable, which is also the reason to keep the bottle away from children."
+  note: 1,298 Amazon ratings at 4.6. Iron is constipating and toxic in overdose; take it with vitamin C, not with coffee or tea.
+  url: https://www.amazon.com/dp/B07JH154HM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07JH154HM?tag=ibetterlife-20

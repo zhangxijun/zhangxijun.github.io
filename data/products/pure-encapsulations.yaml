@@ -1,0 +1,209 @@
+# Pure Encapsulations brand page product cards (English).
+# Rendered by {{< product-grid data="pure-encapsulations" item="N" >}}
+# Prices, ratings and counts read on Amazon US on 2026-12-26; they move, so treat them as a snapshot.
+# Sold mainly through practitioners; iHerb lists the line but shows most sizes as unavailable in the US.
+# Order matches the page: Minerals (1-3), Vitamins (4-7), Specialty (8-10), Omega & bone (11-12).
+
+- name: Magnesium (Glycinate), 180 Capsules
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/magnesium-glycinate-180.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 capsules (180 servings, 1 capsule)
+    - ~$46.50 on Amazon (about $0.26 a serving)
+    - 120 mg magnesium as magnesium glycinate per capsule
+  tip: "The bottle that carries the brand: 120 mg of magnesium glycinate a capsule, the amino-acid-bound form chosen for tolerance rather than for bowel effect."
+  note: 55,540 Amazon ratings at 4.7, far and away the most-reviewed product here. 180 days for $46.50.
+  url: https://www.amazon.com/dp/B0058HWV9S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0058HWV9S?tag=ibetterlife-20
+
+- name: Magnesium (Citrate), 180 Capsules
+  badge: For regularity
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/magnesium-citrate-180.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 capsules (180 servings, 1 capsule)
+    - ~$34.50 on Amazon (about $0.19 a serving)
+    - 150 mg magnesium as magnesium citrate per capsule
+  tip: "The cheaper magnesium, and the one that moves the bowel: 150 mg of citrate a capsule for 19 cents, useful when constipation is the reason you are taking magnesium at all."
+  note: 14,567 Amazon ratings at 4.7. Citrate is more likely than glycinate to cause urgency; take it with food.
+  url: https://www.amazon.com/dp/B0017CRZIK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0017CRZIK?tag=ibetterlife-20
+
+- name: Zinc 30 mg, 180 Capsules
+  badge: Picolinate form
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/zinc-30-180.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 capsules (180 servings, 1 capsule)
+    - ~$40.50 on Amazon (about $0.23 a serving)
+    - 30 mg zinc as zinc picolinate per capsule
+  tip: "30 mg of zinc picolinate, the chelated form, one capsule a day. That dose is for correcting a shortfall, not for taking forever alongside a multivitamin that already contains zinc."
+  note: 15,458 Amazon ratings at 4.8. Long-term 30 mg zinc without copper can unbalance copper status; cycle it.
+  url: https://www.amazon.com/dp/B000H7Y9A8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000H7Y9A8?tag=ibetterlife-20
+
+- name: Vitamin D3, 125 mcg (5,000 IU), 120 Capsules
+  badge: 5,000 IU
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/d3-5000-120.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$36.00 on Amazon (about $0.30 a serving)
+    - 125 mcg (5,000 IU) cholecalciferol per capsule
+  tip: "A correction dose in a small capsule: 5,000 IU of D3 a day, which is what a low blood result usually calls for before dropping to a maintenance dose."
+  note: 8,923 Amazon ratings at 4.8. The same bottle comes in 1,000 and 2,000 IU strengths for daily upkeep.
+  url: https://www.amazon.com/dp/B0017Q948U?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0017Q948U?tag=ibetterlife-20
+
+- name: Vitamin D3 & K2, 120 Capsules
+  badge: 4,000 IU with MK-7
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/d3-k2-120.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$35.50 on Amazon (about $0.30 a serving)
+    - 100 mcg (4,000 IU) D3 with 100 mcg K2 as MK-7
+  tip: "D3 and K2 in one capsule: 4,000 IU of D3 with 100 mcg of menaquinone-7, the long-acting K2 form, for people taking vitamin D at a dose worth pairing."
+  note: 6,566 Amazon ratings at 4.8, the best-rated D3 product here. K2 matters if you take warfarin — ask first.
+  url: https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BZ8TMDQ5?tag=ibetterlife-20
+
+- name: B-Complex Plus, 120 Capsules
+  badge: Methylated Bs
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/b-complex-plus-120.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$42.00 on Amazon (about $0.35 a serving)
+    - Metafolin L-5-MTHF folate, methylcobalamin B12, 100 mg B1
+  tip: "One capsule with the B vitamins in the forms people with MTHFR variants can use: Metafolin L-5-MTHF instead of folic acid, and methylcobalamin rather than cyanocobalamin."
+  note: 11,723 Amazon ratings at 4.8. Bright yellow urine is the riboflavin leaving; it is harmless.
+  url: https://www.amazon.com/dp/B00JYFN6DU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00JYFN6DU?tag=ibetterlife-20
+
+- name: O.N.E. Multivitamin, 120 Capsules
+  badge: Once daily
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/one-multivitamin-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$92.00 on Amazon (about $0.77 a serving)
+    - 24 nutrients including CoQ10, ALA, lutein, zeaxanthin and Metafolin
+  tip: "The one-capsule multivitamin for people who will not take three: 24 nutrients including CoQ10, alpha lipoic acid and FloraGLO lutein, at 77 cents a day."
+  note: 11,531 Amazon ratings at 4.6 across the 30, 60 and 120 counts. The capsule smells strongly of sulphur — that is the chlorella and it is normal.
+  url: https://www.amazon.com/dp/B01BGZVXC6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01BGZVXC6?tag=ibetterlife-20
+
+- name: NAC 600 mg, 90 Capsules
+  badge: Glutathione precursor
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/nac-600-90.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 capsules (90 servings, 1 capsule)
+    - ~$38.50 on Amazon (about $0.43 a serving)
+    - 600 mg N-acetyl-l-cysteine, free-form, vegetarian capsule
+  tip: "600 mg of N-acetyl cysteine, the precursor the body uses to make glutathione, in a plain vegetarian capsule with no filler."
+  note: 4,252 Amazon ratings at 4.7. Take it away from antibiotics and drink water; the smell is the sulphur in the molecule.
+  url: https://www.amazon.com/dp/B00OA6NLG0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00OA6NLG0?tag=ibetterlife-20
+
+- name: Digestive Enzymes Ultra, 90 Capsules
+  badge: Broad-spectrum enzymes
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/digestive-enzymes-90.jpg
+  stars: 4
+  rating: 4.6
+  meta:
+    - 90 capsules (45 servings, 2 capsules)
+    - ~$38.00 on Amazon (about $0.84 a serving)
+    - Vegetarian enzyme blend covering protein, fat, dairy, fibre and starch
+  tip: "A broad vegetarian enzyme blend taken with meals, for people who react to dairy or fat rather than to a single food."
+  note: "5,372 Amazon ratings at 4.6 and the priciest per serving here at $0.84. It is a trial product: works for some, does nothing for others."
+  url: https://www.amazon.com/dp/B0016XGOVO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0016XGOVO?tag=ibetterlife-20
+
+- name: CoQ10 120 mg, 120 Capsules
+  badge: 99 cents a day
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/coq10-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$119.00 on Amazon (about $0.99 a serving)
+    - 120 mg coenzyme Q10 per capsule, in a vegetarian capsule
+  tip: "Ubiquinone at 120 mg, the dose used in most heart-failure research, in a capsule with no oil base — which is why it costs more than the ubiquinol brands."
+  note: 1,698 Amazon ratings at 4.7. If you take a statin, CoQ10 is the usual companion; take it with a fat-containing meal.
+  url: https://www.amazon.com/dp/B0016QTOQS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0016QTOQS?tag=ibetterlife-20
+
+- name: EPA/DHA Essentials, 180 Softgels
+  badge: Low-dose fish oil
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/epa-dha-180.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 softgels (180 servings, 1 softgel)
+    - ~$71.00 on Amazon (about $0.39 a serving)
+    - 1,000 mg fish oil giving 300 mg EPA and 200 mg DHA
+  tip: "One softgel a day: 300 mg EPA and 200 mg DHA from anchovy, sardine and mackerel oil, a maintenance dose rather than a therapeutic one."
+  note: 1,871 Amazon ratings at 4.7. At 39 cents a serving it is expensive for 500 mg of omega-3s; the point is the softgel size and the purity testing.
+  url: https://www.amazon.com/dp/B001F39E6M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001F39E6M?tag=ibetterlife-20
+
+- name: Calcium (Citrate), 180 Capsules
+  badge: Citrate form
+  retailer: Amazon
+  image: /images/brands/pure-encapsulations/calcium-citrate-180.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 180 capsules (90 servings, 2 capsules)
+    - ~$32.50 on Amazon (about $0.36 a serving)
+    - 300 mg calcium as citrate per 2 capsules
+  tip: "Citrate rather than carbonate, so it absorbs without stomach acid and can be taken between meals: 300 mg per two capsules, the amount to take at once."
+  note: 6,604 Amazon ratings at 4.8. Calcium works in split doses under 500 mg; this is a third of a day's target, not the whole of it.
+  url: https://www.amazon.com/dp/B00172XUWU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00172XUWU?tag=ibetterlife-20

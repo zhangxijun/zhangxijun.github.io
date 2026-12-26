@@ -1,0 +1,220 @@
+# Natrol brand page product cards (English).
+# Rendered by {{< product-grid data="natrol" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Melatonin (1-5), Kids & sleep blends (6-8), Magnesium (9-10), Energy & beauty (11-12).
+
+- name: Melatonin 5 mg Fast Dissolve, Strawberry, 200 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/natrol/melatonin-5mg-fast-dissolve-200.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 tablets (200 nights, 1 a night)
+    - ~$19.97 on Amazon (about $0.10 a night)
+    - 5 mg melatonin per tablet, dissolves on the tongue with no water
+  tip: "The default bottle: 5 mg, strawberry, dissolves under the tongue, and at 10 cents a night the cheapest adult melatonin here."
+  note: 57,033 Amazon ratings at 4.7 — the largest review base in the line — shared with the 90- and 150-count listings of the same tablet.
+  url: https://www.amazon.com/dp/B07S38C5WW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07S38C5WW?tag=ibetterlife-20
+
+- name: Melatonin 10 mg Fast Dissolve, Strawberry, 100 ct
+  badge: 100 nights
+  retailer: Amazon
+  image: /images/brands/natrol/melatonin-10mg-fast-dissolve-100.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 100 tablets (100 nights, 1 a night)
+    - ~$14.29 on Amazon (about $0.14 a night)
+    - 10 mg melatonin per tablet, fast-dissolve, vegetarian
+  tip: "The high-dose version of the same tablet: 10 mg in one dissolve, for people who have already found 5 mg does not hold."
+  note: 52,020 Amazon ratings at 4.6. iHerb lists the same 100-count tablet at $20.37.
+  url: https://www.amazon.com/dp/B01E14X7SM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01E14X7SM?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-melatonin-fast-dissolve-strawberry-10-mg-100-tablets/106948?rcode=RZK388
+
+- name: Melatonin 10 mg Time Release, 100 ct
+  badge: Two-layer tablet
+  retailer: Amazon
+  image: /images/brands/natrol/melatonin-10mg-time-release-100.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 100 tablets (100 nights, 1 a night)
+    - ~$16.16 on Amazon (about $0.16 a night)
+    - 10 mg melatonin in a dual-layer tablet, plus vitamin B6
+  tip: "For the 3 a.m. waker: the outer layer dissolves fast, the inner layer keeps releasing through the night. Do not split the tablet."
+  note: 30,602 Amazon ratings at 4.5, the lowest of the adult melatonin tablets. iHerb has the same 100-count at $20.48.
+  url: https://www.amazon.com/dp/B072SD2PNY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B072SD2PNY?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-melatonin-time-release-10-mg-100-tablets/98696?rcode=RZK388
+
+- name: Melatonin 10 mg Gummies, Strawberry, 90 ct
+  badge: Most reviewed gummy
+  retailer: Amazon
+  image: /images/brands/natrol/melatonin-10mg-gummies-90.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 90 gummies (90 nights, 1 a night)
+    - ~$10.98 on Amazon (about $0.12 a night)
+    - 10 mg melatonin per gummy, pectin-based, gelatin-free, no synthetic dyes
+  tip: "The gummy version: 10 mg per piece, pectin instead of gelatin, no artificial flavours, sweeteners or dyes. iHerb only stocks the 5 mg gummy."
+  note: 54,480 Amazon ratings at 4.6, pooled across the 90-, 140- and 190-count listings.
+  url: https://www.amazon.com/dp/B079TD7HG2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B079TD7HG2?tag=ibetterlife-20
+
+- name: Melatonin 1 mg Fast Dissolve, Strawberry, 90 ct
+  badge: Lowest dose
+  retailer: Amazon
+  image: /images/brands/natrol/melatonin-1mg-fast-dissolve-90.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 tablets (90 nights, 1 a night)
+    - ~$6.99 on Amazon (about $0.08 a night)
+    - 1 mg melatonin per tablet, the physiological starting dose
+  tip: "The dose to start with: 1 mg is close to what the body makes on its own, so it is the right first bottle for jet lag and light sleepers."
+  note: 17,347 Amazon ratings at 4.7. iHerb sells the same 90-count at $10.34.
+  url: https://www.amazon.com/dp/B00C3Q5JVE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00C3Q5JVE?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-melatonin-fast-dissolve-strawberry-1-mg-90-tablets/48755?rcode=RZK388
+
+- name: Kids Melatonin 1 mg Gummies, Raspberry, 90 ct
+  badge: Ages 4+
+  retailer: Amazon
+  image: /images/brands/natrol/kids-melatonin-1mg-90.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 90 gummies (90 nights, 1 gummy 30 minutes before bed)
+    - ~$11.19 on Amazon (about $0.12 a night)
+    - 1 mg melatonin per gummy, pectin-based, non-GMO, no synthetic dyes
+  tip: "The highest-rated bottle in the line: one raspberry gummy for children 4 and up, 30 minutes before bed, and nothing else in it."
+  note: 28,790 Amazon ratings at 4.8. iHerb has the same 90-count at $18.45, nearly twice the Amazon price.
+  url: https://www.amazon.com/dp/B07VMJMZNP?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07VMJMZNP?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-kids-melatonin-gummies-ages-4-raspberry-1-mg-90-gummies/90771?rcode=RZK388
+
+- name: Sleep+ Calm Adult Gummies, Strawberry, 60 ct
+  badge: Calm collab
+  retailer: Amazon
+  image: /images/brands/natrol/sleep-plus-calm-60.jpg
+  stars: 5
+  rating: 4.3
+  meta:
+    - 60 gummies (30 nights, 2 gummies)
+    - ~$9.98 on Amazon (about $0.33 a night)
+    - Melatonin with L-theanine, chamomile, lavender and lemon balm
+  tip: "For a racing mind rather than a late bedtime: melatonin plus L-theanine and three calming botanicals, two gummies 30 minutes before bed."
+  note: 4,870 Amazon ratings at 4.3 — the weakest score of the sleep products here, and the category's usual problem with multi-ingredient gummies.
+  url: https://www.amazon.com/dp/B08V3LLDJS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08V3LLDJS?tag=ibetterlife-20
+
+- name: Ultra Sleep 3-in-1 Fast Dissolve, 30 ct
+  badge: New flagship
+  retailer: Amazon
+  image: /images/brands/natrol/ultra-sleep-3in1-30.jpg
+  stars: 5
+  rating: 4.2
+  meta:
+    - 30 tablets (30 nights, 1 tablet)
+    - ~$9.42 on Amazon (about $0.31 a night)
+    - 5 mg melatonin, 100 mg GABA and a botanical blend per tablet
+  tip: "The new premium line: 5 mg melatonin with GABA and botanicals, positioned for sleep quality across the night rather than speed of onset."
+  note: 416 Amazon ratings at 4.2 — the newest product here, with the smallest review base; the melatonin-free Ultra Sleep Botanical is a separate bottle.
+  url: https://www.amazon.com/dp/B0GL4LF8GL?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0GL4LF8GL?tag=ibetterlife-20
+
+- name: High Absorption Magnesium Glycinate 240 mg, 60 caps
+  badge: Best magnesium
+  retailer: Amazon
+  image: /images/brands/natrol/magnesium-glycinate-240mg-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 days, 2 capsules)
+    - ~$13.98 on Amazon (about $0.47 a day)
+    - 240 mg magnesium as magnesium glycinate per two-capsule serving
+  tip: "The magnesium to buy if the goal is sleep and muscle relaxation: glycinate is the gentle, well-absorbed form, at 240 mg per serving."
+  note: 988 Amazon ratings at 4.6. The brand's magnesium range also includes citrate and taurate, and a 400 mg extra-strength capsule.
+  url: https://www.amazon.com/dp/B0DGYZGMDC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DGYZGMDC?tag=ibetterlife-20
+
+- name: Sleep & Restore Magnesium Glycinate, Melatonin-Free, 60 caps
+  badge: No melatonin
+  retailer: Amazon
+  image: /images/brands/natrol/sleep-restore-magnesium-60.jpg
+  stars: 5
+  rating: 3.9
+  meta:
+    - 60 capsules (30 nights, 2 capsules)
+    - ~$11.45 on Amazon (about $0.38 a night)
+    - 100 mg magnesium glycinate with 100 mg GABA and 10 mg vitamin B6
+  tip: "The melatonin-free option: 100 mg magnesium glycinate with GABA and B6, for people who react badly to melatonin or take it only when travelling."
+  note: 882 Amazon ratings at 3.9 — the lowest score on this page; the 100 mg magnesium dose is also half the bottle above.
+  url: https://www.amazon.com/dp/B0DS7Y4M1T?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DS7Y4M1T?tag=ibetterlife-20
+
+- name: Vitamin B12 5000 mcg Fast Dissolve, 100 ct
+  badge: Energy
+  retailer: Amazon
+  image: /images/brands/natrol/b12-5000-fast-dissolve-100.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 tablets (100 days, 1 tablet)
+    - ~$17.34 on Amazon (about $0.17 a day)
+    - 5000 mcg vitamin B12 per tablet, fast-dissolve, no water
+  tip: "The morning counterpart to the sleep line: a fast-dissolve B12 at 5000 mcg for people on metformin, acid blockers or a plant-based diet."
+  note: 40,533 Amazon ratings at 4.7. iHerb sells the same 100-count at $20.35.
+  url: https://www.amazon.com/dp/B00C43H9KU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00C43H9KU?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-vitamin-b-12-fast-dissolve-strawberry-5-000-mcg-100-tablets/76990?rcode=RZK388
+
+- name: Biotin 10000 mcg Fast Dissolve, 60 ct
+  badge: Beauty
+  retailer: Amazon
+  image: /images/brands/natrol/biotin-10000-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 tablets (60 days, 1 tablet)
+    - ~$9.52 on Amazon (about $0.16 a day)
+    - 10,000 mcg biotin per tablet, strawberry, fast-dissolve
+  tip: "The highest biotin dose in the drugstore aisle: 10,000 mcg in one strawberry tablet, aimed at people who are actually low in biotin."
+  note: 11,947 Amazon ratings at 4.7. iHerb carries the same 60-count at $11.26 and a 100-count at $18.31.
+  url: https://www.amazon.com/dp/B00JKK3MAG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00JKK3MAG?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/natrol-biotin-fast-dissolve-strawberry-10-000-mcg-60-tablets/58220?rcode=RZK388

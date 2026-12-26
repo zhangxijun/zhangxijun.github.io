@@ -1,0 +1,178 @@
+# Airborne brand page product cards (English).
+# Rendered by {{< product-grid data="airborne" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Gummies (1-3), Effervescent (4-5), Chewables (6-8), Kids (9-10).
+
+- name: 750 mg Vitamin C Gummies, Assorted Fruit, 126 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-750mg-vitamin-c-gummies-assorted-fruit-126-count.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 126 gummies (2 x 63 ct bottles)
+    - ~$27.99 on Amazon (about $0.67 per day)
+    - 750 mg vitamin C, 9 vitamins, minerals and herbs per 3-gummy serving
+  tip: "The adult gummy to start with: three a day deliver 750 mg of vitamin C plus vitamins A, D and E, zinc, selenium and the echinacea-ginger blend."
+  note: 11,261 Amazon ratings at 4.6; the two-bottle pack is 42 days at three gummies a day.
+  url: https://www.amazon.com/dp/B08G9JLJ1Y?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08G9JLJ1Y?tag=ibetterlife-20
+
+- name: Elderberry + Zinc & Vitamin C Gummies, 130 ct
+  badge: Highest rated
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-elderberry-zinc-vitamin-c-gummies-130-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 130 gummies (65-day supply, 2 a day)
+    - ~$38.45 on Amazon (about $0.59 per day)
+    - 200% DV vitamin C, 18% DV zinc, vitamins D and E, pectin not gelatin
+  tip: "The elderberry version: 200% of the Daily Value for vitamin C and 18% for zinc in two gummies, with no gelatin, artificial sweeteners or added colours."
+  note: 16,436 Amazon ratings at 4.7 — the largest review base in the gummy lineup.
+  url: https://www.amazon.com/dp/B08QZMK91W?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08QZMK91W?tag=ibetterlife-20
+
+- name: Immune Essentials Gummies, Orchard Fruit, 132 ct
+  badge: Newer
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-immune-essentials-gummies-orchard-fruit-132-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 132 gummies (44-day supply, 3 a day)
+    - ~$19.98 on Amazon (about $0.45 per day)
+    - 400 mg vitamin C, vitamins A, D, E, zinc, B6 and B12
+  tip: "The value gummy: three a day for 400 mg of vitamin C, five immune nutrients, B6 and B12 for energy metabolism, at $0.45 a day."
+  note: 279 Amazon ratings at 4.8; newer and lighter-dosed than the 750 mg gummies, so the review base is still small.
+  url: https://www.amazon.com/dp/B0DN12WPTW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DN12WPTW?tag=ibetterlife-20
+
+- name: Zesty Orange Effervescent Tablets, 30 ct
+  badge: Original format
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-effervescent-tablets-zesty-orange-30-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 30 tablets (30-day supply, 1 a day)
+    - ~$17.97 on Amazon (about $0.60 per day)
+    - 1000 mg vitamin C, 1500 IU vitamin D, zinc and the herbal blend per tablet
+  tip: "The product the brand was built on: one tablet in 4–6 oz of water gives 1000 mg of vitamin C, 1500 IU of vitamin D and zinc."
+  note: 16,108 Amazon ratings at 4.8; sugar-free, gluten-free, lactose-free and caffeine-free.
+  url: https://www.amazon.com/dp/B000WZI4WY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000WZI4WY?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/airborne-more-complete-immune-support-zesty-orange-3-tubes-10-effervescent-tablets-each/53516?rcode=RZK388
+
+- name: Zesty Orange Effervescent Tablets, 36 ct
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-effervescent-tablets-zesty-orange-36-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 36 tablets (36-day supply, 1 a day)
+    - ~$17.48 on Amazon (about $0.49 per day)
+    - Same orange formula as the 30-count box
+  tip: "The same tablet in a 36-count box — $0.49 a day, the lowest cost per day of any Airborne bottle on this page."
+  note: 3,693 Amazon ratings at 4.8; six more tablets than the 30-count for slightly less money.
+  url: https://www.amazon.com/dp/B00NRYD7NS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00NRYD7NS?tag=ibetterlife-20
+
+- name: Citrus Chewable Tablets, 116 ct
+  badge: Most reviewed
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-citrus-chewable-tablets-116-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 116 tablets (29-day supply, 4 a day)
+    - ~$19.82 on Amazon (about $0.68 per day)
+    - 1000 mg vitamin C, vitamins A, D and E, zinc, selenium, manganese per 4 tablets
+  tip: "The most-reviewed immune supplement on this page: four citrus tablets a day for 1000 mg of vitamin C and all seven nutrients."
+  note: 24,422 Amazon ratings at 4.8; children 4–13 chew two tablets a day, adults and 14+ chew four.
+  url: https://www.amazon.com/dp/B0096YTCFK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0096YTCFK?tag=ibetterlife-20
+
+- name: Very Berry Chewable Tablets, 116 ct
+  badge: Chewable
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-very-berry-chewable-tablets-116-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 116 tablets (29-day supply, 4 a day)
+    - ~$23.34 on Amazon (about $0.80 per day)
+    - Same seven-nutrient formula as the citrus chewable
+  tip: "The berry flavour of the same chewable formula — the pick if citrus wears on you, at about 12 cents a day more."
+  note: 9,395 Amazon ratings at 4.7; the priciest way to take the chewable formula per day.
+  url: https://www.amazon.com/dp/B0096YRSVA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0096YRSVA?tag=ibetterlife-20
+
+- name: Citrus Chewable Tablets, 96 ct
+  badge: Boxed
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-citrus-chewable-tablets-96-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 96 tablets (24-day supply, 4 a day)
+    - ~$16.40 on Amazon (about $0.68 per day)
+    - 1000 mg vitamin C per four-tablet serving, same formula
+  tip: "The boxed 96-count: the same cost per day as the 116-count bottle, in a package that travels better."
+  note: 24,422 Amazon ratings at 4.8, shared with the 116-count listing; 24 days at the adult dose.
+  url: https://www.amazon.com/dp/B01FC2ERK4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01FC2ERK4?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/airborne-immune-support-citrus-96-chewable-tablets/106123?rcode=RZK388
+
+- name: Kids 500 mg Vitamin C Gummies, Assorted Fruit, 63 ct
+  badge: Kids 4+
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-kids-500mg-vitamin-c-gummies-63-count.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 63 gummies (31-day supply, 2 a day)
+    - ~$17.95 on Amazon (about $0.57 per day)
+    - 500 mg vitamin C, vitamins C and E, selenium, 9 ingredients total
+  tip: "The kids' bottle: two assorted-fruit gummies a day for children 4+, with 500 mg of vitamin C and selenium."
+  note: 2,788 Amazon ratings at 4.7; not for children under 4 because of the choking risk.
+  url: https://www.amazon.com/dp/B07RCNY34B?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07RCNY34B?tag=ibetterlife-20
+
+- name: Kids Gummies, Assorted Fruit, 42 ct (3-pack)
+  badge: Value 3-pack
+  retailer: Amazon
+  image: /images/brands/airborne/airborne-kids-gummies-assorted-fruit-42-count.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 3 x 42 ct = 126 gummies (63-day supply, 2 a day)
+    - ~$43.99 on Amazon (about $0.70 per day)
+    - 500 mg vitamin C plus zinc and the kids' seven-nutrient blend
+  tip: "Three boxes of 42 gummies in one order — 63 days for a household that goes through a kids' bottle every month."
+  note: 249 Amazon ratings at 4.8; the listing is a 3-pack, so check the unit count before comparing prices.
+  url: https://www.amazon.com/dp/B01IAIJKDQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01IAIJKDQ?tag=ibetterlife-20

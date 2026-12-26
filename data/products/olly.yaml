@@ -1,0 +1,244 @@
+# OLLY brand page product cards (English).
+# Rendered by {{< product-grid data="olly" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Multivitamins (1-4), Gut & kids (5-6), Sleep (7-8),
+# Beauty (9-10), Women's health (11), Mood & focus (12-13).
+
+- name: Women's Multivitamin Gummies, Blissful Berry, 130 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/olly/womens-multi-130.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 130 gummies (65-day supply, 2 a day)
+    - ~$16.88 on Amazon (about $0.26 a day)
+    - Vitamins A, C, D, E, B6, B12, biotin, folic acid, zinc and selenium
+  tip: "The bottle the brand is built on: two berry gummies for vitamins C, D and zinc, B6 and B12, 150 mcg of biotin and the antioxidants, at 26 cents a day."
+  note: 49,229 Amazon ratings at 4.5. iHerb lists the same 130-count at $23.02.
+  url: https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07H8LBDTG?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-women-s-multi-blissful-berry-130-gummies/119184?rcode=RZK388
+
+- name: Men's Multivitamin Gummies, Blackberry Blitz, 130 ct
+  badge: 65-day supply
+  retailer: Amazon
+  image: /images/brands/olly/mens-multi-130.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 130 gummies (65-day supply, 2 a day)
+    - ~$16.99 on Amazon (about $0.26 a day)
+    - B6, B12 and folic acid for heart and cellular energy, plus C, D and zinc
+  tip: "The men's version, blackberry and pomegranate rather than berry: B vitamins for energy, C, D and zinc for immune support, 65 days for $16.99."
+  note: 13,857 Amazon ratings at 4.6. iHerb sells the same 130-count at $22.90.
+  url: https://www.amazon.com/dp/B0F4WSCDVL?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0F4WSCDVL?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-men-s-multi-gummies-blackberry-blitz-130-gummies/156234?rcode=RZK388
+
+- name: Prenatal Multivitamin Gummies, 84 ct
+  badge: Prenatal
+  retailer: Amazon
+  image: /images/brands/olly/prenatal-multi-84.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 84 gummies (42-day supply, 2 a day)
+    - ~$16.88 on Amazon (about $0.40 a day)
+    - Folic acid and DHA, plus vitamin A, C, D and B vitamins
+  tip: "Folic acid and DHA in a gummy, for before and during pregnancy: 42 days at 40 cents, raspberry and citrus, no iron — most gummy prenatals leave iron out."
+  note: 14,559 Amazon ratings at 4.6. iHerb has the 84-count at $23.28.
+  url: https://www.amazon.com/dp/B0CN7FZG3M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CN7FZG3M?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-the-essential-prenatal-sweet-citrus-84-gummies/133622?rcode=RZK388
+
+- name: Ultra Strength Women's Multi + Omega-3 Softgels, 60 ct
+  badge: Softgel line
+  retailer: Amazon
+  image: /images/brands/olly/ultra-womens-multi-softgels-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 softgels (30-day supply, 2 a day)
+    - ~$18.99 on Amazon (about $0.63 a day)
+    - A full vitamin and mineral panel plus omega-3 fatty acids, sugar-free, swallow with food
+  tip: "The grown-up version of the multi: vitamins, minerals and omega-3s in a small softgel, sugar-free, and the only OLLY multivitamin you swallow rather than chew."
+  note: 8,461 Amazon ratings at 4.6. iHerb lists the same 60-count at $22.83.
+  url: https://www.amazon.com/dp/B08LQTJKHR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08LQTJKHR?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-women-s-multi-omega-3-60-softgels/119191?rcode=RZK388
+
+- name: Probiotic + Prebiotic Gummies, Peachy Peach, 60 ct
+  badge: One a day
+  retailer: Amazon
+  image: /images/brands/olly/probiotic-prebiotic-60.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 gummies (60-day supply, 1 a day)
+    - ~$23.87 on Amazon (about $0.40 a day)
+    - 500 million CFU Bacillus coagulans plus prebiotic FOS per gummy
+  tip: "One peach gummy a day: 500 million CFU of a spore-forming strain that survives shelf life without refrigeration, plus FOS to feed it."
+  note: 29,153 Amazon ratings at 4.5. iHerb only stocks the 30-count, so the 60-count is an Amazon purchase.
+  url: https://www.amazon.com/dp/B0CPN9NK38?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CPN9NK38?tag=ibetterlife-20
+
+- name: Kids Multivitamin & Probiotic Gummies, 100 ct
+  badge: Highest rated
+  retailer: Amazon
+  image: /images/brands/olly/kids-multi-probiotic-100.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 gummies (50-day supply at 4+; 100 days at ages 2-3)
+    - ~$13.15 on Amazon (about $0.26 a day at two gummies)
+    - Vitamins A, C, D, E, the B vitamins and zinc, plus a serving of probiotics
+  tip: "The best-rated bottle on this page: one gummy for ages 2-3, two for 4 and up, with a multivitamin and a probiotic dose in the same chew."
+  note: 18,611 Amazon ratings at 4.7. iHerb has the same 100-count at $22.62.
+  url: https://www.amazon.com/dp/B07H8M6YDK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07H8M6YDK?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-kids-multi-probiotic-yum-berry-punch-100-gummies/119185?rcode=RZK388
+
+- name: Sleep Gummies, 3 mg Melatonin + L-Theanine, 90 ct
+  badge: Dream team
+  retailer: Amazon
+  image: /images/brands/olly/sleep-3mg-90.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 90 gummies (45-day supply, 2 a day)
+    - ~$17.49 on Amazon (about $0.39 a night)
+    - 3 mg melatonin and L-theanine per two-gummy serving, blackberry and mint
+  tip: "3 mg of melatonin with L-theanine, which is the dose range sleep research actually uses — two blackberry-mint gummies 30 minutes before bed."
+  note: 28,397 Amazon ratings at 4.4. iHerb carries the 70- and 50-count versions, not this 90.
+  url: https://www.amazon.com/dp/B0CRMWK9PH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CRMWK9PH?tag=ibetterlife-20
+
+- name: Maximum Strength Sleep Gummies, 10 mg Melatonin, 70 ct
+  badge: 10 mg
+  retailer: Amazon
+  image: /images/brands/olly/max-sleep-10mg-70.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 70 gummies (35-day supply, 2 a day)
+    - ~$21.29 on Amazon (about $0.61 a night)
+    - 10 mg melatonin, L-theanine, chamomile, passionflower and lemon balm
+  tip: "For people the 3 mg bottle did not move: 10 mg of melatonin with L-theanine and three calming botanicals, strawberry flavoured."
+  note: 4,058 Amazon ratings at 4.5 — a third of the review base of the 3 mg bottle, which is normal for a higher-dose variant.
+  url: https://www.amazon.com/dp/B0CB77Z8RP?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CB77Z8RP?tag=ibetterlife-20
+
+- name: Undeniable Beauty Hair, Skin & Nails Gummies, 60 ct
+  badge: Beauty
+  retailer: Amazon
+  image: /images/brands/olly/hair-skin-nails-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 gummies (30-day supply, 2 a day)
+    - ~$12.88 on Amazon (about $0.43 a day)
+    - Biotin, keratin and antioxidant vitamins C and E, grapefruit
+  tip: "The beauty bottle: biotin plus keratin and vitamins C and E, in a ruby red grapefruit gummy — 30 days at 43 cents."
+  note: 14,353 Amazon ratings at 4.6. iHerb has the same 60-count at $17.27.
+  url: https://www.amazon.com/dp/B014G3WK9U?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B014G3WK9U?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-undeniable-beauty-gummies-grapefruit-glam-60-gummies/119168?rcode=RZK388
+
+- name: Glowing Skin Gummies, Hyaluronic Acid + Collagen, 50 ct
+  badge: Hydration
+  retailer: Amazon
+  image: /images/brands/olly/glowing-skin-50.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 50 gummies (25-day supply, 2 a day)
+    - ~$12.88 on Amazon (about $0.52 a day)
+    - Hyaluronic acid and collagen peptides per two-gummy serving, plump berry
+  tip: "The hydration play: hyaluronic acid and collagen peptides in one gummy, which is a supplement-sized dose of two ingredients normally sold in powders."
+  note: 6,914 Amazon ratings at 4.4. iHerb sells the same 50-count at $17.53.
+  url: https://www.amazon.com/dp/B01F7W03PM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01F7W03PM?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-glowing-skin-gummies-plump-berry-50-gummies/119169?rcode=RZK388
+
+- name: Happy Hoo-Ha Vaginal Probiotic Capsules, 25 ct
+  badge: Women's health
+  retailer: Amazon
+  image: /images/brands/olly/happy-hoo-ha-25.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 25 capsules (25-day supply, 1 a day)
+    - ~$16.88 on Amazon (about $0.68 a day)
+    - 10 billion CFU of Lactobacillus acidophilus La-14 and L. rhamnosus HN001
+  tip: "The category nobody used to shelve: a vaginal probiotic with two studied strains, 10 billion CFU a capsule, sugar-free and swallowed with water."
+  note: 9,369 Amazon ratings at 4.4. The strains are sold by name, which is the useful part; iHerb does not stock this bottle.
+  url: https://www.amazon.com/dp/B092CS29NR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B092CS29NR?tag=ibetterlife-20
+
+- name: Hello Happy Mood Support Gummy Worms, 60 ct
+  badge: Mood
+  retailer: Amazon
+  image: /images/brands/olly/hello-happy-60.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 60 gummies (30-day supply, 2 a day)
+    - ~$18.88 on Amazon (about $0.63 a day)
+    - Saffron extract with vitamin D, tropical pineapple and orange
+  tip: "Mood support in gummy-worm form: saffron extract with vitamin D, two worms a day, in a flavour that tastes like a sweet rather than a supplement."
+  note: 7,006 Amazon ratings at 4.4. iHerb lists the same 60-count at $24.49.
+  url: https://www.amazon.com/dp/B092L9WWC8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B092L9WWC8?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-hello-happy-gummy-worms-tropical-zing-60-gummies/119182?rcode=RZK388
+
+- name: Laser Focus Gummies, American Ginseng + Alpha GPC, 36 ct
+  badge: Cognitive
+  retailer: Amazon
+  image: /images/brands/olly/laser-focus-36.jpg
+  stars: 5
+  rating: 4.1
+  meta:
+    - 36 gummies (18-day supply, 2 a day)
+    - ~$12.99 on Amazon (about $0.72 a day)
+    - American ginseng extract, alpha GPC, vitamins B6 and B12
+  tip: "The productivity chew: American ginseng and alpha GPC for choline, two gummies as needed, tangy strawberry and tangerine."
+  note: 8,059 Amazon ratings at 4.1 — the lowest score on this page, and the shortest supply at 18 days. iHerb has the same 36-count at $16.99.
+  url: https://www.amazon.com/dp/B07H8N5VF6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07H8N5VF6?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/olly-laser-focus-gummies-berry-tangy-tangerine-36-gummies/119176?rcode=RZK388

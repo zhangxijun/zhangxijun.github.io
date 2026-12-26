@@ -1,0 +1,278 @@
+# vitafusion brand page product cards (English).
+# Rendered by {{< product-grid data="vitafusion" item="N" >}}
+# Prices, ratings and counts read on Amazon US and iHerb on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Multivitamins (1-3), Sleep (4), Single vitamins (5-8), Minerals (9-11),
+# Digestion (12-13), Beauty & omega-3 (14-15).
+
+- name: Women's Multivitamin Gummies, Berry, 120 ct
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/vitafusion/womens-multi-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 gummies (60-day supply, 2 a day)
+    - ~$10.98 on Amazon (about $0.18 a day)
+    - 14 vitamins and minerals, including A, C, D3, E, B6, B12, biotin, folate, calcium and zinc
+  tip: "The bottle most people mean when they say gummy vitamin: two berry gummies a day for 14 nutrients at 18 cents, the lowest daily cost of any multivitamin here."
+  note: 94,514 Amazon ratings at 4.7 — the largest review base on this page, and the reformulated version took over the same listing.
+  url: https://www.amazon.com/dp/B0DR8KDZDS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DR8KDZDS?tag=ibetterlife-20
+
+- name: Men's Multivitamin Gummies, Berry, 150 ct
+  badge: 75-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/mens-multi-150.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 gummies (75-day supply, 2 a day)
+    - ~$14.99 on Amazon (about $0.20 a day)
+    - Vitamins A, C, D and E plus B6 and B12 for energy metabolism, muscle and immune support
+  tip: "The men's blend, in a 150-count bottle that runs 75 days — the same two-a-day habit, aimed at energy metabolism and muscle support."
+  note: 47,466 Amazon ratings at 4.6. iHerb sells the same 150-count bottle for $18.98.
+  url: https://www.amazon.com/dp/B007L0DONW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B007L0DONW?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-men-s-multi-gummies-berry-150-gummies/80815?rcode=RZK388
+
+- name: MultiVites Adult Multivitamin, 150 ct
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/vitafusion/multivites-150.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 150 gummies (75-day supply, 2 a day)
+    - ~$12.36 on Amazon (about $0.16 a day)
+    - Vitamins A, C, D, E and the B vitamins, in berry, peach and orange
+  tip: "The unisex bottle: same two-a-day routine, three fruit flavours instead of one, and the lowest cost per day of the multivitamins on this page."
+  note: 27,586 Amazon ratings at 4.7, shared with the 120-count listing of the same formula. iHerb has the 150-count at $17.85.
+  url: https://www.amazon.com/dp/B002H0KZ9M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002H0KZ9M?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-multivites-gummies-berry-peach-orange-150-gummies/83658?rcode=RZK388
+
+- name: Melatonin Max Strength 10 mg, Sugar Free, 100 ct
+  badge: Highest dose
+  retailer: Amazon
+  image: /images/brands/vitafusion/melatonin-10mg-100.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 100 gummies (50 servings, 2 a day)
+    - ~$11.97 on Amazon (about $0.24 a day)
+    - 10 mg melatonin per two-gummy serving (5 mg per gummy), sugar-free strawberry
+  tip: "The sleep bottle: 5 mg per gummy, so one gummy is a normal dose and two is the maximum. Sugar-free, strawberry flavoured."
+  note: 44,623 Amazon ratings at 4.6. iHerb carries the same 100-count sugar-free bottle at $16.99.
+  url: https://www.amazon.com/dp/B07PF1SN5B?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07PF1SN5B?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-melatonin-gummies-sugar-free-strawberry-100-gummies/98809?rcode=RZK388
+
+- name: Extra Strength Vitamin D3 3000 IU, 120 ct
+  badge: 60-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/d3-3000-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 gummies (60-day supply, 2 a day)
+    - ~$13.63 on Amazon (about $0.23 a day)
+    - 75 mcg (3000 IU) vitamin D3 per two-gummy serving, natural strawberry
+  tip: "3000 IU is 375% of the Daily Value in two gummies — a winter-dose product, not a maintenance one. One gummy halves it."
+  note: 17,098 Amazon ratings at 4.7. iHerb lists the same 120-count, 37.5 mcg per gummy bottle at $13.13.
+  url: https://www.amazon.com/dp/B00OGYSLDE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00OGYSLDE?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-gummy-vitamins-vitamin-d3-natural-strawberry-75-mcg-120-gummies-37-5-mcg-per-gummy/80496?rcode=RZK388
+
+- name: Extra Strength Vitamin B12 3000 mcg, 90 ct
+  badge: 45-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/b12-3000-90.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 gummies (45-day supply, 2 a day)
+    - ~$13.29 on Amazon (about $0.30 a day)
+    - 3000 mcg vitamin B12 per two-gummy serving, cherry flavour
+  tip: "1250% of the Daily Value for B12 per serving — the dose that matters for people on metformin, acid blockers or a plant-based diet."
+  note: 32,483 Amazon ratings at 4.7, the strongest B12 review base in the gummy category.
+  url: https://www.amazon.com/dp/B00OJOL3KO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00OJOL3KO?tag=ibetterlife-20
+
+- name: Power C Vitamin C Gummies, 282 mg, 150 ct
+  badge: Highest rated
+  retailer: Amazon
+  image: /images/brands/vitafusion/power-c-150.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 150 gummies (50-day supply, 3 a day)
+    - ~$10.51 on Amazon (about $0.21 a day)
+    - 282 mg vitamin C per three-gummy serving (313% DV), orange
+  tip: "The best-reviewed bottle on this page: 282 mg of vitamin C for three gummies, at 21 cents a day, in an orange gummy that tastes like a sweet."
+  note: 19,137 Amazon ratings at 4.8. iHerb sells the 150-count at $13.82.
+  url: https://www.amazon.com/dp/B003FW4UME?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003FW4UME?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-power-c-high-potency-vitamin-c-gummies-natural-orange-150-gummies/80818?rcode=RZK388
+
+- name: Biotin 5000 mcg Gummies, 100 ct
+  badge: Beauty staple
+  retailer: Amazon
+  image: /images/brands/vitafusion/biotin-5000-100.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 gummies (50-day supply, 2 a day)
+    - ~$14.31 on Amazon (about $0.29 a day)
+    - 5000 mcg biotin per two-gummy serving (16,667% DV), blueberry
+  tip: "The hair-and-nails bottle: 2500 mcg of biotin per gummy, blueberry flavoured, no vitamins alongside it. Two gummies is the whole dose."
+  note: 20,082 Amazon ratings at 4.7. iHerb carries the same 100-count at $12.63, which is the cheaper of the two.
+  url: https://www.amazon.com/dp/B00OJOFX2S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00OJOFX2S?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-biotin-gummies-blueberry-100-gummies-2-500-mcg-per-gummy/80495?rcode=RZK388
+
+- name: Calcium 500 mg with Vitamin D3, 100 ct
+  badge: 50-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/calcium-d3-100.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 100 gummies (50-day supply, 2 a day)
+    - ~$11.77 on Amazon (about $0.24 a day)
+    - 500 mg calcium plus 1000 IU (25 mcg) vitamin D3 per two-gummy serving
+  tip: "Bone support you can chew: 500 mg calcium with the D3 that helps absorb it, in a fruit-and-cream gummy. iHerb has the same bottle at $15.27."
+  note: 21,584 Amazon ratings at 4.7; a 2019 ChefsBest Excellence Award winner for taste.
+  url: https://www.amazon.com/dp/B003DRD3PG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003DRD3PG?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-calcium-d3-gummies-fruit-cream-100-gummies/71433?rcode=RZK388
+
+- name: Magnesium Citrate Gummies, 165 mg, 60 ct
+  badge: 30-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/magnesium-citrate-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 gummies (30-day supply, 2 a day)
+    - ~$12.52 on Amazon (about $0.42 a day)
+    - 165 mg magnesium as magnesium citrate per two-gummy serving, tropical citrus
+  tip: "Magnesium citrate is the form that pulls water into the bowel, so expect a laxative nudge at two gummies. The citrate dose is 39% of the Daily Value."
+  note: 9,795 Amazon ratings at 4.6. The brand also sells a 100 mg magnesium glycinate gummy for muscle relaxation.
+  url: https://www.amazon.com/dp/B07TFL15RB?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07TFL15RB?tag=ibetterlife-20
+
+- name: Iron Gummies, 8 mg, 60 ct
+  badge: Newer
+  retailer: Amazon
+  image: /images/brands/vitafusion/iron-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 gummies (30-day supply, 2 a day)
+    - ~$13.89 on Amazon (about $0.46 a day)
+    - 8 mg iron per two-gummy serving (44% DV), guava-hibiscus, no gelatin
+  tip: "The one product here that fills a real gap: iron in a chewable form, 44% of the Daily Value, without the metallic aftertaste of a tablet."
+  note: 1,680 Amazon ratings at 4.7 — the smallest review base on this page, and the newest product.
+  url: https://www.amazon.com/dp/B0D6VBVYH6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0D6VBVYH6?tag=ibetterlife-20
+
+- name: FiberWell Sugar Free Fiber Gummies, 90 ct
+  badge: Zero sugar
+  retailer: Amazon
+  image: /images/brands/vitafusion/fiberwell-sugar-free-90.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 90 gummies (45-day supply at 2 a day)
+    - ~$12.77 on Amazon (about $0.28 a day)
+    - 5 g fiber per two gummies, 7.5 g per three; 0 g sugar, berry and peach
+  tip: "Five grams of fiber in two gummies with no sugar at all — the GLP-1-friendly bottle, and the simplest way to add fiber to a day you will not otherwise fix."
+  note: 4.5 stars on 22,240 Amazon ratings; the lowest score on this page, mostly for texture and sweetness rather than effect.
+  url: https://www.amazon.com/dp/B002NPCMJC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002NPCMJC?tag=ibetterlife-20
+
+- name: Probiotic Gummies, 5 Billion CFU, 70 ct
+  badge: 35-day supply
+  retailer: Amazon
+  image: /images/brands/vitafusion/probiotic-70.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 70 gummies (35-day supply, 2 a day)
+    - ~$22.49 on Amazon (about $0.64 a day)
+    - 5 billion CFU per two-gummy serving, berry, peach and mango
+  tip: "The most expensive habit on this page at 64 cents a day, for 5 billion CFU — a maintenance dose, not a therapeutic one."
+  note: 5,571 Amazon ratings at 4.7. iHerb lists the same 70-count bottle at $28.15.
+  url: https://www.amazon.com/dp/B07BPP4V7F?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07BPP4V7F?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-probiotic-gummies-berry-peach-mango-70-gummies/83662?rcode=RZK388
+
+- name: Hair, Skin & Nails Gummies, 135 ct
+  badge: Award winner
+  retailer: Amazon
+  image: /images/brands/vitafusion/hair-skin-nails-135.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 135 gummies (45-day supply, 3 a day)
+    - ~$18.04 on Amazon (about $0.40 a day)
+    - 5000 mcg biotin plus vitamins C and E per three-gummy serving, raspberry
+  tip: "Biotin with the antioxidants the single-ingredient bottle leaves out: 5000 mcg plus vitamins C and E, three gummies a day."
+  note: 8,859 Amazon ratings at 4.6; 2021 ChefsBest Excellence Award for taste. iHerb's version is a 100-count, $18.84.
+  url: https://www.amazon.com/dp/B0179RJ3RW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0179RJ3RW?tag=ibetterlife-20
+
+- name: Omega-3 Gummies, 120 ct
+  badge: Heart health
+  retailer: Amazon
+  image: /images/brands/vitafusion/omega-3-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 gummies (60-day supply, 2 a day)
+    - ~$13.49 on Amazon (about $0.22 a day)
+    - 50 mg EPA/DHA and 50 mg ALA per two-gummy serving, plus vitamins A, D3 and E
+  tip: "For people who will not swallow a fish-oil capsule: 50 mg of EPA/DHA and 50 mg of ALA, a fraction of a capsule's dose, in raspberry lemonade."
+  note: 12,760 Amazon ratings at 4.6. iHerb sells the 120-count at $17.66.
+  url: https://www.amazon.com/dp/B005D0DSLA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B005D0DSLA?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/vitafusion-omega-3-epa-dha-ala-gummies-raspberry-lemonade-120-gummies/71432?rcode=RZK388

@@ -1,0 +1,56 @@
+# Kirkland Signature brand page product cards (English).
+# Rendered by {{< product-grid data="kirkland-signature" item="N" >}}
+# Only three Kirkland supplements have an Amazon listing with a live price and a named seller; the
+# rest of the range is Costco-only, so it is covered in the body text instead of as cards.
+# Prices and ratings read on Amazon US on 2026-12-27.
+
+- name: Fiber Capsules, 360 Count
+  badge: Biggest review base
+  retailer: Amazon
+  image: /images/brands/kirkland-signature/kirkland-fiber-capsules-360.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 360 capsules (72 servings, 5 capsules)
+    - ~$15.99 on Amazon (about $0.22 a serving)
+    - Bulk-forming soluble fibre, the capsule version of Metamucil
+  tip: "The strongest review base of any Kirkland listing on Amazon — 7,418 ratings — but five capsules make one serving, so the powder tub is still the cheaper way to buy fibre."
+  note: 7,418 Amazon ratings at 4.7. Ships from and sold by Cadeaux, a third-party merchant, not Costco or Amazon. The warehouse powder costs less per gram of fibre than any capsule format.
+  url: https://www.amazon.com/dp/B00BH3HPZW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00BH3HPZW?tag=ibetterlife-20
+
+- name: Glucosamine HCl 1500mg with MSM, 375 Tablets (Pack of 2)
+  badge: USP Verified
+  retailer: Amazon
+  image: /images/brands/kirkland-signature/kirkland-glucosamine-msm-750.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 750 tablets (187 servings, 4 tablets)
+    - ~$39.50 on Amazon (about $0.21 a serving)
+    - 1500 mg glucosamine HCl plus 1500 mg MSM per serving
+  tip: "Two bottles of the joint formula at 1500 mg glucosamine and 1500 mg MSM a serving, carrying the USP Verified mark the brand's cheaper lines do not."
+  note: 955 Amazon ratings at 4.8. Ships from and sold by RCB SUPPLIES. Four tablets a serving is the catch — 187 days in a 750-tablet pack, and the tablets are large.
+  url: https://www.amazon.com/dp/B07C73SLH1?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07C73SLH1?tag=ibetterlife-20
+
+- name: Vitamin D3 1000 IU (25 mcg), 360 Tablets (Twin Pack)
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/kirkland-signature/kirkland-vitamin-d3-720.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 720 tablets (720 servings, 1 tablet)
+    - ~$27.99 on Amazon (about $0.04 a serving)
+    - 25 mcg (1000 IU) cholecalciferol per tablet
+  tip: "Four cents a day for nearly two years of vitamin D — the lowest cost per serving of anything on this page."
+  note: 287 Amazon ratings at 4.7. Sold by MangaNaturals and shipped by Amazon, so delivery and returns run through Amazon rather than the seller. Two 360-count bottles per order.
+  url: https://www.amazon.com/dp/B01EPAY94I?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01EPAY94I?tag=ibetterlife-20

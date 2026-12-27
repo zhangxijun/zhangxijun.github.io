@@ -1,0 +1,209 @@
+# Swanson brand page product cards (English).
+# Rendered by {{< product-grid data="swanson" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-26; they move, so treat them as a snapshot.
+# Order matches the page: Herbs & vitamin E (1-4), Minerals & D (5-7),
+# Heart & gut (8-9), Everyday basics (10-12).
+
+- name: Full Spectrum Saw Palmetto, 540 mg, 250 Capsules
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/swanson/saw-palmetto-250.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 250 capsules (250 servings, 1 capsule)
+    - ~$16.47 on Amazon (about $0.07 a serving)
+    - 540 mg whole-berry saw palmetto powder per capsule
+  tip: "The bottle that built the modern Swanson: 540 mg of whole saw palmetto berry for seven cents a capsule, sold to men who read the label rather than the advert."
+  note: 8,558 Amazon ratings at 4.6. Whole-berry powder, not a standardised 85% fatty acid extract — read the weakness section before choosing it over a concentrated version.
+  url: https://www.amazon.com/dp/B00068UB4Q?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00068UB4Q?tag=ibetterlife-20
+
+- name: Full Spectrum Turmeric, 720 mg, 240 Vegan Capsules
+  badge: 1.44 g per serving
+  retailer: Amazon
+  image: /images/brands/swanson/turmeric-240.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 240 capsules (120 servings, 2 capsules)
+    - ~$15.39 on Amazon (about $0.13 a serving)
+    - 1.44 g of whole turmeric rhizome per two-capsule serving
+  tip: "Whole turmeric root rather than a curcumin extract: 1.44 g per two capsules, 120 servings for $15.39, at about a tenth of what a phytosome curcumin costs."
+  note: 6,314 Amazon ratings at 4.7. No black pepper or lipid carrier, so absorption is the weak point — take it with a fatty meal.
+  url: https://www.amazon.com/dp/B0017OFR5Q?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0017OFR5Q?tag=ibetterlife-20
+
+- name: Full Spectrum Spearmint Leaf, 400 mg, 60 Capsules
+  badge: Digestion
+  retailer: Amazon
+  image: /images/brands/swanson/spearmint-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$11.99 on Amazon (about $0.20 a serving)
+    - 400 mg whole spearmint leaf powder per capsule
+  tip: "The sleeper in the herbal range: 400 mg of whole spearmint leaf, the tea herb people use for gas, bloating and, lately, hormonal acne."
+  note: 3,094 Amazon ratings at 4.6, most of them from women using it for digestion or skin. It is a food-grade herb, not a standardised extract.
+  url: https://www.amazon.com/dp/B00392OUZW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00392OUZW?tag=ibetterlife-20
+
+- name: Natural Vitamin E, 1,000 IU, 250 Softgels
+  badge: The 1969 original
+  retailer: Amazon
+  image: /images/brands/swanson/vitamin-e-1000-250.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 250 softgels (250 servings, 1 softgel)
+    - ~$56.89 on Amazon (about $0.23 a serving)
+    - 671 mg of natural d-alpha tocopherol (1,000 IU) per softgel
+  tip: "Vitamin E is why the company exists — Leland Swanson started by mail-ordering 5,000 capsules — and this is the strongest natural-source softgel in the line."
+  note: 112 Amazon ratings at 4.6, a small base on a legacy product. 1,000 IU is far above the RDA; talk to a doctor before long-term use.
+  url: https://www.amazon.com/dp/B001TJ80XU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001TJ80XU?tag=ibetterlife-20
+
+- name: Triple Magnesium Complex, 400 mg, 300 Capsules
+  badge: Cheapest magnesium
+  retailer: Amazon
+  image: /images/brands/swanson/triple-magnesium-300.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 300 capsules (300 servings, 1 capsule)
+    - ~$22.99 on Amazon (about $0.08 a serving)
+    - 400 mg magnesium (95% DV) from glycinate, citrate and oxide
+  tip: "400 mg of magnesium in a single capsule — glycinate, citrate and oxide — for eight cents a day, which is the cheapest magnesium on this site by a wide margin."
+  note: 6,588 Amazon ratings at 4.7. Most of that 400 mg is oxide, which absorbs poorly and loosens the bowel; the label does not split the three forms.
+  url: https://www.amazon.com/dp/B07F98FW1S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07F98FW1S?tag=ibetterlife-20
+
+- name: Zinc Picolinate, 22 mg, 60 Vegan Capsules, 2 Pack
+  badge: Chelated
+  retailer: Amazon
+  image: /images/brands/swanson/zinc-picolinate-120.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 120 capsules total (120 servings, 1 capsule)
+    - ~$18.60 on Amazon (about $0.16 a serving)
+    - 22 mg zinc as zinc picolinate per capsule
+  tip: "22 mg of zinc picolinate — the chelated form, twice the Daily Value — at 16 cents a capsule, and a two-pack that lasts four months."
+  note: 1,104 Amazon ratings at 4.8, the best-rated bottle here. 22 mg daily for months will unbalance copper; cycle it.
+  url: https://www.amazon.com/dp/B07F2M31B3?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07F2M31B3?tag=ibetterlife-20
+
+- name: Vitamin D3, 5,000 IU, 250 Softgels
+  badge: 5 cents a day
+  retailer: Amazon
+  image: /images/brands/swanson/d3-5000-250.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 250 softgels (250 servings, 1 softgel)
+    - ~$12.99 on Amazon (about $0.05 a serving)
+    - 125 mcg (5,000 IU) cholecalciferol per softgel
+  tip: "Eight months of 5,000 IU vitamin D3 for $12.99 — five cents a day, in a small softgel, which is about as cheap as a tested D3 gets."
+  note: 2,308 Amazon ratings at 4.8. Cheaper per day than Carlson or Pure Encapsulations D3, and without their certifications.
+  url: https://www.amazon.com/dp/B004H57BKG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B004H57BKG?tag=ibetterlife-20
+
+- name: CoQ10, 200 mg, 90 Vegan Capsules
+  badge: 200 mg dose
+  retailer: Amazon
+  image: /images/brands/swanson/coq10-200-90.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 90 capsules (90 servings, 1 capsule)
+    - ~$27.59 on Amazon (about $0.31 a serving)
+    - 200 mg coenzyme Q10 per capsule, made in GMP-certified facilities
+  tip: "200 mg of ubiquinone for 31 cents a day: the dose used in heart-failure research, at roughly a third of what a practitioner brand charges for the same milligram."
+  note: 756 Amazon ratings at 4.7. Ubiquinone, not ubiquinol — if you are over 60 or on a statin, the reduced form may absorb better.
+  url: https://www.amazon.com/dp/B076ZNF1XY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B076ZNF1XY?tag=ibetterlife-20
+
+- name: Dr. Langer's 16-Strain Probiotic with FOS, 60 Capsules
+  badge: 16 strains
+  retailer: Amazon
+  image: /images/brands/swanson/probiotic-16-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$16.43 on Amazon (about $0.27 a serving)
+    - 3.2 billion CFU from 16 strains plus prebiotic FOS, shelf-stable
+  tip: "Sixteen strains and prebiotic FOS for 27 cents a day, shelf-stable — a diversity play rather than a high-count one."
+  note: 2,915 Amazon ratings at 4.7. 3.2 billion CFU is low by modern standards; it is a maintenance formula, not a post-antibiotic course.
+  url: https://www.amazon.com/dp/B076SNX1KH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B076SNX1KH?tag=ibetterlife-20
+
+- name: Active One Multivitamin Without Iron, 90 Capsules
+  badge: One a day
+  retailer: Amazon
+  image: /images/brands/swanson/active-one-90.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 90 capsules (90 servings, 1 capsule)
+    - ~$21.79 on Amazon (about $0.24 a serving)
+    - 18 essential vitamins and minerals, no iron
+  tip: "One capsule, 18 vitamins and minerals, no iron, 24 cents a day — the plain multivitamin for people who already eat well and just want the gaps covered."
+  note: 349 Amazon ratings at 4.6. Modest doses by design; if you want a phytonutrient panel or methylated Bs, this is not that bottle.
+  url: https://www.amazon.com/dp/B00068UALU?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00068UALU?tag=ibetterlife-20
+
+- name: Super Stress B-Complex, 240 Capsules
+  badge: High-dose Bs
+  retailer: Amazon
+  image: /images/brands/swanson/super-stress-b-240.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 240 capsules (120 servings, 2 capsules)
+    - ~$26.89 on Amazon (about $0.22 a serving)
+    - Full B-complex at stress-level doses, plus vitamin C
+  tip: "A high-dose B-complex with vitamin C at 22 cents a day, for people who want the 100 mg doses rather than a maintenance panel."
+  note: 455 Amazon ratings at 4.8. B vitamins at these doses turn urine yellow and are not a treatment for fatigue on their own.
+  url: https://www.amazon.com/dp/B07F993FVM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07F993FVM?tag=ibetterlife-20
+
+- name: Timed-Release Vitamin C with Rose Hips, 1,000 mg, 250 Tablets
+  badge: 10 cents a day
+  retailer: Amazon
+  image: /images/brands/swanson/vitamin-c-tr-250.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 250 tablets (250 servings, 1 tablet)
+    - ~$24.89 on Amazon (about $0.10 a serving)
+    - 1,000 mg vitamin C with rose hips, timed-release
+  tip: "A gram of vitamin C with rose hips in a timed-release tablet, 10 cents a day — the old-fashioned version of the category, still the cheapest way to take a gram."
+  note: 243 Amazon ratings at 4.7. Timed-release matters if a gram at once upsets your stomach; the rose hips are traditional rather than necessary.
+  url: https://www.amazon.com/dp/B001GWCFO0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001GWCFO0?tag=ibetterlife-20

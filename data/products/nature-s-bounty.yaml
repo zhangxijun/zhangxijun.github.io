@@ -1,0 +1,217 @@
+# Nature's Bounty brand page product cards (English).
+# Rendered by {{< product-grid data="nature-s-bounty" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; they move, so treat them as a snapshot.
+# Order matches the page: Hair, Skin & Nails (1-4), biotin and hair growth (5-6),
+# immune (7-8), heart (9), sleep and magnesium (10-11), digestive (12).
+
+- name: Hair, Skin & Nails Pectin Gummies, Strawberry, 200 Count
+  badge: Gummy best seller
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-hair-skin-nails-pectin-gummies-strawberry-200.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 gummies (100 servings, 2 gummies)
+    - ~$16.31 on Amazon (about $0.16 a serving)
+    - 2,500 mcg biotin plus vitamins C and E in a pectin base, vegetarian
+  tip: "The bottle the brand's reputation sits on — a 100-day supply of 2,500 mcg biotin for 16 cents a day."
+  note: 3,446 Amazon ratings at 4.7. Fruit pectin replaces gelatin, so the gummies do not stick together in the bottle and suit vegetarians. iHerb lists only the 80 and 140 counts, not this 200.
+  url: https://www.amazon.com/dp/B0DJG2BHNJ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DJG2BHNJ?tag=ibetterlife-20
+
+- name: Advanced Hair, Skin & Nails Pectin Gummies, 200 Count
+  badge: Double biotin
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-advanced-hair-skin-nails-pectin-gummies-200.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 gummies (100 servings, 2 gummies)
+    - ~$18.64 on Amazon (about $0.19 a serving)
+    - 6,000 mcg biotin plus vitamins A and E, pectin base, vegetarian
+  tip: "6,000 mcg of biotin in the same two-gummy dose, for 3 cents more a day than the original."
+  note: 3,337 Amazon ratings at 4.7. This version swaps the original's vitamin C for vitamin A, which matters if you already take a separate C supplement.
+  url: https://www.amazon.com/dp/B0DJG286SN?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DJG286SN?tag=ibetterlife-20
+
+- name: Hair, Skin & Nails Collagen Pectin Gummies, Tropical Citrus, 200 Count
+  badge: With collagen
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-hair-skin-nails-collagen-pectin-gummies-200.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 200 gummies (100 servings, 2 gummies)
+    - ~$29.98 on Amazon (about $0.30 a serving)
+    - 2,500 mcg biotin plus 100 mg collagen and vitamins C and E
+  tip: "The original formula plus 100 mg of collagen and a tropical citrus flavour, at nearly double the daily cost."
+  note: 1,919 Amazon ratings at 4.7, the smallest review base of the three gummies. 100 mg of collagen is a fraction of the 2.5 to 10 g doses used in skin studies.
+  url: https://www.amazon.com/dp/B0DJG2C9F5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DJG2C9F5?tag=ibetterlife-20
+
+- name: Advanced Hair, Skin & Nails Rapid Release Softgels, 150 Count
+  badge: 73,000 ratings
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-hair-skin-nails-extra-strength-150-softgels.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 softgels (50 servings, 3 softgels)
+    - ~$11.49 on Amazon (about $0.23 a serving)
+    - Biotin with vitamins A, C and E plus hyaluronic acid, gelatin softgel
+  tip: "The cheapest hair, skin and nails formula per milligram — three softgels a day, 50 days in the bottle."
+  note: 73,065 Amazon ratings at 4.6, the largest review base of any bottle on this page. Gelatin, so not vegetarian. iHerb lists the same 150-count at $24.42.
+  url: https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0072F8D7S?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/nature-s-bounty-optimal-solutions-hair-skin-nails-150-rapid-release-liquid-softgels/59921?rcode=RZK388
+
+- name: Biotin 10,000 mcg, 120 Softgels
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-biotin-10000-mcg-120-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$8.88 on Amazon (about $0.07 a serving)
+    - 10,000 mcg biotin, 33,333% of the daily value
+  tip: "7 cents a day for the highest biotin dose the brand sells, and the bottle most likely to skew a thyroid blood test."
+  note: 124,315 Amazon ratings at 4.7. iHerb charges $22.52 for the same 120-count bottle, so this is an Amazon purchase.
+  url: https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B009SZXM4E?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/nature-s-bounty-biotin-10-000-mcg-120-rapid-release-softgels/59924?rcode=RZK388
+
+- name: Optimal Solutions Hair Growth with Lustriva, 30 Capsules
+  badge: Lustriva
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-hair-growth-lustriva-30-capsules.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$16.98 on Amazon (about $0.57 a serving)
+    - 10,000 mcg biotin plus arginine silicate inositol and magnesium biotinate
+  tip: "The most expensive day on this page — a licensed hair complex carrying a three-month thickness claim."
+  note: 5,059 Amazon ratings at 4.4. The three-week and three-month results belong to studies on Lustriva, the ingredient, not to this bottle. Vegetarian and gelatin free.
+  url: https://www.amazon.com/dp/B0BWZTV1V7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BWZTV1V7?tag=ibetterlife-20
+
+- name: Immune 24 Hour+, 1,000 mg Ester-C, 50 Softgels
+  badge: Highest rated
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-immune-24-hour-plus-50-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 50 softgels (25 servings, 2 softgels)
+    - ~$10.98 on Amazon (about $0.44 a serving)
+    - 1,000 mg Ester-C with elderberry, echinacea, vitamins A and D and zinc
+  tip: "Six immune ingredients in one softgel pair and the best-rated bottle here, but the 50-count is a 25-day supply."
+  note: 5,840 Amazon ratings at 4.8. iHerb's listing of the same 50-count is $19.42. Two softgels a day, so a winter month needs two bottles.
+  url: https://www.amazon.com/dp/B08KHZQTML?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08KHZQTML?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/nature-s-bounty-gold-series-immune-24-hour-50-softgels/107791?rcode=RZK388
+
+- name: Vitamin D3 2000 IU, 350 Softgels
+  badge: Best value
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-vitamin-d3-2000-iu-350-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 350 softgels (350 servings, 1 softgel)
+    - ~$15.79 on Amazon (about $0.05 a serving)
+    - 2,000 IU (50 mcg) vitamin D3 per softgel, non-GMO
+  tip: "Almost a year of vitamin D for $16, and the cheapest day on the whole page at 5 cents."
+  note: 76,381 Amazon ratings at 4.8. The 100 and 150 count bottles cost more per softgel, so the 350 is the volume buy.
+  url: https://www.amazon.com/dp/B00DYSUQEA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00DYSUQEA?tag=ibetterlife-20
+
+- name: CoQ10 200 mg Q-Sorb, 80 Softgels
+  badge: Heart
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-coq10-200-mg-80-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 80 softgels (80 servings, 1 softgel)
+    - ~$24.00 on Amazon (about $0.30 a serving)
+    - 200 mg CoQ10 in the brand's Q-Sorb base, non-GMO
+  tip: "One softgel a day at 30 cents, against $23.99 for the same 200 mg 80-count from Nature Made."
+  note: 10,658 Amazon ratings at 4.7. Amazon currently sells this bottle through a marketplace seller rather than itself, and it is non-returnable, so read the seller line before ordering.
+  url: https://www.amazon.com/dp/B002Q1CGAS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002Q1CGAS?tag=ibetterlife-20
+
+- name: Sleep3 Melatonin 10 mg, 30 Tri-Layered Tablets
+  badge: Time release
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-sleep3-melatonin-10-mg-30-tablets.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 30 tablets (30 servings, 1 tablet)
+    - ~$9.19 on Amazon (about $0.31 a serving)
+    - 10 mg melatonin with L-theanine, chamomile, lavender, lemon balm and valerian
+  tip: "Three layers release the melatonin in stages, at a dose well above the 0.5 to 5 mg most sleep trials use."
+  note: 24,204 Amazon ratings at 4.3, and 3.6 on the brand's own product page. iHerb sells the same 30-count at $15.90.
+  url: https://www.amazon.com/dp/B07PXT5LYQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07PXT5LYQ?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/nature-s-bounty-gold-series-sleep-3-maximum-strength-30-tri-layered-tablets/107062?rcode=RZK388
+
+- name: High Absorption Magnesium Glycinate 240 mg, 120 Capsules
+  badge: Glycinate
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-magnesium-glycinate-240-mg-120-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$15.97 on Amazon (about $0.27 a serving)
+    - 240 mg magnesium as glycinate per two capsules, vegetarian, non-GMO
+  tip: "240 mg of the gentler magnesium form for 27 cents a day, without the laxative pull of citrate."
+  note: 8,479 Amazon ratings at 4.7. The 240 mg on the label is for two capsules, so a 120-count bottle is 60 days, not 120.
+  url: https://www.amazon.com/dp/B0DT1JKGPH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DT1JKGPH?tag=ibetterlife-20
+
+- name: Probiotic 10, 20 Billion CFU, 30 Capsules
+  badge: 10 strains
+  retailer: Amazon
+  image: /images/brands/nature-s-bounty/natures-bounty-probiotic-10-30-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$13.63 on Amazon (about $0.45 a serving)
+    - 20 billion CFU across 10 strains, one capsule a day
+  tip: "Ten strains at 20 billion CFU in a single capsule, and the steepest daily cost of these twelve bottles."
+  note: 14,813 Amazon ratings at 4.7. Nothing on the listing states the CFU count at expiry, so treat 20 billion as the number at manufacture.
+  url: https://www.amazon.com/dp/B08GR12D4T?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08GR12D4T?tag=ibetterlife-20

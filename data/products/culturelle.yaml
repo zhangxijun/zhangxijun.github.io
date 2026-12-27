@@ -1,0 +1,279 @@
+# Culturelle brand page product cards (English).
+# Rendered by {{< product-grid data="culturelle" item="N" >}}
+# Prices, ratings and review counts read on Amazon US on 2026-12-27; they move, so treat them as a snapshot.
+# Order matches the page: Everyday adult (1-7), Women's (8-9), Kids (10-13), Baby (14-15).
+
+- name: Digestive Daily Probiotic Capsules, 10 Billion CFU, 30 Count
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/culturelle/digestive-daily-10b-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$17.47 on Amazon (about $0.58 a serving)
+    - 10 billion CFU of Lactobacillus rhamnosus GG plus inulin
+  tip: "The bottle the company was built on: 10 billion CFU of LGG for 58 cents a day, and the exact product U.S. News pharmacists ranked first in 2026."
+  note: 10,508 Amazon ratings at 4.7. The dose is not fixed at one capsule — the label says two a day while travelling, and two a day during antibiotics plus ten days after.
+  url: https://www.amazon.com/dp/B0025ASIRK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0025ASIRK?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-probiotics-digestive-daily-probiotic-30-vegetarian-capsules/56049?rcode=RZK388
+
+- name: Pro Strength Daily Probiotic, 12 Billion CFU, 60 Count
+  badge: Best value
+  retailer: Amazon
+  image: /images/brands/culturelle/pro-strength-12b-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$30.99 on Amazon (about $0.52 a serving)
+    - 12 billion CFU of LGG plus inulin
+  tip: "Two months of the same strain for $0.52 a day, the lowest cost per day of any capsule in the line and the product the brand store leads with."
+  note: 16,380 Amazon ratings at 4.7, the largest base on this page. Same LGG strain as Digestive Daily with 2 billion more CFU per capsule.
+  url: https://www.amazon.com/dp/B08Y66H6B7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08Y66H6B7?tag=ibetterlife-20
+
+- name: Health & Wellness Daily Probiotic, 15 Billion CFU, 50 Count
+  badge: 15 billion CFU
+  retailer: Amazon
+  image: /images/brands/culturelle/health-wellness-15b-50.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 50 capsules (50 servings, 1 capsule)
+    - ~$25.26 on Amazon (about $0.51 a serving)
+    - 15 billion CFU of LGG per capsule
+  tip: "The most CFU in a plain adult capsule here, and at 51 cents a day the cheapest capsule per day on the page."
+  note: 3,346 Amazon ratings at 4.7. The 30-count bottle of the same formula costs $20.99, which works out to $0.70 a day — the 50 is the better buy.
+  url: https://www.amazon.com/dp/B074VG5B46?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B074VG5B46?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-probiotics-health-wellness-50-vegetarian-capsules/88638?rcode=RZK388
+
+- name: Digestive Daily Probiotic Chewables, Fresh Orange, 24 Count
+  badge: Chewable
+  retailer: Amazon
+  image: /images/brands/culturelle/digestive-chewables-24.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 24 tablets (24 servings, 1 tablet)
+    - ~$21.79 on Amazon (about $0.91 a serving)
+    - 10 billion CFU of LGG per chewable tablet
+  tip: "The adult formula for people who will not swallow a capsule — same 10 billion CFU, in an orange tablet, at 91 cents a day."
+  note: 1,745 Amazon ratings at 4.6. The most expensive way to take the adult dose, and 24 tablets means trips to the shop every three weeks.
+  url: https://www.amazon.com/dp/B00CM8L32M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00CM8L32M?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-digestive-daily-probiotic-chewables-fresh-orange-24-once-daily-tablets-53-mg-per-tablet/56050?rcode=RZK388
+
+- name: Probiotic + Prebiotic Gummies, Mixed Berry, 52 Count
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/culturelle/probiotic-gummies-52.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 52 gummies (52 servings, 1 gummy)
+    - ~$14.99 on Amazon (about $0.29 a serving)
+    - 2 billion CFU plus prebiotic fibre, under 1 g of sugar
+  tip: "Twenty-nine cents a day, under a gram of sugar, pectin instead of gelatin so it is vegan — and only 2 billion CFU."
+  note: 8,662 Amazon ratings at 4.7. The gummy uses a different strain from the LGG capsules, so it is a convenience product rather than the studied strain in a chew.
+  url: https://www.amazon.com/dp/B07TVKQLWN?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07TVKQLWN?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-probiotic-prebiotic-gummies-mixed-berry-52-gummies/99118?rcode=RZK388
+
+- name: Ultimate Balance Probiotic for Use with Antibiotics, 20 Count
+  badge: Antibiotic course
+  retailer: Amazon
+  image: /images/brands/culturelle/ultimate-balance-20.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 20 capsules (20 servings, 1 capsule)
+    - ~$21.99 on Amazon (about $1.10 a serving)
+    - LGG, dosed for the days during and after a course of antibiotics
+  tip: "Built for the ten days after antibiotics, where LGG has its strongest evidence, instead of for the other 355 days of the year."
+  note: 966 Amazon ratings at 4.7. Twenty capsules at $1.10 a day makes this a short course; the daily capsules do the same job for half the price.
+  url: https://www.amazon.com/dp/B07PK11MG8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07PK11MG8?tag=ibetterlife-20
+
+- name: Metabolism + Weight Management with SlimBiotics, 30 Count
+  badge: SlimBiotics
+  retailer: Amazon
+  image: /images/brands/culturelle/metabolism-slimbiotics-30.jpg
+  stars: 5
+  rating: 4.4
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$24.99 on Amazon (about $0.83 a serving)
+    - L. fermentum K7-Lb1, K8-Lb1 and K11-Lb3, plus LGG and B6/B12
+  tip: "Three Lactobacillus fermentum strains sold as SlimBiotics, plus LGG and a full day of B6 and B12, aimed at body fat, BMI and waist measurement."
+  note: 810 Amazon ratings at 4.4, the weakest base and the lowest score on this page. The weight claim is measured by body-fat mass and waist circumference, not by how you feel.
+  url: https://www.amazon.com/dp/B0DBJSVYS5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DBJSVYS5?tag=ibetterlife-20
+
+- name: Women's 4-in-1 Protection Probiotic, 30 Count
+  badge: U.S. News #1
+  retailer: Amazon
+  image: /images/brands/culturelle/womens-4-in-1-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 capsules (30 servings, 1 capsule)
+    - ~$27.27 on Amazon (about $0.91 a serving)
+    - 15 billion CFU: LGG plus a four-strain Lactobacillus blend and a prebiotic
+  tip: "Four jobs in one capsule — vaginal, urinary, digestive and immune — with 15 billion CFU and a prebiotic blend aimed at the urinary tract."
+  note: 11,894 Amazon ratings at 4.7. The brand states the prebiotic ingredient was not studied in pregnant women, so pregnant buyers should ask first.
+  url: https://www.amazon.com/dp/B079G4N8K2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B079G4N8K2?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-probiotics-women-s-4-in-1-protection-30-once-daily-vegetarian-capsules/88637?rcode=RZK388
+
+- name: Women's Wellness Daily Chewable Probiotic, 30 Count
+  badge: 5 strains
+  retailer: Amazon
+  image: /images/brands/culturelle/womens-wellness-chewable-30.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 30 tablets (30 servings, 1 tablet)
+    - ~$23.99 on Amazon (about $0.80 a serving)
+    - Five-strain blend led by LGG, mixed-fruit flavour
+  tip: "Five strains in a mixed-fruit chewable, sold as safe in pregnancy and the only women's formula here that is not a capsule."
+  note: 765 Amazon ratings at 4.7, the thinnest base in the women's range, and the listing does not publish a CFU figure.
+  url: https://www.amazon.com/dp/B09FN5NGYD?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09FN5NGYD?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-probiotics-women-s-wellness-probiotic-mixed-fruit-30-chewable-tablets/114818?rcode=RZK388
+
+- name: Kids Daily Probiotic Packets, Ages 1+, 30 Count
+  badge: Ages 1+
+  retailer: Amazon
+  image: /images/brands/culturelle/kids-packets-30.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 30 packets (30 servings, 1 packet)
+    - ~$20.48 on Amazon (about $0.68 a serving)
+    - 5 billion CFU of LGG per flavourless packet
+  tip: "Flavourless and dissolvable: stir one 5-billion-CFU packet into yoghurt or applesauce for a child who will not chew a tablet."
+  note: 10,601 Amazon ratings at 4.8. Do not mix it into hot food or drink — heat is what kills the culture.
+  url: https://www.amazon.com/dp/B001Y8EOHW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001Y8EOHW?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-kids-purely-probiotics-1-years-30-single-serve-packets-1-5-g-0-05-oz-each/22367?rcode=RZK388
+
+- name: Kids Daily Chewable Probiotic, Berry, Ages 3+, 30 Count
+  badge: Ages 3+
+  retailer: Amazon
+  image: /images/brands/culturelle/kids-chewables-30.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 30 tablets (30 servings, 1 tablet)
+    - ~$20.48 on Amazon (about $0.68 a serving)
+    - 5 billion CFU of LGG per berry tablet
+  tip: "The same five billion CFU as the packets in a berry tablet a child can take without help, which matters more on school mornings."
+  note: 9,758 Amazon ratings at 4.8. The label lists no gluten, dairy, yeast, milk or soy.
+  url: https://www.amazon.com/dp/B007G7JP2O?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B007G7JP2O?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-kids-purely-probiotics-chewables-3-years-bursting-berry-30-chewable-tablets-25-mg-per-tablet/56051?rcode=RZK388
+
+- name: Kids Probiotic + Veggie Fiber Gummies, Ages 3+, 60 Count
+  badge: Two months
+  retailer: Amazon
+  image: /images/brands/culturelle/kids-veggie-fiber-gummies-60.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 gummies (60 servings, 1 gummy)
+    - ~$19.49 on Amazon (about $0.32 a serving)
+    - 2 billion CFU plus prebiotic veggie fibre, sugar- and dye-free
+  tip: "Thirty-two cents a day for a sugar-free, dye-free, vegan gummy with fibre: the cheapest way to put a child on a daily probiotic."
+  note: 8,268 Amazon ratings at 4.8. The label allows one or two gummies a day, so a jar lasts one to two months.
+  url: https://www.amazon.com/dp/B0B28X6DZK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0B28X6DZK?tag=ibetterlife-20
+
+- name: Kids Multivitamin + Probiotic Chewable, Ages 3+, 90 Count
+  badge: Multi + probiotic
+  retailer: Amazon
+  image: /images/brands/culturelle/kids-multivitamin-90.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 90 tablets (90 servings, 1 tablet)
+    - ~$35.49 on Amazon (about $0.39 a serving)
+    - 11 vitamins and minerals plus 5 billion CFU of LGG
+  tip: "One fruit-punch tablet covers the multivitamin and the probiotic — 11 vitamins and minerals plus five billion CFU for 39 cents a day, three months in the box."
+  note: 6,207 Amazon ratings at 4.8. Sugar-free, dye-free and vegan, but it is a multivitamin — check it against any other children's multi already in the cupboard.
+  url: https://www.amazon.com/dp/B0CQ9QDFQ1?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CQ9QDFQ1?tag=ibetterlife-20
+
+- name: Baby Probiotic + Vitamin D Drops, 0-12 Months, 9 ml
+  badge: 0-12 months
+  retailer: Amazon
+  image: /images/brands/culturelle/baby-drops-vitamin-d-9ml.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 9 ml (about 30 servings of 5 drops)
+    - ~$25.99 on Amazon (about $0.87 a serving)
+    - LGG plus Bifidobacterium BB-12, with 100% DV of vitamin D
+  tip: "Five drops a day delivers LGG, Bifidobacterium BB-12 and the full daily vitamin D the American Academy of Pediatrics recommends for infants."
+  note: 6,824 Amazon ratings at 4.6. One bottle is a one-month supply and has to be used within 60 days of opening.
+  url: https://www.amazon.com/dp/B075RDZ3WF?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B075RDZ3WF?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-baby-probiotics-immune-digestive-support-probiotic-vitamin-d-drops-0-12-months-0-3-fl-oz-9-ml/88635?rcode=RZK388
+
+- name: Baby Digestive Calm & Comfort Probiotic Drops, 0-12 Months, 8.5 ml
+  badge: Colic support
+  retailer: Amazon
+  image: /images/brands/culturelle/baby-calm-comfort-8-5ml.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 8.5 ml (about 30 servings of 5 drops)
+    - ~$19.96 on Amazon (about $0.67 a serving)
+    - LGG plus Bifidobacterium BB-12, no vitamin D
+  tip: "The same two strains as the vitamin D drops, positioned for colic, gas and fussiness, and 20 cents a day cheaper."
+  note: 4,690 Amazon ratings at 4.6. No vitamin D in this bottle — if you want both, buy the vitamin D version instead of stacking two droppers.
+  url: https://www.amazon.com/dp/B075RFJLSG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B075RFJLSG?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/culturelle-baby-probiotics-digestive-calm-comfort-probiotic-drops-0-12-months-0-29-fl-oz-8-5-ml/88634?rcode=RZK388

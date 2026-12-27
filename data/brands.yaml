@@ -176,8 +176,8 @@
   monogram: NB
   accent: "#a16207"
   origin: United States
-  focus: Vitamins, fish oil, gummies
-  tagline: Coupon-friendly pharmacy line covering vitamins, fish oil and gummies.
+  focus: Hair, skin and nails, biotin, sleep, immune, digestive
+  tagline: The pharmacy gummy aisle, made in house.
   iherb: https://www.iherb.com/c/nature-s-bounty?rcode=RZK388
   amazon: https://www.amazon.com/s?k=natures+bounty&i=hpc&tag=ibetterlife-20
 
@@ -329,4 +329,33 @@
   focus: Bulk vitamins, buy-one-get-one offers
   tagline: Bulk catalog brand with low unit prices, sold mainly direct.
   amazon: https://www.amazon.com/s?k=puritans+pride&i=hpc&tag=ibetterlife-20
+
+- name: Culturelle
+  slug: culturelle
+  monogram: CU
+  accent: "#ca8a04"
+  origin: United States
+  focus: LGG probiotics for adults, women, kids and babies
+  tagline: One strain, thirty years of studies, four life stages.
+  iherb: https://www.iherb.com/c/culturelle?rcode=RZK388
+  amazon: https://www.amazon.com/s?k=culturelle+probiotics&i=hpc&tag=ibetterlife-20
+
+- name: Qunol
+  slug: qunol
+  monogram: QN
+  accent: "#b91c1c"
+  origin: United States
+  focus: CoQ10 and ubiquinol, turmeric, magnesium
+  tagline: CoQ10 sold on absorption, not milligrams.
+  iherb: https://www.iherb.com/c/qunol?rcode=RZK388
+  amazon: https://www.amazon.com/s?k=qunol&i=hpc&tag=ibetterlife-20
+
+- name: Kirkland Signature
+  slug: kirkland-signature
+  monogram: KS
+  accent: "#c8102e"
+  origin: United States
+  focus: Fish oil, CoQ10, multivitamins, vitamin D3
+  tagline: Costco's house label, priced under the brands it copies.
+  amazon: https://www.amazon.com/s?k=kirkland+signature&i=hpc&tag=ibetterlife-20
 

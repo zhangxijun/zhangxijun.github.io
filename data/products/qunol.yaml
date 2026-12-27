@@ -1,0 +1,226 @@
+# Qunol brand page product cards (English).
+# Rendered by {{< product-grid data="qunol" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; they move, so treat them as a snapshot.
+# Order matches the page: CoQ10 (1-5), Turmeric (6-8), Magnesium (9-10), Omega-3 and beetroot (11-12).
+
+- name: Ultra CoQ10 100mg, 120 Softgels
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ultra-coq10-100-mg-120-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$29.97 on Amazon (about $0.25 a serving)
+    - 100 mg ubiquinone USP grade, suspended in a hydrosoluble base with vitamin E
+  tip: "The bottle the company was built on — 100 mg of CoQ10 that absorbs like 300 mg of ordinary powder, at 25 cents a day."
+  note: 60,527 Amazon ratings at 4.7, the largest review base of any Qunol product. iHerb lists the same 120-count bottle at $41.60, so Amazon is about $12 cheaper.
+  url: https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0055OUOQQ?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-ultra-coq10-100-mg-120-softgels/63911?rcode=RZK388
+
+- name: Ultra CoQ10 200mg, 90 Softgels
+  badge: Double dose
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ultra-coq10-200-mg-90-softgels.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 90 softgels (90 servings, 1 softgel)
+    - ~$39.99 on Amazon (about $0.44 a serving)
+    - 200 mg ubiquinone per softgel, same hydrosoluble base
+  tip: "Twice the CoQ10 per capsule for people whose cardiologist asked for 200 mg a day, without swallowing two softgels."
+  note: 10,922 Amazon ratings at 4.6. The 60-count bottle costs $29.76, which works out to $0.50 a day — the 90 is the cheaper way to buy this dose.
+  url: https://www.amazon.com/dp/B0CX37FXZF?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CX37FXZF?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-ultra-coq10-200-mg-90-softgels/157202?rcode=RZK388
+
+- name: Mega Ubiquinol CoQ10 100mg, 100 Softgels
+  badge: Active form
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-mega-ubiquinol-100-mg-100-softgels.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 100 softgels (100 servings, 1 softgel)
+    - ~$22.49 on Amazon (about $0.22 a serving)
+    - 100 mg ubiquinol made with Kaneka QH, the reduced form of CoQ10
+  tip: "The cheapest per-day route into CoQ10 on this page — ubiquinol, the form the body uses without converting it, for 22 cents."
+  note: 23,085 Amazon ratings at 4.5. The label credits Kaneka Ubiquinol and Tishcon's hydrosoluble patent, and the 240-count bottle costs $64.99, or $0.27 a day.
+  url: https://www.amazon.com/dp/B072LD2NZ7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B072LD2NZ7?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-mega-coq10-ubiquinol-100-mg-100-softgels/126274?rcode=RZK388
+
+- name: Ubiquinol 200mg, Extra Strength, 120 Softgels
+  badge: Extra strength
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ubiquinol-200-mg-120-softgels.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$69.99 on Amazon (about $0.58 a serving)
+    - 200 mg ubiquinol per softgel
+  tip: "The most ubiquinol Qunol sells in one capsule, and the only Qunol bottle rated below 4.5 on Amazon."
+  note: 9,042 Amazon ratings at 4.3. Four months of the 200 mg dose for $0.58 a day — the 60-count at $39.99 is $0.67 a day, but a month is a short trial at this price.
+  url: https://www.amazon.com/dp/B0C9KPNMX7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0C9KPNMX7?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-ubiquinol-200-mg-120-softgels/157204?rcode=RZK388
+
+- name: CoQ10 100mg Gummies, Orange, 120 Count
+  badge: Gummy
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-coq10-100-mg-gummies-120.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 gummies (60 servings, 2 gummies)
+    - ~$23.76 on Amazon (about $0.40 a serving)
+    - 100 mg CoQ10 per two-gummy serving
+  tip: "The only way to take Qunol's CoQ10 without a softgel, at 40 cents a day — twice the cost of the capsule for the same 100 mg."
+  note: 8,688 Amazon ratings at 4.7. No iHerb listing. A gummy cannot carry the oil-based hydrosoluble matrix, so treat this as a compromise for people who will not swallow pills.
+  url: https://www.amazon.com/dp/B0914VSCJ1?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0914VSCJ1?tag=ibetterlife-20
+
+- name: Turmeric Curcumin Complex Extra Strength 1000mg, 150 Capsules
+  badge: Most reviewed turmeric
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-turmeric-curcumin-1000-mg-150.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 150 capsules (75 servings, 2 capsules)
+    - ~$35.39 on Amazon (about $0.47 a serving)
+    - 1000 mg turmeric curcumin complex per two-capsule serving
+  tip: "The turmeric that made the brand's second category work — 1000 mg per two capsules, 47 cents a day, no black pepper in the formula."
+  note: 19,391 Amazon ratings at 4.6. Two capsules a serving makes a 150-count a 75-day bottle. The capsule shell lists gamma-cyclodextrin, the carrier the absorption claim depends on. iHerb's nearest bottle is 120 capsules, a different count, so no iHerb button here.
+  url: https://www.amazon.com/dp/B0CWN94D2V?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CWN94D2V?tag=ibetterlife-20
+
+- name: Turmeric + Black Pepper & Ginger, 2400mg, 105 Count
+  badge: With ginger
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-turmeric-black-pepper-ginger-105.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 105 capsules (35 servings, 3 capsules)
+    - ~$28.99 on Amazon (about $0.83 a serving)
+    - 2400 mg turmeric blend with black pepper extract and ginger per serving
+  tip: "The strongest turmeric formula in the line at 2400 mg, but three capsules a day pushes the cost to 83 cents."
+  note: 17,693 Amazon ratings at 4.6. Most expensive per day of the three turmeric options here, and the capsule count is the reason — 105 capsules only cover 35 days.
+  url: https://www.amazon.com/dp/B09YGG58LZ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09YGG58LZ?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-turmeric-ginger-105-capsules/126277?rcode=RZK388
+
+- name: Liquid Turmeric 1000mg, Tropical Orange, 40 Servings
+  badge: Liquid
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-liquid-turmeric-1000-mg-40-servings.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 20.3 fl oz bottle (40 servings, 1 tablespoon)
+    - ~$27.99 on Amazon (about $0.70 a serving)
+    - 1000 mg curcumin with 95% curcuminoids plus black pepper extract
+  tip: "A tablespoon instead of three capsules, sweetened with monk fruit — the option for anyone who cannot swallow pills at all."
+  note: 17,002 Amazon ratings at 4.6. The label says 95% curcuminoids against the 5% in raw turmeric powder. It is a liquid, so check the bottle date and keep it out of the heat.
+  url: https://www.amazon.com/dp/B079T64N8K?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B079T64N8K?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-liquid-turmeric-tropical-orange-20-3-fl-oz-600-ml/130374?rcode=RZK388
+
+- name: Magnesium 420mg, Extra Strength, 180 Capsules
+  badge: Cheapest per day
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-magnesium-420-mg-180.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 capsules (90 servings, 2 capsules)
+    - ~$18.76 on Amazon (about $0.21 a serving)
+    - 420 mg magnesium per two-capsule serving, 100% of the daily value
+  tip: "The lowest cost per day on this page — 21 cents for a full 420 mg of magnesium, in a capsule rather than a gummy."
+  note: 10,610 Amazon ratings at 4.7. Each capsule carries 210 mg, so the 120-count at $12.88 is $0.21 a day too. Gluten free, vegan, no artificial colours.
+  url: https://www.amazon.com/dp/B0CKGDP313?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CKGDP313?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-magnesium-180-capsules-210-mg-per-capsule/157218?rcode=RZK388
+
+- name: Magnesium Citrate Gummies, 200mg, 120 Count
+  badge: Gummy
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-magnesium-citrate-gummies-200-mg-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 gummies (60 servings, 2 gummies)
+    - ~$24.99 on Amazon (about $0.42 a serving)
+    - 200 mg magnesium from 1750 mg magnesium citrate per serving
+  tip: "Twice the price of the capsule for the same mineral, because it is the only magnesium here a pill-avoider will actually take."
+  note: 4,952 Amazon ratings at 4.6. 100 mg per gummy, so a 120-count is two months. Berry flavour, vegetarian, no artificial colours.
+  url: https://www.amazon.com/dp/B0CGY226NP?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CGY226NP?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-magnesium-citrate-gummies-mixed-berry-120-gummies-100-mg-per-gummy/157225?rcode=RZK388
+
+- name: Ultra Omega-3 Fish Oil Mini Softgels, 1000mg, 180 Count
+  badge: Small softgel
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-ultra-omega-3-mini-180.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 mini softgels (90 servings, 2 softgels)
+    - ~$25.99 on Amazon (about $0.29 a serving)
+    - 1000 mg omega-3 per serving, 645 mg EPA and 310 mg DHA
+  tip: "The highest EPA share of any bottle on this page — 645 mg against 310 mg DHA — in a softgel small enough not to fight back."
+  note: 5,400 Amazon ratings at 4.6. Lemon flavour to blunt the aftertaste. No third-party oxidation certificate is printed on the box, unlike Nordic Naturals or Carlson.
+  url: https://www.amazon.com/dp/B0B523YQS7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0B523YQS7?tag=ibetterlife-20
+    - store: iHerb
+      url: https://www.iherb.com/pr/qunol-ultra-omega-3-fish-oil-lemon-180-mini-softgels-500-mg-per-softgel/126271?rcode=RZK388
+
+- name: 3-in-1 Beet Root Capsules with CoQ10, 120 Count
+  badge: Blood pressure
+  retailer: Amazon
+  image: /images/brands/qunol/qunol-3-in-1-beet-root-coq10-120.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 120 capsules (60 servings, 2 capsules), shipped as two 60-count bottles
+    - ~$39.99 on Amazon (about $0.67 a serving)
+    - 1180 mg proprietary blend of beet root, grape seed extract and CoQ10 per serving
+  tip: "Three ingredients aimed at the same reading — dietary nitrates from beet, CoQ10 and grape seed extract — at 67 cents a day."
+  note: 7,284 Amazon ratings at 4.5. The product photo shows two 60-count bottles rather than one 120-count bottle. Supports blood pressure already in the normal range; it is not a replacement for a prescribed antihypertensive.
+  url: https://www.amazon.com/dp/B0CQVYCQQR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CQVYCQQR?tag=ibetterlife-20

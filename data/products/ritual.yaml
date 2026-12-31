@@ -1,0 +1,175 @@
+# Ritual brand page product cards (English).
+# Rendered by {{< product-grid data="ritual" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; every listing is sold by Ritual's own Amazon store.
+# Order matches the page: multivitamins by life stage (1-4), prenatal and postpartum (5-6),
+# single nutrients (7-9), skin (10).
+
+- name: Essential for Women 18+, 60 Capsules
+  badge: USP Verified
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-for-women-18-plus.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$25.89 on Amazon (about $0.86 a serving)
+    - Iron, vitamin D3, omega-3 DHA, B12 and folate in a delayed-release capsule
+  tip: "The cheapest day in the range at 86 cents, and the only bottle here carrying USP Verification."
+  note: 4,859 Amazon ratings at 4.3, sold by Ritual. The capsule has a mint flavour and a visible beadlet inside, which is the brand's signature and also the most common complaint from people who dislike mint.
+  url: https://www.amazon.com/dp/B09W35DHLH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09W35DHLH?tag=ibetterlife-20
+
+- name: Essential for Men 18+, 60 Capsules
+  badge: Men
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-for-men-18-plus.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$36.99 on Amazon (about $1.23 a serving)
+    - Zinc, vitamin D3, B12, K2, omega-3 DHA and magnesium, no iron
+  tip: "The most expensive multivitamin on this page at $1.23 a day, for a formula that drops the iron and adds magnesium."
+  note: 2,644 Amazon ratings at 4.4, sold by Ritual. Men who menstruate no longer need iron, which is why this bottle is dosed without it — a real difference, not a marketing one.
+  url: https://www.amazon.com/dp/B09W355M95?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09W355M95?tag=ibetterlife-20
+
+- name: Essential for Women 50+, 60 Capsules
+  badge: 50 plus
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-for-women-50-plus.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$30.09 on Amazon (about $1.00 a serving)
+    - Omega-3 DHA, folate, vitamins D3 and K2, no iron
+  tip: "A dollar a day for the post-menopause formula, where the iron comes out and the D3 and K2 stay in."
+  note: 1,800 Amazon ratings at 4.3, sold by Ritual. Dropping iron after menopause is the correct call, and the bottle keeps D3 and K2 paired for bone health.
+  url: https://www.amazon.com/dp/B09W376TNJ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09W376TNJ?tag=ibetterlife-20
+
+- name: Essential for Men 50+, 60 Capsules
+  badge: Men 50 plus
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-for-men-50-plus.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$30.09 on Amazon (about $1.00 a serving)
+    - Zinc, D3, B12, K2 and omega-3 DHA with no iron
+  tip: "The men's 50-plus bottle, and the thinnest review base of the four adult multis at 835 ratings."
+  note: 835 Amazon ratings at 4.4, sold by Ritual. Same price and structure as the women's 50-plus bottle, with zinc kept higher and no iron in either.
+  url: https://www.amazon.com/dp/B09W36YKY7?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09W36YKY7?tag=ibetterlife-20
+
+- name: Essential Prenatal, 60 Capsules
+  badge: Most reviewed
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-prenatal.jpg
+  stars: 4
+  rating: 4.2
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$30.09 on Amazon (about $1.00 a serving)
+    - Folate as methylfolate, choline, omega-3 DHA and iron, delayed release
+  tip: "The bottle that built the brand, at a dollar a day and the lowest rating in the range."
+  note: 5,970 Amazon ratings at 4.2, sold by Ritual — the largest review base here. The 4.2 average is driven by taste and nausea complaints, which is the classic prenatal problem and not specific to this brand.
+  url: https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09W363MVD?tag=ibetterlife-20
+
+- name: Essential Postpartum, 60 Capsules
+  badge: Postpartum
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-essential-postpartum.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$30.09 on Amazon (about $1.00 a serving)
+    - Folate, iron, choline and omega-3 DHA for the year after birth
+  tip: "The highest-rated bottle on this page at 4.7, for the twelve months nobody else formulates for."
+  note: 314 Amazon ratings at 4.7, sold by Ritual. Iron stays in because postpartum blood loss is real; choline and DHA stay in because breastfeeding depletes them.
+  url: https://www.amazon.com/dp/B0F256TSKV?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0F256TSKV?tag=ibetterlife-20
+
+- name: Choline, 550 mg, 60 Capsules
+  badge: Single nutrient
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-choline-550-mg.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$31.98 on Amazon (about $1.07 a serving)
+    - 550 mg choline, the dose most prenatal labels do not include
+  tip: "A dollar a day for the nutrient prenatal vitamins most often leave out, at the dose fetal brain development studies used."
+  note: 1,333 Amazon ratings at 4.6, sold by Ritual. Choline is the gap in most prenatal formulas because it is bulky and expensive; a separate bottle is the practical way to reach 550 mg.
+  url: https://www.amazon.com/dp/B0CNQ7TG4Y?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CNQ7TG4Y?tag=ibetterlife-20
+
+- name: Omega-3 DHA + EPA, Citrus, 60 Capsules
+  badge: Vegan omega
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-omega-3-dha-epa-citrus.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$25.89 on Amazon (about $0.86 a serving)
+    - Algae-based DHA and EPA, citrus flavoured, no fish
+  tip: "Algae oil rather than fish oil, at 86 cents a day and without the burp that sends most people back to capsules."
+  note: 755 Amazon ratings at 4.5, sold by Ritual. Vegan DHA costs more per milligram than fish oil, and the trade-off is a smaller dose per capsule — check the EPA plus DHA total against a fish oil bottle.
+  url: https://www.amazon.com/dp/B0CL8BF5FR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CL8BF5FR?tag=ibetterlife-20
+
+- name: Iron, 60 mg, 60 Capsules
+  badge: Cheapest bottle
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-iron-60-mg.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$17.49 on Amazon (about $0.58 a serving)
+    - 60 mg ferrous bisglycinate with vitamin C and vitamin A
+  tip: "The cheapest day here at 58 cents, and a dose near the adult upper limit — this one is for a diagnosed deficiency."
+  note: 657 Amazon ratings at 4.6, sold by Ritual. Bisglycinate is the gentlest common iron salt, but 60 mg is close to the 45 mg upper limit for supplements, so it belongs with a blood test rather than a guess.
+  url: https://www.amazon.com/dp/B0FLLRFRPX?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0FLLRFRPX?tag=ibetterlife-20
+
+- name: HyaCera Skin Hydration, 60 Capsules
+  badge: Most expensive
+  retailer: Amazon
+  image: /images/brands/ritual/ritual-hyacera-skin-hydration.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$41.99 on Amazon (about $1.40 a serving)
+    - Hyaluronic acid with ceramides and a branded skin blend
+  tip: "The most expensive day on this page at $1.40, for the category with the weakest evidence of the ten."
+  note: 503 Amazon ratings at 4.5, sold by Ritual. Oral hyaluronic acid has small trials behind it for skin moisture; ceramides are usually applied to the skin rather than swallowed, and this is the one bottle here worth skipping unless the budget is comfortable.
+  url: https://www.amazon.com/dp/B0C3P8T9YS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0C3P8T9YS?tag=ibetterlife-20

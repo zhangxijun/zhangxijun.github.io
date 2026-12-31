@@ -1,0 +1,175 @@
+# Nutricost brand page product cards (English).
+# Rendered by {{< product-grid data="nutricost" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; every listing is sold by eSupplements, the brand's operator.
+# Order matches the page: sport (1-2), vitamins and minerals (3-4), stress (5-6),
+# heart and liver (7-9), fibre (10).
+
+- name: Micronized Creatine Monohydrate, Unflavored, 500 g
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-creatine-monohydrate-500g.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 500 g (100 servings, 5 g)
+    - ~$16.13 on Amazon (about $0.16 a serving)
+    - Pure micronized creatine monohydrate, unflavored, third party tested
+  tip: "Sixteen cents for five grams of the only supplement in this article with a mountain of trial evidence behind it."
+  note: 63,475 Amazon ratings at 4.7, the biggest base in this article. The same tub comes in 1 kg and in 500 capsules at a higher cost per gram, so the powder is the buy.
+  url: https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00GL2HMES?tag=ibetterlife-20
+
+- name: Electrolyte Complex Powder, Fruit Punch, 120 Servings
+  badge: Hydration
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-electrolyte-complex-powder-120-servings.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 servings, one scoop each
+    - ~$22.36 on Amazon (about $0.19 a serving)
+    - Sodium, potassium, magnesium and chloride with a fruit punch flavour
+  tip: "Nineteen cents a serving for a flavoured electrolyte mix, which is a third of what a single-serve sports drink packet costs."
+  note: 2,415 Amazon ratings at 4.6. One tub replaces about 120 bottles of sports drink powder sachets, and the scoop means you can halve it for a lighter mix.
+  url: https://www.amazon.com/dp/B0D5NCFLBV?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0D5NCFLBV?tag=ibetterlife-20
+
+- name: Vitamin D3 + K2, 5,000 IU / 100 mcg MK-7, 120 Softgels
+  badge: Bone and heart
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-vitamin-d3-k2-5000-iu-120-softgels.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$11.24 on Amazon (about $0.09 a serving)
+    - 125 mcg (5,000 IU) D3 with 100 mcg vitamin K2 as MK-7
+  tip: "The highest rating on this page at 4.8, and nine cents for the pair of vitamins that most D3 bottles sell separately."
+  note: 7,670 Amazon ratings at 4.8. K2 as MK-7 is there to direct calcium into bone rather than arteries; at 100 mcg it is a full dose, not a garnish. Anyone on a blood thinner should ask before adding K2.
+  url: https://www.amazon.com/dp/B07K3VFVJC?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07K3VFVJC?tag=ibetterlife-20
+
+- name: Magnesium Glycinate, 210 mg, 180 Capsules
+  badge: Three a day
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-magnesium-glycinate-210-mg-180-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 180 capsules (60 servings, 3 capsules)
+    - ~$11.96 on Amazon (about $0.20 a serving)
+    - 210 mg elemental magnesium as glycinate, the gentle form
+  tip: "Twenty cents a day, but three capsules of it — the cheapest magnesium is always the one that makes you swallow the most."
+  note: 4,853 Amazon ratings at 4.7. Glycinate is the form less likely to loosen the bowel than oxide or citrate, which is why it costs more per milligram than the cheap magnesium on the same shelf.
+  url: https://www.amazon.com/dp/B0CV2RSRFX?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CV2RSRFX?tag=ibetterlife-20
+
+- name: KSM-66 Ashwagandha Root Extract, 600 mg, 60 Capsules
+  badge: Branded extract
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-ksm-66-ashwagandha-600-mg-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$15.95 on Amazon (about $0.27 a serving)
+    - 600 mg KSM-66, a full-spectrum root extract with 5% withanolides
+  tip: "The one bottle here built on a named ingredient rather than a price — KSM-66 is the extract most ashwagandha trials used."
+  note: 4,686 Amazon ratings at 4.7. The company also sells a plain 600 mg ashwagandha for $14.95; the difference is the branded extract and the root-only sourcing.
+  url: https://www.amazon.com/dp/B079K32QB6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B079K32QB6?tag=ibetterlife-20
+
+- name: L-Theanine, 200 mg, 120 Capsules
+  badge: Cheapest day
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-l-theanine-200-mg-120-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$8.54 on Amazon (about $0.07 a serving)
+    - 200 mg L-theanine, the amino acid in green tea, gluten free
+  tip: "Seven cents a day for the amino acid people stack with caffeine to take the edge off it."
+  note: 14,749 Amazon ratings at 4.7. Theanine pairs with caffeine rather than replacing it; the usual pairing is 100 to 200 mg per cup of coffee, which this capsule matches one for one.
+  url: https://www.amazon.com/dp/B01B3RWQNM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01B3RWQNM?tag=ibetterlife-20
+
+- name: Alpha Lipoic Acid, 600 mg, 240 Capsules
+  badge: Second biggest base
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-alpha-lipoic-acid-600-mg-240-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 240 capsules (120 servings, 2 capsules)
+    - ~$24.89 on Amazon (about $0.21 a serving)
+    - 600 mg alpha lipoic acid per serving, gluten free and non-GMO
+  tip: "A niche nutrient with 45,658 ratings, which tells you how much of this brand's volume comes from people who read labels."
+  note: 45,658 Amazon ratings at 4.6, the second-largest base here. Alpha lipoic acid is an antioxidant studied in diabetic nerve pain; the 600 mg dose is the one used in most of that research, and two capsules is a serving.
+  url: https://www.amazon.com/dp/B01CKLMWYS?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01CKLMWYS?tag=ibetterlife-20
+
+- name: N-Acetyl L-Cysteine (NAC), 600 mg, 180 Capsules
+  badge: Nine cents
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-nac-600-mg-180-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 capsules (180 servings, 1 capsule)
+    - ~$15.95 on Amazon (about $0.09 a serving)
+    - 600 mg NAC in a vegetarian capsule, non-GMO and gluten free
+  tip: "Six months of NAC for nine cents a day, which is the price that made this category move off pharmacy shelves."
+  note: 15,643 Amazon ratings at 4.6. NAC is the precursor to glutathione, the body's own antioxidant; the 600 mg dose is standard, and the capsule is vegetarian rather than gelatin.
+  url: https://www.amazon.com/dp/B01CUQFKW4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01CUQFKW4?tag=ibetterlife-20
+
+- name: Nattokinase, 2,000 FU, 120 Capsules
+  badge: Cardiovascular
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-nattokinase-2000-fu-120-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 120 capsules (120 servings, 1 capsule)
+    - ~$14.95 on Amazon (about $0.12 a serving)
+    - 2,000 FU of nattokinase per capsule, vegetarian, third party tested
+  tip: "Twelve cents a day for four months of the enzyme from fermented natto, at double the 1,000 FU dose most bottles sell."
+  note: 3,055 Amazon ratings at 4.7. Nattokinase dissolves fibrin in a test tube, which is why it interests people with cardiovascular concerns and why anyone on warfarin or another anticoagulant should not add it without a doctor.
+  url: https://www.amazon.com/dp/B09LRLLGCZ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09LRLLGCZ?tag=ibetterlife-20
+
+- name: Psyllium Husk, 1,500 mg, 500 Capsules
+  badge: Fibre
+  retailer: Amazon
+  image: /images/brands/nutricost/nutricost-psyllium-husk-1500-mg-500-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 500 capsules (166 servings, 3 capsules)
+    - ~$14.96 on Amazon (about $0.09 a serving)
+    - 1,500 mg psyllium husk per serving, unflavored, gluten free
+  tip: "Nine cents a serving for fibre in capsules rather than a gritty drink, at the cost of swallowing three at a time."
+  note: 7,515 Amazon ratings at 4.5. Psyllium needs water — a serving without a full glass is the classic cause of the bloating complaints in the reviews.
+  url: https://www.amazon.com/dp/B01CTFZFE4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01CTFZFE4?tag=ibetterlife-20

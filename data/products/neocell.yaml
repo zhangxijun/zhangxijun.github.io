@@ -1,0 +1,175 @@
+# NeoCell brand page product cards (English).
+# Rendered by {{< product-grid data="neocell" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; all ten listings are sold by Neocell Products,
+# the brand's own Amazon seller. Order matches the page: powders (1-4), pills (5-6),
+# liquids (7-8), joint and chews (9-10).
+
+- name: Grassfed Collagen Peptides, Unflavored, 21.2 oz
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-grassfed-collagen-peptides-21-2-oz.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 600 g (30 doses of 20 g)
+    - ~$28.48 on Amazon (about $0.95 a serving)
+    - Types I and III collagen peptides from grass-fed bovine, 18 amino acids
+  tip: "The tub the brand was built on, at 95 cents for 20 grams of collagen and the equivalent of 18 grams of protein."
+  note: 33,815 Amazon ratings at 4.6 across the size variants, sold by Neocell Products. Unflavored and cold-soluble, so it goes into coffee or a smoothie without changing the texture.
+  url: https://www.amazon.com/dp/B08VNQJMY1?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08VNQJMY1?tag=ibetterlife-20
+
+- name: Grassfed Collagen Peptides, Unflavored, 14 oz
+  badge: Smaller tub
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-grassfed-collagen-peptides-14-oz.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 400 g (20 doses of 20 g)
+    - ~$26.99 on Amazon (about $1.35 a serving)
+    - Same Types I and III formula as the 21.2 oz tub
+  tip: "The same powder in a 400 gram tub, which works out to 40 cents more per serving than the bigger one."
+  note: 33,815 Amazon ratings at 4.6 shared with the other sizes, sold by Neocell Products. Amazon's spec sheet lists 40 servings, which counts scoops rather than the label's 20 gram collagen dose.
+  url: https://www.amazon.com/dp/B07MKLH95M?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07MKLH95M?tag=ibetterlife-20
+
+- name: Advanced Collagen Peptides with Vitamin C and Hyaluronic Acid, 20.6 oz
+  badge: Most expensive
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-advanced-collagen-peptides-hyaluronic-acid-20-6-oz.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 20.6 oz (15 servings)
+    - ~$43.99 on Amazon (about $2.93 a serving)
+    - Collagen with vitamin C and hyaluronic acid in a beauty-focused blend
+  tip: "Three dollars a serving, the most expensive scoop on this page, for collagen plus the two ingredients skin studies usually test separately."
+  note: 3,541 Amazon ratings at 4.4, sold by Neocell Products. Fifteen servings means a tub lasts two weeks; the same money buys three months of the plain powder and a separate hyaluronic acid bottle.
+  url: https://www.amazon.com/dp/B09CHLXBSG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09CHLXBSG?tag=ibetterlife-20
+
+- name: Super Hair, Skin and Nails Collagen Peptides, 22 oz
+  badge: New formula
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-super-hair-skin-nails-collagen-22-oz.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 22 oz (about 31 doses of 20 g)
+    - ~$31.99 on Amazon (about $1.03 a serving)
+    - Enzymatically hydrolysed peptides, grass-fed and pasture raised, keto and kosher
+  tip: "The newest powder and the closest thing here to a value buy at the premium end — 18 amino acids for a dollar a day."
+  note: 2,618 Amazon ratings at 4.6, sold by Neocell Products. The marketing leads with absorption and the amino acid profile rather than a new ingredient, and that is honest — the peptides are the same I and III types, cut smaller.
+  url: https://www.amazon.com/dp/B0F5692W7S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0F5692W7S?tag=ibetterlife-20
+
+- name: Collagen Peptides Pills with Vitamin C, 360 Caplets
+  badge: Pill form
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-collagen-peptides-pills-360-vitamin-c.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 360 caplets (60 servings, 6 caplets)
+    - ~$24.99 on Amazon (about $0.42 a serving)
+    - Collagen peptides with vitamin C in a coated caplet
+  tip: "Forty-two cents a day, and six caplets to get there — the trade-off for anyone who will not drink a powder."
+  note: 19,455 Amazon ratings at 4.6, sold by Neocell Products. Six caplets deliver a fraction of the collagen in one powder scoop, so this is a convenience purchase rather than a dose-equivalent one.
+  url: https://www.amazon.com/dp/B07RF8P2C5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07RF8P2C5?tag=ibetterlife-20
+
+- name: Collagen Peptides Pills with Vitamin C and Biotin, 270 Caplets
+  badge: Cheapest day
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-collagen-peptides-pills-270-biotin.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 270 caplets (90 servings, 3 caplets)
+    - ~$20.92 on Amazon (about $0.23 a serving)
+    - Collagen with vitamin C and biotin, three caplets a day
+  tip: "Twenty-three cents a day, the cheapest way to take collagen on this page, and the only bottle that adds biotin."
+  note: 11,063 Amazon ratings at 4.6, sold by Neocell Products. Three caplets is a lighter dose than the 360-count bottle's six, which explains both the lower price and the three-month supply.
+  url: https://www.amazon.com/dp/B09HR9QW3H?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09HR9QW3H?tag=ibetterlife-20
+
+- name: Liquid Collagen, 16 fl oz
+  badge: Liquid
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-liquid-collagen-16-fl-oz.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 16 fl oz (16 servings, 1 tablespoon)
+    - ~$25.99 on Amazon (about $1.62 a serving)
+    - Grass-fed bovine collagen peptides with Lustriva in a liquid
+  tip: "A tablespoon a day, no mixing, and 16 servings to the bottle — the format for people who will not stir anything."
+  note: 864 Amazon ratings at 4.4, the thinnest base of the powders and liquids here, sold by Neocell Products. Liquid collagen usually carries less collagen per serving than a scoop of powder, so check the gram figure on the back.
+  url: https://www.amazon.com/dp/B0CMYFFH8K?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CMYFFH8K?tag=ibetterlife-20
+
+- name: Liquid Hyaluronic Acid with Vitamin C, 16 fl oz
+  badge: Not collagen
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-liquid-hyaluronic-acid-16-fl-oz.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 16 fl oz (about 16 servings, 1 tablespoon)
+    - ~$26.01 on Amazon (about $1.63 a serving)
+    - Hyaluronic acid with vitamin C, no collagen
+  tip: "The oldest product in the range after collagen itself, and the one to buy if you want hydration rather than protein."
+  note: 3,110 Amazon ratings at 4.6, sold by Neocell Products. Hyaluronic acid is a moisture-binding molecule, not a collagen builder; taking it alongside collagen is reasonable, substituting it is not.
+  url: https://www.amazon.com/dp/B002BDR2Z0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B002BDR2Z0?tag=ibetterlife-20
+
+- name: Joint Complex with Hyaluronic Acid, 120 Capsules
+  badge: Joints
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-joint-complex-hyaluronic-acid-120.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 120 capsules (30 servings, 4 capsules)
+    - ~$24.47 on Amazon (about $0.82 a serving)
+    - Collagen with hyaluronic acid aimed at joint comfort rather than skin
+  tip: "The one bottle here sold on joints rather than beauty, at 82 cents for four capsules."
+  note: 3,244 Amazon ratings at 4.5, sold by Neocell Products. Four capsules a day is a lot of swallowing for a collagen dose well below a scoop of powder, so this is for people who want the joint positioning rather than the cheapest gram.
+  url: https://www.amazon.com/dp/B000S824YE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000S824YE?tag=ibetterlife-20
+
+- name: Collagen Peptides Soft Chews, 60 Count
+  badge: Weakest rating
+  retailer: Amazon
+  image: /images/brands/neocell/neocell-collagen-soft-chews-60.jpg
+  stars: 4
+  rating: 4.0
+  meta:
+    - 60 chews (30 servings, 2 chews)
+    - ~$16.79 on Amazon (about $0.56 a serving)
+    - Collagen peptides in a chewable, for people who will not take a pill or a powder
+  tip: "The lowest-rated bottle in this article at 4.0, and the clearest example of what a format costs in collagen terms."
+  note: 2,698 Amazon ratings at 4.0, sold by Neocell Products. A chew carries a token amount of collagen, so the price per gram is the worst here by a wide margin — buy it only for someone who refuses every other format.
+  url: https://www.amazon.com/dp/B00BEX6Q4Q?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00BEX6Q4Q?tag=ibetterlife-20

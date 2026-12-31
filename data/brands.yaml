@@ -326,8 +326,8 @@
   monogram: PP
   accent: "#9f1239"
   origin: United States
-  focus: Bulk vitamins, buy-one-get-one offers
-  tagline: Bulk catalog brand with low unit prices, sold mainly direct.
+  focus: CoQ10, milk thistle, lutein, joint formulas, single nutrients
+  tagline: A thousand bottles, priced by the count.
   amazon: https://www.amazon.com/s?k=puritans+pride&i=hpc&tag=ibetterlife-20
 
 - name: Culturelle
@@ -359,3 +359,37 @@
   tagline: Costco's house label, priced under the brands it copies.
   amazon: https://www.amazon.com/s?k=kirkland+signature&i=hpc&tag=ibetterlife-20
 
+
+- name: MaryRuth's
+  slug: maryruths
+  monogram: MR
+  accent: "#e11d48"
+  origin: United States
+  focus: Liquid multivitamins, prenatal, kids gummies, sugar-free formulas
+  tagline: Liquid vitamins for every life stage.
+  amazon: https://www.amazon.com/s?k=maryruth+organics&i=hpc&tag=ibetterlife-20
+- name: Nutricost
+  slug: nutricost
+  monogram: NC
+  accent: "#1d4ed8"
+  origin: United States
+  focus: Creatine, NAC, alpha lipoic acid, single-ingredient capsules and powders
+  tagline: Utah's house brand of cheap single ingredients.
+  amazon: https://www.amazon.com/s?k=nutricost&i=hpc&tag=ibetterlife-20
+- name: Osteo Bi-Flex
+  slug: osteo-bi-flex
+  monogram: OB
+  accent: "#1e40af"
+  origin: United States
+  focus: Glucosamine and chondroitin, Joint Shield, one-tablet joint formulas
+  tagline: Glucosamine with a pharmacist's badge.
+  amazon: https://www.amazon.com/s?k=osteo+bi-flex&i=hpc&tag=ibetterlife-20
+- name: NeoCell
+  slug: neocell
+  monogram: NC
+  accent: "#0e7490"
+  origin: United States
+  focus: Collagen peptides, liquid collagen, hyaluronic acid, joint formulas
+  tagline: Collagen in every format, at every price.
+  amazon: https://www.amazon.com/s?k=neocell&i=hpc&tag=ibetterlife-20
+  iherb: https://www.iherb.com/c/neocell?rcode=RZK388

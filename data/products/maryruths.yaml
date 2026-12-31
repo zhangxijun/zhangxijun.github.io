@@ -1,0 +1,175 @@
+# MaryRuth's brand page product cards (English).
+# Rendered by {{< product-grid data="maryruths" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; every listing is sold by MaryRuth Organics, LLC
+# and fulfilled by Amazon. Order matches the page: liquids (1-3), prenatal (4),
+# adult gummies (5-6), kids and toddlers (7-10).
+
+- name: Liquid Morning Multivitamin, Raspberry, 32 oz
+  badge: The original
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-morning-multivitamin-raspberry-32-oz.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 32 fl oz (32 servings, 2 tablespoons)
+    - ~$31.96 on Amazon (about $1.00 a serving)
+    - Vitamins A, C, D3, E and the B complex for ages 1 and up, sugar free
+  tip: "The bottle the company was built on, and the reason a liquid multi exists at all — 32 servings, one dollar a day."
+  note: 39,542 Amazon ratings at 4.5, the largest base of the ten. Ages 4 to 13 take one tablespoon and 14 and up take two, so the family-size bottle runs 32 adult days or 64 child doses.
+  url: https://www.amazon.com/dp/B00MDRTV8A?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00MDRTV8A?tag=ibetterlife-20
+
+- name: Liquid Nighttime Multimineral, Coconut Dream, 32 oz
+  badge: Bedtime
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-nighttime-multimineral-32-oz.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 32 fl oz (about 31 servings, 2 tablespoons)
+    - ~$39.95 on Amazon (about $1.29 a serving)
+    - Magnesium citrate, calcium, zinc, selenium and vitamin D3, no melatonin
+  tip: "The other half of the brand's morning-and-night pitch, at 41 cents a serving more than the morning bottle."
+  note: 11,096 Amazon ratings at 4.3, the lowest score in the liquid range. No melatonin, which is deliberate — the minerals are meant to support sleep rather than force it.
+  url: https://www.amazon.com/dp/B00O9MT12S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00O9MT12S?tag=ibetterlife-20
+
+- name: Liquid Multivitamin + Hair Growth, Peach Mango, 15.22 oz
+  badge: Lustriva
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-liquid-multivitamin-hair-growth-15-22-oz.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 15.22 fl oz (about 15 servings, 2 tablespoons)
+    - ~$27.96 on Amazon (about $1.86 a serving)
+    - Lustriva plus 10,000 mcg biotin as magnesium biotinate, all eight B vitamins
+  tip: "The most expensive day on this page, and the bottle that made the brand famous on social video — 15 servings for $27.96."
+  note: 21,395 Amazon ratings at 4.5. Refrigerate after opening. The 30 oz bottle at $63.70 is the better per-serving buy if you finish it inside the label's window.
+  url: https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CWS5QP8F?tag=ibetterlife-20
+
+- name: Postnatal & Prenatal Liquid Multivitamin, 16 oz
+  badge: Prenatal
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-postnatal-prenatal-liquid-multivitamin-16-oz.jpg
+  stars: 4
+  rating: 4.2
+  meta:
+    - 16 fl oz (about 15 servings, 2 tablespoons)
+    - ~$21.10 on Amazon (about $1.41 a serving)
+    - 600 mcg folate as L-5-methylfolate with choline, selenium and vitamins A, C, D and E
+  tip: "Methylfolate rather than folic acid, choline for fetal development, and the weakest rating of the ten bottles."
+  note: 3,985 Amazon ratings at 4.2. Fifteen servings means a 16 oz bottle lasts about two weeks, so a pregnancy runs through roughly 26 of them.
+  url: https://www.amazon.com/dp/B0FJB9S3LH?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0FJB9S3LH?tag=ibetterlife-20
+
+- name: Organic Multivitamin Gummies for Women, 60 Count
+  badge: 30 servings
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-organic-multivitamin-gummies-women-60.jpg
+  stars: 5
+  rating: 4.8
+  meta:
+    - 60 gummies (30 servings, 2 gummies)
+    - ~$17.46 on Amazon (about $0.58 a serving)
+    - USDA Organic, pectin based, with methyl B12, methylfolate, iodine and selenium
+  tip: "The highest rating on this page at 4.8, and a reminder that 60 gummies is a one-month bottle, not two."
+  note: 2,492 Amazon ratings at 4.8. Methylated B12 and folate suit people who convert the synthetic forms poorly; the bottle is 30 servings rather than the 60 the count suggests.
+  url: https://www.amazon.com/dp/B0BGMDNJ4P?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BGMDNJ4P?tag=ibetterlife-20
+
+- name: Magnesium Calm Gummies, 60 Count
+  badge: Hibiscus
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-magnesium-calm-gummies-60.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 gummies (60 servings, 1 gummy)
+    - ~$22.50 on Amazon (about $0.38 a serving)
+    - 50 mg magnesium citrate per gummy, agar based, sugar free
+  tip: "Fifty milligrams is a light dose for 38 cents — this is a habit, not a therapeutic amount of magnesium."
+  note: 1,461 Amazon ratings at 4.5. Ages 14 and up, one gummy a day. The 400 mg magnesium bottles elsewhere on this site deliver eight times the mineral for a third of the price.
+  url: https://www.amazon.com/dp/B09ZZYZ2S4?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09ZZYZ2S4?tag=ibetterlife-20
+
+- name: Kids Multivitamin Gummies, Sugar Free, 60 Count
+  badge: Ages 4+
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-kids-multivitamin-gummies-sugar-free-60.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 gummies (60 servings, 1 gummy)
+    - ~$22.58 on Amazon (about $0.38 a serving)
+    - Vitamins A, C and D3 with the B complex, iodine and zinc, for ages 4 and up
+  tip: "Two months of one-gummy mornings for 38 cents a day, in three flavours from one bottle, and the closest this brand gets to commodity pricing."
+  note: 14,065 Amazon ratings at 4.6, the second-largest base here. Pectin instead of gelatin and no sugar, so this is the version to pick if the sugary kids gummies were the objection.
+  url: https://www.amazon.com/dp/B07WMX9N2D?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07WMX9N2D?tag=ibetterlife-20
+
+- name: Vitamin D3 + B12 Gummies, 60 Servings
+  badge: Bone and energy
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-vitamin-d3-b12-gummies-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 gummies (60 servings, 1 gummy)
+    - ~$24.95 on Amazon (about $0.42 a serving)
+    - Vitamin D3 from lichen plus methylcobalamin B12, for ages 4 and up
+  tip: "A vegan D3 from lichen with methyl B12, in one gummy, for children and adults who will not take a capsule."
+  note: 7,110 Amazon ratings at 4.7. Both vitamins are the forms that need no conversion, which is the reason to pay $0.42 here rather than $0.05 for a D3 softgel if the pill is the problem.
+  url: https://www.amazon.com/dp/B06XBTH63R?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B06XBTH63R?tag=ibetterlife-20
+
+- name: Vitamin C Gummies, Orange, 60 Count
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-vitamin-c-gummies-60.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 gummies (60 servings, 1 gummy)
+    - ~$19.95 on Amazon (about $0.33 a serving)
+    - Vitamin C from organic amla and acerola in a pectin gummy, ages 4 and up
+  tip: "A pectin gummy for ages 4 and up, and the one bottle in this range that is not sugar free — it is made with organic cane sugar."
+  note: 4,090 Amazon ratings at 4.7. The Clean Label Project Purity Award sits on this bottle, which means the finished product was tested for contaminants and checked against its own label.
+  url: https://www.amazon.com/dp/B07CNFJPCY?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07CNFJPCY?tag=ibetterlife-20
+
+- name: Organic Toddler Multivitamin Drops with Iron, 30 Servings
+  badge: Ages 1-3
+  retailer: Amazon
+  image: /images/brands/maryruths/maryruths-organic-toddler-multivitamin-drops-iron-30.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 30 servings (2 mL a day)
+    - ~$19.51 on Amazon (about $0.65 a serving)
+    - USDA Organic orange-vanilla drops with iron, zinc and vitamins A, C, D, E and B
+  tip: "The only bottle here built for ages 1 to 3, with iron in a liquid that a toddler will actually swallow."
+  note: 5,168 Amazon ratings at 4.6. Two millilitres a day via the dropper, so 30 servings is one month. Iron overdose is a real risk in this age group, which is why the label says not to exceed the dose.
+  url: https://www.amazon.com/dp/B0BHKVBC4R?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0BHKVBC4R?tag=ibetterlife-20

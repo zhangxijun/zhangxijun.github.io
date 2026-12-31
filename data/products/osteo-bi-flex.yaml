@@ -1,0 +1,175 @@
+# Osteo Bi-Flex brand page product cards (English).
+# Rendered by {{< product-grid data="osteo-bi-flex" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; all ten listings are sold by Amazon.com.
+# Order matches the page: Triple Strength (1-3), joint combinations (4-6),
+# One Per Day (7-8, 10), UC-II (9).
+
+- name: Triple Strength Joint Shield, 120 Coated Tablets
+  badge: Flagship
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-joint-shield-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 tablets (60 servings, 2 tablets)
+    - ~$26.97 on Amazon (about $0.45 a serving)
+    - 1,500 mg glucosamine plus chondroitin and Joint Shield 5-LOXIN Advanced
+  tip: "The bottle the whole category is priced against, at 45 cents a day for two tablets."
+  note: 17,543 Amazon ratings at 4.6, sold by Amazon. There is a second 120-count listing of the same bottle at $17.94 further down this page, so check the price before you buy this one.
+  url: https://www.amazon.com/dp/B00006FE3S?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00006FE3S?tag=ibetterlife-20
+
+- name: Triple Strength Joint Shield, 80 Coated Tablets
+  badge: Starter size
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-joint-shield-80.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 80 tablets (40 servings, 2 tablets)
+    - ~$17.98 on Amazon (about $0.45 a serving)
+    - Same formula as the 120 count, sized for a six-week trial
+  tip: "The 40-day bottle, and the one worth buying first if you have never taken glucosamine."
+  note: 17,543 Amazon ratings at 4.6 shared with the larger counts, sold by Amazon. The per-day cost is identical to the 120 count, so the small bottle costs nothing extra as a trial.
+  url: https://www.amazon.com/dp/B000059Z77?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000059Z77?tag=ibetterlife-20
+
+- name: Triple Strength Joint Shield, 120 Coated Tablets (second listing)
+  badge: Cheapest day
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-joint-shield-120-value.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 tablets (60 servings, 2 tablets)
+    - ~$17.94 on Amazon (about $0.30 a serving)
+    - The same 1,500 mg glucosamine formula under a separate listing
+  tip: "The same bottle as the flagship, $9 cheaper, on a listing Amazon keeps alongside it. Buy this one."
+  note: 15,618 Amazon ratings at 4.6, sold by Amazon, on a separate product page from the flagship 120 count. Two live listings for one formula is a pricing accident that works in the shopper's favour — if you find it.
+  url: https://www.amazon.com/dp/B0055UFNQG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0055UFNQG?tag=ibetterlife-20
+
+- name: Triple Strength + Turmeric, 120 Coated Tablets
+  badge: Curcumin added
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-turmeric-120.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 tablets (60 servings, 2 tablets)
+    - ~$25.71 on Amazon (about $0.43 a serving)
+    - 1,500 mg glucosamine with turmeric standardized to 95% curcuminoids
+  tip: "The glucosamine bottle with 95% curcuminoids folded in, for two cents less a day than the plain flagship."
+  note: 10,964 Amazon ratings at 4.6, sold by Amazon. The turmeric is standardized for curcuminoids, which is what you want to see — but there is no black pepper or lipid carrier in the formula, so absorption is the usual compromise.
+  url: https://www.amazon.com/dp/B0CXZKSVQQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CXZKSVQQ?tag=ibetterlife-20
+
+- name: Triple Strength + MSM, 80 Coated Tablets
+  badge: MSM
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-msm-80.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 80 tablets (40 servings, 2 tablets)
+    - ~$17.67 on Amazon (about $0.44 a serving)
+    - Glucosamine and chondroitin with MSM, no vitamin D
+  tip: "The sulphur version, for people who want MSM in the same tablet rather than a second bottle."
+  note: 2,323 Amazon ratings at 4.6, sold by Amazon. MSM is the ingredient in this category with the least evidence and the most anecdotes; if you are choosing one combination bottle, turmeric has better trial support.
+  url: https://www.amazon.com/dp/B00N8ALEEK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00N8ALEEK?tag=ibetterlife-20
+
+- name: Triple Strength + Magnesium, 80 Coated Tablets
+  badge: Night formula
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-triple-strength-magnesium-80.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 80 tablets (40 servings, 2 tablets)
+    - ~$24.63 on Amazon (about $0.62 a serving)
+    - Glucosamine, chondroitin and magnesium glycinate for muscle and sleep
+  tip: "The most expensive Triple Strength bottle at 62 cents a day, for the magnesium your joints do not actually use."
+  note: 2,093 Amazon ratings at 4.6, sold by Amazon. Magnesium is a reasonable addition for cramps and sleep, but it is not a joint ingredient, and it costs a third more per day than the plain bottle.
+  url: https://www.amazon.com/dp/B07Q12SPJQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07Q12SPJQ?tag=ibetterlife-20
+
+- name: One Per Day with Vitamin D, 60 Coated Tablets
+  badge: One tablet
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-one-per-day-vitamin-d-60.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 tablets (60 servings, 1 tablet)
+    - ~$19.57 on Amazon (about $0.33 a serving)
+    - 1,500 mg glucosamine with Joint Shield and 1,000 IU vitamin D3
+  tip: "One tablet instead of two for 33 cents, which is the format most people should start with."
+  note: 13,385 Amazon ratings at 4.5, sold by Amazon, and the second-largest review base here. One tablet a day is easier to keep up than two, and vitamin D is a sensible addition for anyone over 60.
+  url: https://www.amazon.com/dp/B0082D9QUW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0082D9QUW?tag=ibetterlife-20
+
+- name: One Per Day with Vitamin D, 130 Coated Tablets
+  badge: Four months
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-one-per-day-vitamin-d-130.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 130 tablets (130 servings, 1 tablet)
+    - ~$42.40 on Amazon (about $0.33 a serving)
+    - Same one-tablet formula in the largest bottle the brand sells
+  tip: "Four months of the one-tablet formula at the same 33 cents a day, without the repurchase."
+  note: 2,998 Amazon ratings at 4.6, sold by Amazon. The larger bottle does not discount the serving — 33 cents either way — so buy it for fewer deliveries rather than savings.
+  url: https://www.amazon.com/dp/B08VLFBZFW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08VLFBZFW?tag=ibetterlife-20
+
+- name: Ease Mini Tablet with UC-II Collagen, 70 Count
+  badge: No glucosamine
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-ease-mini-uc-ii-70.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 70 tablets (28 servings, 2 to 3 tablets)
+    - ~$25.76 on Amazon (about $0.92 a serving)
+    - Undenatured type II collagen (UC-II) plus boron and vitamin D
+  tip: "The smallest tablet here and the most expensive day at 92 cents, built on collagen rather than glucosamine."
+  note: 3,849 Amazon ratings at 4.6, sold by Amazon. UC-II is a 40 mg dose of undenatured collagen, which is a different mechanism from glucosamine and the one option here for people who react badly to shellfish-derived ingredients.
+  url: https://www.amazon.com/dp/B00SGMRYVW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00SGMRYVW?tag=ibetterlife-20
+
+- name: One Per Day CurQfen, 60 Coated Tablets
+  badge: Turmeric first
+  retailer: Amazon
+  image: /images/brands/osteo-bi-flex/osteobiflex-one-per-day-curqfen-60.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 60 tablets (30 servings, 2 tablets)
+    - ~$29.99 on Amazon (about $1.00 a serving)
+    - CurQfen, a curcumin and fenugreek complex, with no glucosamine
+  tip: "A dollar a day for a curcumin complex with no glucosamine in it — the brand's bet that some shoppers want the anti-inflammatory without the shellfish."
+  note: 902 Amazon ratings at 4.5, the thinnest base on this page, sold by Amazon. CurQfen is a branded curcumin-fenugreek complex with its own bioavailability studies; this is the bottle to consider only if you have already decided glucosamine does nothing for you.
+  url: https://www.amazon.com/dp/B09TCKXTX5?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B09TCKXTX5?tag=ibetterlife-20

@@ -1,0 +1,175 @@
+# Micro Ingredients brand page product cards (English).
+# Rendered by {{< product-grid data="micro-ingredients" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; seller is Bayland Health, the brand's own Amazon seller.
+# Order matches the page: vitamin D and minerals (1-2, 8), oil softgels (3-4), collagen and fish oil (5-6),
+# antioxidants and sports (7, 9-10).
+
+- name: Vitamin D3 + K2 MK-7, 5,000 IU, 300 Softgels
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-vitamin-d3-k2-5000-300-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 300 softgels (300 servings, 1 softgel)
+    - ~$29.95 on Amazon (about $0.10 a serving)
+    - 5,000 IU vitamin D3 with 100 mcg vitamin K2 as MK-7 in a coconut oil base
+  tip: "Ten cents a day for the D3 and K2 pair, delivered in a zip pouch rather than a bottle."
+  note: 31,372 Amazon ratings at 4.7, sold by Bayland Health. The D3 comes from lanolin and the K2 as MK-7 from fermentation, which is the form with the longest half-life in blood.
+  url: https://www.amazon.com/dp/B07RX4P4RL?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07RX4P4RL?tag=ibetterlife-20
+
+- name: Vitamin D3 + K2 MK-7, 10,000 IU, 300 Softgels
+  badge: Double dose
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-vitamin-d3-k2-10000-300-softgels.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 300 softgels (300 servings, 1 softgel)
+    - ~$34.95 on Amazon (about $0.12 a serving)
+    - 10,000 IU vitamin D3 with 100 mcg vitamin K2 as MK-7
+  tip: "The 10,000 IU version for a diagnosed deficiency, at two cents a day more than the standard bottle."
+  note: 19,794 Amazon ratings at 4.7, sold by Bayland Health. 10,000 IU is above the tolerable upper intake level for daily use without monitoring, so this bottle belongs with a blood test and a retest at three months.
+  url: https://www.amazon.com/dp/B07YMJLTR6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07YMJLTR6?tag=ibetterlife-20
+
+- name: Oil of Oregano with Black Seed Oil, 150 Softgels
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-oil-of-oregano-black-seed-150-softgels.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 150 softgels (75 servings, 2 softgels)
+    - ~$24.95 on Amazon (about $0.33 a serving)
+    - Oregano oil with black seed oil, delivered as softgels rather than a tincture
+  tip: "Oregano oil without the burn, at 33 cents for a two-softgel serving."
+  note: 29,715 Amazon ratings at 4.5, sold by Bayland Health. Oregano oil is a short-course product; the label does not set a maximum duration, and the brand's own copy suggests cycling rather than taking it daily year-round.
+  url: https://www.amazon.com/dp/B0DK7XKTM6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0DK7XKTM6?tag=ibetterlife-20
+
+- name: Pumpkin Seed Oil with Saw Palmetto, 3,000 mg, 300 Softgels
+  badge: Men's health
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-pumpkin-seed-oil-saw-palmetto-300-softgels.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 300 softgels (100 servings, 3 softgels)
+    - ~$34.95 on Amazon (about $0.35 a serving)
+    - 3,000 mg pumpkin seed oil blended with saw palmetto extract
+  tip: "A three-softgel serving of pumpkin seed oil and saw palmetto, at 35 cents a day."
+  note: 6,908 Amazon ratings at 4.5, sold by Bayland Health. Both ingredients are used for urinary symptoms in benign prostate enlargement; the evidence is modest and the combination is not a substitute for a prostate exam.
+  url: https://www.amazon.com/dp/B01BHF3KRG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01BHF3KRG?tag=ibetterlife-20
+
+- name: Triple Strength Omega-3 Fish Oil, 4,200 mg, 240 Softgels
+  badge: Omega-3
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-omega-3-4200mg-240-softgels.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 240 softgels (80 servings, 3 softgels)
+    - ~$34.99 on Amazon (about $0.44 a serving)
+    - 4,200 mg fish oil per serving with lemon flavour to limit fishy aftertaste
+  tip: "Three softgels carry 4,200 mg of fish oil, which lands near 44 cents for the full serving."
+  note: 11,483 Amazon ratings at 4.6, sold by Bayland Health. The front of the pack quotes total fish oil; check the EPA and DHA total in the supplement panel, because that is the number that matters and it is always smaller.
+  url: https://www.amazon.com/dp/B07L45XQBR?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07L45XQBR?tag=ibetterlife-20
+
+- name: Multi Collagen Peptides Powder, 2 lb
+  badge: Powder
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-multi-collagen-peptides-2lb.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 2 lb pouch (82 servings)
+    - ~$49.95 on Amazon (about $0.61 a serving)
+    - Collagen Types I, II, III, V and X from multiple animal sources
+  tip: "Five collagen types in one pouch, at 61 cents a serving and unflavoured."
+  note: 18,290 Amazon ratings at 4.6, sold by Bayland Health. A multi-type blend is broader than a plain bovine peptide but the per-type dose is smaller; the label does not break down grams by type.
+  url: https://www.amazon.com/dp/B01BHF3OMW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01BHF3OMW?tag=ibetterlife-20
+
+- name: Astaxanthin, 12 mg, 120 Softgels
+  badge: Antioxidant
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-astaxanthin-12mg-120-softgels.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 softgels (120 servings, 1 softgel)
+    - ~$34.95 on Amazon (about $0.29 a serving)
+    - 12 mg astaxanthin suspended in MCT oil
+  tip: "A 12 mg astaxanthin softgel in an oil base, at 29 cents a day."
+  note: 7,091 Amazon ratings at 4.6, sold by Bayland Health. Astaxanthin is fat soluble, so the MCT carrier is not decoration; 12 mg is at the top of the range used in skin and eye trials.
+  url: https://www.amazon.com/dp/B08MWZQ4S6?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B08MWZQ4S6?tag=ibetterlife-20
+
+- name: Pure Magnesium Complex, 240 Capsules
+  badge: Filler free
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-magnesium-complex-240-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 240 capsules (60 servings, 4 capsules)
+    - ~$26.95 on Amazon (about $0.45 a serving)
+    - Several magnesium forms combined, no fillers, vegetarian capsules
+  tip: "Four capsules for a full serving, at 45 cents a day and the highest rating in this article."
+  note: 1,612 Amazon ratings at 4.7, sold by Bayland Health. A complex means several salts at unknown proportions; shoppers who want a single well-absorbed form should compare the label against a plain glycinate bottle.
+  url: https://www.amazon.com/dp/B0FWJ7TP6X?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0FWJ7TP6X?tag=ibetterlife-20
+
+- name: Electrolytes Powder, Lemon Raspberry, 2 lb
+  badge: Sugar free
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-electrolytes-powder-2lb.jpg
+  stars: 4
+  rating: 4.2
+  meta:
+    - 2 lb tub (139 servings)
+    - ~$34.95 on Amazon (about $0.25 a serving)
+    - Sugar-free electrolyte powder with sodium, potassium and magnesium
+  tip: "A 25-cent electrolyte scoop, and the lowest rating on this page at 4.2."
+  note: 2,227 Amazon ratings at 4.2, sold by Bayland Health. Sugar-free means sweetened with something else; reviews mention the sweetness and the lemon raspberry flavour more than the formula.
+  url: https://www.amazon.com/dp/B0CG7TB55T?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0CG7TB55T?tag=ibetterlife-20
+
+- name: Nattokinase, 10,000 FU, 240 Capsules
+  badge: Enzyme
+  retailer: Amazon
+  image: /images/brands/micro-ingredients/micro-ingredients-nattokinase-10000fu-240-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 240 capsules (80 servings, 3 capsules)
+    - ~$29.99 on Amazon (about $0.37 a serving)
+    - 10,000 FU nattokinase per serving with a botanical blend, vegetarian capsules
+  tip: "Four times the usual nattokinase dose in one serving, at 37 cents and three capsules."
+  note: 980 Amazon ratings at 4.5, sold by Bayland Health. This is the bottle we reviewed on its own; the 10,000 FU serving is five times a standard 2,000 FU capsule, and the blend around it is dosed at proprietary amounts.
+  url: https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0G2N6TFRD?tag=ibetterlife-20

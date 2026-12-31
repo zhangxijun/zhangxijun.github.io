@@ -1,0 +1,174 @@
+# Himalaya brand page product cards (English).
+# Rendered by {{< product-grid data="himalaya" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; every listing is sold by Himalaya Wellness, the brand's own seller.
+# Order matches the page: liver and metabolic (1-4), stress and brain (5-8), joint (9), urinary (10).
+
+- name: USDA Organic Ashwagandha Root, 670 mg, 120 Caplets
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-organic-ashwagandha-120-caplets.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 caplets (120 servings, 1 caplet)
+    - ~$41.49 on Amazon (about $0.35 a serving)
+    - Certified organic ashwagandha root, no extract standardisation
+  tip: "The whole root rather than an extract, at 35 cents a day and the largest review base in the range."
+  note: 13,020 Amazon ratings at 4.6, sold by Himalaya Wellness. A full-spectrum root powder is gentler than a concentrated withanolide extract and, on the label at least, closer to how the herb is used traditionally.
+  url: https://www.amazon.com/dp/B001G7QWLM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001G7QWLM?tag=ibetterlife-20
+
+- name: LiverCare, 375 mg, 180 Capsules
+  badge: Flagship
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-livercare-180-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 180 capsules (90 servings, 2 capsules)
+    - ~$49.99 on Amazon (about $0.56 a serving)
+    - The Liv.52 formula sold in the US under the LiverCare name
+  tip: "The company's flagship, sold worldwide as Liv.52 since 1955, at 56 cents a day."
+  note: 6,340 Amazon ratings at 4.6, sold by Himalaya Wellness. The same formula is sold as a herbal medicine in India and as a dietary supplement in the US, which is why the label here cannot make the claims the Indian version does.
+  url: https://www.amazon.com/dp/B000H87TIG?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000H87TIG?tag=ibetterlife-20
+
+- name: USDA Organic Gymnema Sylvestre, 700 mg, 60 Caplets
+  badge: Blood sugar
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-organic-gymnema-60-caplets.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 60 caplets (30 servings, 2 caplets)
+    - ~$23.49 on Amazon (about $0.78 a serving)
+    - Organic gymnema leaf, the herb that blunts the taste of sweetness
+  tip: "A dollar-level herb for blood sugar support, and the most expensive day in this article."
+  note: 7,075 Amazon ratings at 4.4, sold by Himalaya Wellness. Gymnema is the ayurvedic herb that temporarily reduces the ability to taste sweet; anyone on diabetes medication should not add it without telling their doctor.
+  url: https://www.amazon.com/dp/B000Z91LTK?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000Z91LTK?tag=ibetterlife-20
+
+- name: USDA Organic Bitter Melon, 660 mg, 120 Caplets
+  badge: Two pack
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-organic-bitter-melon-120-caplets.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 2 x 60 caplets (60 servings, 2 caplets)
+    - ~$32.99 on Amazon (about $0.55 a serving)
+    - Organic bitter melon fruit, sold as a two-bottle pack
+  tip: "Two bottles in one listing, 55 cents a day, and a fruit that behaves like a mild glucose-lowering agent."
+  note: 6,743 Amazon ratings at 4.4, sold by Himalaya Wellness. Bitter melon is a food in most of Asia and a supplement here; the two-bottle format is the reason the headline price looks high.
+  url: https://www.amazon.com/dp/B001F0R04I?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001F0R04I?tag=ibetterlife-20
+
+- name: StressCare, 120 Capsules
+  badge: Stress
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-stresscare-120-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$29.99 on Amazon (about $0.50 a serving)
+    - An adaptogen blend built around ashwagandha, with brahmi and other herbs
+  tip: "A multi-herb stress formula at 50 cents a day, cheaper than most single-herb adaptogens."
+  note: 1,074 Amazon ratings at 4.6, sold by Himalaya Wellness. A blend means each herb arrives at a fraction of the dose it would get alone, and the label does not break the amounts out.
+  url: https://www.amazon.com/dp/B0012MD3KO?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0012MD3KO?tag=ibetterlife-20
+
+- name: MindCare, 1,170 mg, 120 Capsules
+  badge: Nootropic
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-mindcare-120-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$44.49 on Amazon (about $0.74 a serving)
+    - Bacopa, gotu kola and other herbs aimed at memory and focus
+  tip: "The most expensive capsule product here at 74 cents a day, built on bacopa."
+  note: 779 Amazon ratings at 4.5, sold by Himalaya Wellness. Bacopa has the best evidence of the ingredients here, and the trials that support it used 300 mg of extract daily for twelve weeks, which is a slow clock rather than a same-day effect.
+  url: https://www.amazon.com/dp/B000B4KLLI?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000B4KLLI?tag=ibetterlife-20
+
+- name: USDA Organic Bacopa Monnieri, 750 mg, 120 Caplets
+  badge: Memory
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-organic-bacopa-120-caplets.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 2 x 60 caplets (120 servings, 1 caplet)
+    - ~$47.49 on Amazon (about $0.40 a serving)
+    - Organic bacopa leaf, whole herb rather than a standardised extract
+  tip: "The single-herb version of MindCare's main ingredient, at 40 cents a serving."
+  note: 5,641 Amazon ratings at 4.5, sold by Himalaya Wellness. If bacopa is what you want, this is the cheaper and more transparent way to take it than the blended nootropic bottle.
+  url: https://www.amazon.com/dp/B001F0R034?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B001F0R034?tag=ibetterlife-20
+
+- name: GlucoCare, 90 Capsules
+  badge: Glucose support
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-glucocare-90-capsules.jpg
+  stars: 4
+  rating: 4.4
+  meta:
+    - 90 capsules (45 servings, 2 capsules)
+    - ~$27.99 on Amazon (about $0.62 a serving)
+    - Bitter melon, gymnema, triphala and turmeric in one formula
+  tip: "Four of the herbs sold separately elsewhere in this range, blended into one 62-cent serving."
+  note: 1,411 Amazon ratings at 4.4, sold by Himalaya Wellness. The blend repeats ingredients from the single-herb bottles at smaller doses; it is convenient and it is not a way to reach a studied dose of any one of them.
+  url: https://www.amazon.com/dp/B000POWQRQ?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000POWQRQ?tag=ibetterlife-20
+
+- name: Turmeric 95 Curcumin, 600 mg, 60 Capsules
+  badge: Joint
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-turmeric-95-curcumin-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$24.98 on Amazon (about $0.83 a serving)
+    - 95 percent curcuminoids, without black pepper extract
+  tip: "The highest rating in this article, at 83 cents a day for pure curcuminoids."
+  note: 1,071 Amazon ratings at 4.7, sold by Himalaya Wellness. Curcumin is poorly absorbed on its own and this bottle does not include piperine or a phospholipid carrier, so it is the one place where the brand's simpler formulas cost the shopper.
+  url: https://www.amazon.com/dp/B005P0U2DA?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B005P0U2DA?tag=ibetterlife-20
+
+- name: UriCare, 240 Capsules
+  badge: Urinary
+  retailer: Amazon
+  image: /images/brands/himalaya/himalaya-uricare-240-capsules.jpg
+  stars: 5
+  rating: 4.5
+  meta:
+    - 240 capsules (120 servings, 2 capsules)
+    - ~$40.49 on Amazon (about $0.34 a serving)
+    - A urinary and kidney-support blend, caffeine free
+  tip: "Two hundred and forty capsules for 34 cents a day, the cheapest per serving here."
+  note: 807 Amazon ratings at 4.5, sold by Himalaya Wellness. Urinary symptoms need a diagnosis before a herb; this is a support formula, not a treatment for infection or stones.
+  url: https://www.amazon.com/dp/B000H87TMM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B000H87TMM?tag=ibetterlife-20

@@ -393,3 +393,36 @@
   tagline: Collagen in every format, at every price.
   amazon: https://www.amazon.com/s?k=neocell&i=hpc&tag=ibetterlife-20
   iherb: https://www.iherb.com/c/neocell?rcode=RZK388
+- name: Ritual
+  slug: ritual
+  monogram: RT
+  accent: "#f59e0b"
+  origin: United States
+  focus: Multivitamins by life stage, prenatal, choline, vegan omega-3
+  tagline: Traceable vitamins at a subscription price.
+  amazon: https://www.amazon.com/s?k=ritual+vitamins&i=hpc&tag=ibetterlife-20
+- name: Micro Ingredients
+  slug: micro-ingredients
+  monogram: MI
+  accent: "#ea580c"
+  origin: United States
+  focus: Raw ingredient powders, vitamin D3 and K2, oil softgels, collagen, fish oil
+  tagline: Raw ingredients, sold by the pound.
+  amazon: https://www.amazon.com/s?k=micro+ingredients&i=hpc&tag=ibetterlife-20
+- name: Himalaya
+  slug: himalaya
+  monogram: HM
+  accent: "#0f766e"
+  origin: India
+  focus: Ayurvedic formulas, liver support, ashwagandha, bacopa, organic single herbs
+  tagline: Ayurveda, industrialised since 1930.
+  amazon: https://www.amazon.com/s?k=himalaya+herbal+healthcare&i=hpc&tag=ibetterlife-20
+- name: Gaia Herbs
+  slug: gaia-herbs
+  monogram: GH
+  accent: "#166534"
+  origin: United States
+  focus: Fresh-plant herbal extracts, ashwagandha, adrenal and sleep formulas, turmeric
+  tagline: Herbs grown on its own North Carolina farm.
+  amazon: https://www.amazon.com/s?k=gaia+herbs&i=hpc&tag=ibetterlife-20
+  iherb: https://www.iherb.com/c/gaia-herbs?rcode=RZK388

@@ -1,0 +1,174 @@
+# Gaia Herbs brand page product cards (English).
+# Rendered by {{< product-grid data="gaia-herbs" item="N" >}}
+# Prices and ratings read on Amazon US on 2026-12-27; ratings are shared across bottle sizes of the same formula.
+# Order matches the page: stress and sleep (1-4), women's hormones (5), joint and immune (6-8), liver and thyroid (9-10).
+
+- name: Ashwagandha Root, 350 mg, 60 Vegan Capsules
+  badge: Best seller
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-ashwagandha-root-60-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$25.19 on Amazon (about $0.84 a serving)
+    - Liquid extract of ashwagandha root, not a milled powder
+  tip: "The bottle that made the brand's name, at 84 cents a day and in a liquid-filled capsule rather than a dry powder."
+  note: 7,065 Amazon ratings at 4.6, sold by Gaia Herbs. The 120-count bottle costs $42.29, which brings the serving down to 70 cents; buying the small bottle is the more expensive way to take the same root.
+  url: https://www.amazon.com/dp/B003HD9H0G?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003HD9H0G?tag=ibetterlife-20
+
+- name: Adrenal Health Daily Support, 120 Vegan Capsules
+  badge: Adrenal blend
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-adrenal-health-daily-support-120-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$52.64 on Amazon (about $0.88 a serving)
+    - Ashwagandha, holy basil, rhodiola and schisandra in one formula
+  tip: "Four adaptogens in one capsule at 88 cents a day, and the brand's best-selling blend."
+  note: 5,197 Amazon ratings at 4.6, sold by Gaia Herbs. Adrenal fatigue is not a recognised diagnosis; the herbs are adaptogens that may soften a stress response, and the blend does not publish per-herb amounts.
+  url: https://www.amazon.com/dp/B0036THML2?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0036THML2?tag=ibetterlife-20
+
+- name: Adrenal Health Nightly Restore, 120 Vegan Capsules
+  badge: Evening
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-adrenal-health-nightly-restore-120-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$52.64 on Amazon (about $0.88 a serving)
+    - The evening version of the adrenal blend, with no melatonin
+  tip: "The night half of the adrenal pair, at the same 88 cents and without melatonin."
+  note: 1,957 Amazon ratings at 4.6, sold by Gaia Herbs. Buying both bottles costs $105 for two months; most shoppers should start with the daytime one and add this only if sleep is the specific complaint.
+  url: https://www.amazon.com/dp/B01DA54H9G?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B01DA54H9G?tag=ibetterlife-20
+
+- name: SleepThru, 120 Vegan Capsules
+  badge: Sleep
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-sleepthru-120-capsules.jpg
+  stars: 4
+  rating: 4.3
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$54.89 on Amazon (about $0.91 a serving)
+    - Passionflower, jujube and ashwagandha, no melatonin
+  tip: "A melatonin-free sleep formula at 91 cents a night, and the lowest-rated bottle here."
+  note: 918 Amazon ratings at 4.3, sold by Gaia Herbs. Nothing here sedates in the way melatonin or a sedative antihistamine does, so the effect is mild and the reviews reflect that.
+  url: https://www.amazon.com/dp/B07YLKCL58?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B07YLKCL58?tag=ibetterlife-20
+
+- name: Vitex Berry, 1,000 mg, 60 Vegan Capsules
+  badge: Cycle support
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-vitex-berry-60-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$19.79 on Amazon (about $0.66 a serving)
+    - Chaste tree berry, the herb used for cycle-related symptoms
+  tip: "The cheapest serving in this article at 66 cents, for the herb most used against PMS."
+  note: 4,576 Amazon ratings at 4.6, sold by Gaia Herbs. Vitex affects prolactin and is not appropriate during pregnancy or alongside hormonal contraception without a doctor's view.
+  url: https://www.amazon.com/dp/B003VT3YP0?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B003VT3YP0?tag=ibetterlife-20
+
+- name: Turmeric Supreme Extra Strength, 60 Vegan Capsules
+  badge: Joint
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-turmeric-supreme-extra-strength-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$29.69 on Amazon (about $0.99 a serving)
+    - Curcumin with black pepper extract for absorption
+  tip: "The one curcumin bottle here that solves absorption, at 99 cents a day."
+  note: 3,930 Amazon ratings at 4.7, sold by Gaia Herbs. Black pepper extract raises curcumin absorption sharply, which is what separates this from a plain turmeric capsule at half the price.
+  url: https://www.amazon.com/dp/B0036THLWM?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0036THLWM?tag=ibetterlife-20
+
+- name: Oil of Oregano, 230 mg, 60 Vegan Capsules
+  badge: Immune
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-oil-of-oregano-60-capsules.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 60 capsules (60 servings, 1 capsule)
+    - ~$27.89 on Amazon (about $0.46 a serving)
+    - Oregano oil in a capsule, one a day
+  tip: "One capsule a day at 46 cents, the second-cheapest serving here."
+  note: 7,148 Amazon ratings at 4.7, sold by Gaia Herbs. Oregano oil is a short-course product for the first days of a cold, not a daily habit, and the 120-count bottle at $49.49 only makes sense for a household that uses it often.
+  url: https://www.amazon.com/dp/B0036THMYE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0036THMYE?tag=ibetterlife-20
+
+- name: Black Elderberry Syrup, 5.4 fl oz
+  badge: Syrup
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-black-elderberry-syrup-5-4-oz.jpg
+  stars: 5
+  rating: 4.7
+  meta:
+    - 5.4 fl oz (about 32 adult servings)
+    - ~$33.74 on Amazon (about $1.05 a serving)
+    - Elderberry syrup with honey, dosed by the teaspoon
+  tip: "A spoon rather than a capsule, at about a dollar a dose and sweetened with honey."
+  note: 3,344 Amazon ratings at 4.7, sold by Gaia Herbs. The label allows a child dose as well, which is why the serving count ranges from 32 to 128 depending on who is taking it; the syrup contains honey and is not for infants under one.
+  url: https://www.amazon.com/dp/B0036THLPE?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0036THLPE?tag=ibetterlife-20
+
+- name: Liver Cleanse, 60 Vegan Capsules
+  badge: Liver
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-liver-cleanse-60-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 60 capsules (30 servings, 2 capsules)
+    - ~$31.49 on Amazon (about $1.05 a serving)
+    - Dandelion, milk thistle and schisandra in a short-course formula
+  tip: "A thirty-day formula rather than a daily habit, at $1.05 a serving."
+  note: 1,881 Amazon ratings at 4.6, sold by Gaia Herbs. Cleanses are marketing language; the herbs are bitter digestives and bile stimulants, and anyone with gallstones or liver disease should not start one without medical advice.
+  url: https://www.amazon.com/dp/B00BSU2HFW?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B00BSU2HFW?tag=ibetterlife-20
+
+- name: Thyroid Support, 120 Vegan Capsules
+  badge: Thyroid
+  retailer: Amazon
+  image: /images/brands/gaia-herbs/gaia-herbs-thyroid-support-120-capsules.jpg
+  stars: 5
+  rating: 4.6
+  meta:
+    - 120 capsules (60 servings, 2 capsules)
+    - ~$49.49 on Amazon (about $0.82 a serving)
+    - Iodine and ashwagandha with supporting herbs, no thyroid hormone
+  tip: "Herbs and iodine for a gland that usually needs a blood test first, at 82 cents a day."
+  note: 1,310 Amazon ratings at 4.6, sold by Gaia Herbs. The bottle contains iodine, which is the wrong move for some thyroid conditions and the right one for others, so this is the clearest case on the page for testing before buying.
+  url: https://www.amazon.com/dp/B0036THNO8?tag=ibetterlife-20
+  links:
+    - store: Amazon
+      url: https://www.amazon.com/dp/B0036THNO8?tag=ibetterlife-20

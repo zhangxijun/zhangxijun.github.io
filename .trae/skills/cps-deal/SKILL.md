@@ -17,6 +17,13 @@ products. For 8-10 product comparisons use the `cps-article` skill instead.
   in `content/blog/` and are never touched by this workflow.
 - The `/deals/` listing renders each post as a 55haitao-style row card, driven by the post's own
   front matter (`badge`, `summary`, `retailer`, `updated`, `thumb`, optional `code`).
+- Two date fields keep a deal honest: `expires` (ISO date, e.g. `2026-12-25`) and `price_checked`
+  (a human string, e.g. `Dec 20, 2026`). `expires` drives everything automatic — the row card swaps
+  to a grey "Deal ended" badge, the post shows an amber notice above the body, and the page is
+  served with `<meta name="robots" content="noindex,follow">` (see
+  `layouts/_partials/functions/deal-expired.html` and
+  `layouts/_partials/hooks/head-start/deal-expired.html`). `ends` stays what it always was: the
+  live countdown string for a deal that is still running.
 - Author key `me`. Amazon tag `ibetterlife-20`. iHerb referral code `RZK388`.
 - Components:
   - `layouts/deals/list.html` — the `/deals/` listing
@@ -67,6 +74,38 @@ $p.Param[0]=New-Object System.Drawing.Imaging.EncoderParameter ([System.Drawing.
 $b.Save($out,$e,$p); $b.Dispose()
 ```
 
+## Daily discovery: find what is on sale today
+
+Supplements first, other loud bestsellers second (electronics, kitchen, home), because a deals
+list made only of pill bottles stops reading like a person curating it.
+
+1. Run the collector (it reads public RSS only — never scrape Amazon, their terms forbid it):
+
+   ```powershell
+   powershell -ExecutionPolicy Bypass -File .trae/skills/cps-deal/assets/find-deals.ps1 -Max 40
+   ```
+
+   It pulls the Slickdeals and DealNews front pages, tags each item `Supplement` or `Everyday`
+   against a keyword whitelist, drops anything already reported in the last 14 days (memory lives
+   in `doc/deal-candidates/seen.json`), and writes `doc/deal-candidates/deals-<date>.csv`. `doc/`
+   is git-ignored, so nothing leaks into the repo.
+
+2. Check iHerb by hand, there is no usable feed: `https://www.iherb.com/deals`,
+   `https://www.iherb.com/info/sales`, plus the banner on each brand page.
+
+3. Open a candidate on camelcamelcamel (the CSV has a ready link) and only trust it when the price
+   is at or near its 90-day low and the seller is the store itself, not a marketplace reseller.
+
+4. Pick 1-2 items for today, then follow the workflow below. Two fresh posts a day beats one
+   twelve-item dump: a dump cannot be checked, and every wrong price is a compliance problem.
+
+**Real-deal test, in order:** 90-day-low price · sold by the store · unit price sane · in stock
+and shipping normally · a published end date. Fail two of five and it is not a deal post.
+
+**Never do this:** copy a price from a feed into a page without opening the listing, invent a
+countdown, write "lowest price ever" without a price-history source, or leave an old deal up
+without an `expires` date.
+
 ## Propose the six picks before writing
 
 When the user names a promotion, do not write the post yet. Research the sale and reply with the
@@ -100,8 +139,9 @@ It creates, in one go:
   so the page builds without broken images while you gather the real ones
 
 Flags: `-Key` (data file name, defaults to the slug), `-Products` (3-6, default 6), `-Summary`,
-`-Headline` (card art text, defaults to the badge in caps), `-Accent` / `-Bg`, `-Tags`, `-StoreUrl`
-(required for retailers other than iHerb/Amazon), `-NoImage`, `-Force`.
+`-Expires` (ISO end date, e.g. `2026-11-30`), `-Headline` (card art text, defaults to the badge in
+caps), `-Accent` / `-Bg`, `-Tags`, `-StoreUrl` (required for retailers other than iHerb/Amazon),
+`-NoImage`, `-Force`.
 
 The scaffold is a starting point only: replace every TODO with real prices, product images and
 links, then follow sections 2, 4 and 6. Keep `new-deal.ps1` ASCII-only — PowerShell 5.1 reads
@@ -192,6 +232,9 @@ retailer: iHerb
 updated: Nov 14
 thumb: card.jpg
 code: NOV26HB
+expires: 2026-11-30        # date the offer ends; after this the page auto-marks itself expired
+price_checked: Nov 14, 2026 # when you last opened the listing and read the prices
+ends: 2026-11-30T23:59:59Z  # keep this countdown string in sync with expires
 ---
 ```
 
@@ -214,8 +257,10 @@ Rules:
 - Open with one line that sets the scope: these are the picks worth grabbing from this sale, not
   the whole catalog. It tells the reader you edited, and it is the difference between a blog post
   and a coupon dump.
-- Stamp the date next to the prices ("prices checked Nov 21"). A deal post without a date reads as
+- Stamp the date next to the prices via `price_checked`. A deal post without a date reads as
   evergreen, and the prices will be wrong within a week.
+- Always set `expires`. Without it the page never flips to "Deal ended", never gets `noindex`, and
+  readers keep landing on a price that expired a month ago.
 - Use the store's own compare-at price for the struck-through figure. Never calculate an "original
   price" yourself, and never claim "lowest ever" without a price-history source.
 - Keep "up to X%" for the store-wide line only. On a single product, print the discount you

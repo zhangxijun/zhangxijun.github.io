@@ -9,7 +9,7 @@
 # Usage:
 #   powershell -ExecutionPolicy Bypass -File .trae/skills/cps-deal/assets/new-deal.ps1 `
 #     -Slug "iherb-brands-30-off" -Retailer "iHerb" -Badge "Up to 30% off" `
-#     -Title "iHerb Brands Is Up to 30% Off Right Now" -Code "NOV26HB"
+#     -Title "iHerb Brands Is Up to 30% Off Right Now" -Code "NOV26HB" -Expires "2026-11-30"
 #
 # ASCII-only on purpose: PowerShell 5.1 reads scripts as ANSI, so any non-ASCII
 # character in comments or strings breaks parsing.
@@ -28,6 +28,9 @@ param(
     [string]$Bg = "#FFF7ED",
     [string[]]$Tags = @("Omega-3", "Collagen", "Probiotics", "Vitamin C"),
     [string]$SidebarProducts = "coq10",
+    # ISO end date of the offer, e.g. 2026-12-25. Leave empty when the retailer publishes none:
+    # the page then simply never flips to the "deal ended" state.
+    [string]$Expires = "",
     [switch]$NoImage,
     [switch]$Force
 )
@@ -140,6 +143,10 @@ retailer: __RETAILER__
 updated: __UPDATED__
 thumb: card.jpg
 __CODE_LINE__
+# expires flips the page to "Deal ended" + noindex once the date passes; price_checked is the
+# date you last opened the listing, and readers see it under the title.
+expires: __EXPIRES__
+price_checked: __UPDATED__
 ---
 
 '@
@@ -151,7 +158,8 @@ $frontMatter = $frontMatter.Replace("__TITLE__", (ConvertTo-YamlString $Title)).
     Replace("__BADGE__", (ConvertTo-YamlString $Badge)).
     Replace("__RETAILER__", (ConvertTo-YamlString $Retailer)).
     Replace("__UPDATED__", (ConvertTo-YamlString $todayShort)).
-    Replace("__CODE_LINE__", $codeLine)
+    Replace("__CODE_LINE__", $codeLine).
+    Replace("__EXPIRES__", $Expires)
 
 $body = @'
 <!-- TODO: 2-3 chatty lines, Xiaohongshu tone, 3-6 emoji: what is on sale, which brands are included, and the code in bold. -->

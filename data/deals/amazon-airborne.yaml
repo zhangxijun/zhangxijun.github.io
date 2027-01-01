@@ -1,0 +1,11 @@
+# One store promotion per post — rendered by {{< deal-feed data="amazon-airborne" >}}
+# Only claim a discount, code or end date that the retailer itself displays.
+- badge: 20% off
+  title: Airborne Vitamin C Gummies, 126 Count
+  desc: Two 63-count bottles of the assorted fruit gummies, $22.39 against Amazon's $27.99 typical price. The listing carries a "Deal selling fast" flag, so the price can move any day.
+  retailer: Amazon
+  updated: Jan 1
+  price: $22.39
+  was: $27.99
+  image: /deals/amazon-airborne-vitamin-c-deal/product.jpg
+  url: 'https://www.amazon.com/dp/B08G9JLJ1Y?tag=ibetterlife-20'

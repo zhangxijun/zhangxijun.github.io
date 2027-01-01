@@ -36,6 +36,14 @@
   translation: セール
 - id: updated_on
   translation: '{{ . }}更新'
+- id: deal_expired
+  translation: このセールは終了しました
+- id: deal_expired_note
+  translation: このセールは{{ . }}に終了しました。掲載価格は現在の価格ではありません。最新の特価はセール一覧から探せます。
+- id: deal_price_checked
+  translation: 価格確認 {{ . }}
+- id: deal_back_to_list
+  translation: セール一覧へ戻る
 - id: home
   translation: ホーム
 - id: close

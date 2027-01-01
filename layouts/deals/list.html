@@ -19,11 +19,14 @@
         {{- $thumb := "" -}}
         {{- with $p.Params.thumb }}{{ with $p.Resources.GetMatch . }}{{ $thumb = .RelPermalink }}{{ end }}{{ end -}}
         {{- if not $thumb }}{{ with partial "functions/get_featured_image.html" $p }}{{ $thumb = .RelPermalink }}{{ end }}{{ end -}}
+        {{- /* 过期了就换成灰色「优惠已结束」徽章，卡片整体降饱和度，避免读者点进失效页面 */ -}}
+        {{- $expired := partial "functions/deal-expired.html" $p -}}
         {{ partial "deal_card.html" (dict
           "url" $p.RelPermalink
           "title" $p.LinkTitle
           "image" $thumb
           "badge" ($p.Params.badge | default (i18n "deal_badge"))
+          "expired" $expired
           "desc" ($p.Params.summary | default $p.Summary)
           "code" $p.Params.code
           "ends" $p.Params.ends

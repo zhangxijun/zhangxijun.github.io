@@ -1,5 +1,7 @@
 {{ define "main" }}
 {{- /* 促销文章正文页：左侧目录 + 正文 + 右侧边栏，外观与博客文章页保持一致 */ -}}
+{{- /* 促销有有效期：expires 早于今天就标记为过期，页面顶部挂提示条，同时让 head 钩子输出 noindex */ -}}
+{{- $expired := partial "functions/deal-expired.html" . -}}
 <div class="mx-auto flex max-w-screen-2xl">
   {{ partial "components/toc.html" . }}
   <article class="w-full break-words flex min-h-[calc(100vh-var(--navbar-height))] min-w-0 justify-center pb-8 pr-[calc(env(safe-area-inset-right)-1.5rem)]">
@@ -27,7 +29,20 @@
         <span class="mx-1">{{ .ReadingTime }} {{ i18n "minute_read" }}</span>
         {{ end }}
         {{ partial "components/view_count.html" . }}
+        {{- with .Params.price_checked }}
+        <span class="mx-1">·</span>
+        <span class="mx-1">{{ i18n "deal_price_checked" . }}</span>
+        {{- end }}
       </div>
+
+      {{- if $expired }}
+      {{- /* 过期提示条：告诉读者价格不再有效，并把人送回促销列表，避免为失效页面做无谓的跳转 */ -}}
+      <div class="dl-notice">
+        <p class="dl-notice-tag">{{ i18n "deal_expired" }}</p>
+        <p class="dl-notice-text">{{ i18n "deal_expired_note" (.Params.expires | time.AsTime | time.Format (site.Params.hugoblox.locale.date_format | default ":date_long")) }}</p>
+        <a class="dl-notice-link" href="{{ "/deals/" | relLangURL }}">{{ i18n "deal_back_to_list" }} &rarr;</a>
+      </div>
+      {{- end }}
 
       <div class="prose prose-slate lg:prose-xl dark:prose-invert" data-pagefind-body>
         {{ .Content }}
@@ -49,5 +64,16 @@
   .dl-back{margin:0;font-size:13px}
   .dl-back a{color:#059669;text-decoration:none;font-weight:600}
   .dl-back a:hover{color:#047857}
+
+  /* 过期提示条：浅色是浅黄底，深色模式换成低亮度棕底，保证两种主题下文字都看得清 */
+  .dl-notice{margin:0 0 1.5rem;padding:14px 16px;border:1px solid #fde68a;border-left:4px solid #f59e0b;border-radius:10px;background:#fffbeb}
+  .dl-notice-tag{margin:0 0 4px;font-size:14px;font-weight:800;color:#b45309}
+  .dl-notice-text{margin:0;font-size:14px;line-height:1.65;color:#78350f}
+  .dl-notice-link{display:inline-block;margin-top:8px;font-size:14px;font-weight:700;color:#b45309;text-decoration:none}
+  .dl-notice-link:hover{text-decoration:underline}
+  .dark .dl-notice{background:#2b2113;border-color:#4a3a1c;border-left-color:#f59e0b}
+  .dark .dl-notice-tag{color:#fbbf24}
+  .dark .dl-notice-text{color:#e7d4a8}
+  .dark .dl-notice-link{color:#fbbf24}
 </style>
 {{ end }}

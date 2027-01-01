@@ -17,6 +17,9 @@ retailer: iHerb
 updated: Nov 14
 thumb: card.jpg
 code: NOV26HB
+# expires 过期后页面会自动换成「优惠已结束」并 noindex；price_checked 是最后一次核对价格的日期
+expires: 2026-11-30
+price_checked: Nov 14, 2026
 ---
 
 🛒 iHerb's own brands are on sale again — California Gold Nutrition, Lake Avenue Nutrition and

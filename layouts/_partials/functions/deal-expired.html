@@ -1,0 +1,16 @@
+{{- /*
+  判断一篇促销文章是否已经过期。
+  用法：{{ $expired := partial "functions/deal-expired.html" . }}
+  返回值：true / false（布尔值）
+  规则：只看 front matter 里的 expires 字段（ISO 日期，例如 2026-11-20）。
+        没写 expires 就当作「长期有效」，永远返回 false；
+        写了但格式写错也不报错，同样当作未过期，避免一篇日期写错就把整个站点构建搞崩。
+*/ -}}
+{{- $expired := false -}}
+{{- with .Params.expires -}}
+  {{- $t := try (time.AsTime .) -}}
+  {{- if and (not $t.Err) (lt $t.Value now) -}}
+    {{- $expired = true -}}
+  {{- end -}}
+{{- end -}}
+{{- return $expired -}}

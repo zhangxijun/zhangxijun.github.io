@@ -17,6 +17,11 @@
   .dl-body{flex:1;min-width:0}
   .dl-head{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:8px}
   .dl-badge{flex:none;font-size:13px;font-weight:800;letter-spacing:.02em;color:#dc2626;background:#fee2e2;border-radius:4px;padding:2px 8px;line-height:1.5}
+  /* 已过期的促销：卡片整体降饱和 + 徽章变灰，读者一眼就能看出这张卡不用点了 */
+  .dl-card--is-expired{opacity:.62;filter:grayscale(.55)}
+  .dl-card--is-expired:hover{box-shadow:none}
+  .dl-badge--over{color:#6b7280;background:#f1f5f9}
+  .dark .dl-badge--over{color:#cbd5e1;background:#334155}
   .dl-title{margin:0!important;font-size:20px!important;line-height:1.4!important;font-weight:700!important;color:#111827!important}
   .dl-title a{color:#111827!important}
   .dl-title a:hover{color:#dc2626!important}

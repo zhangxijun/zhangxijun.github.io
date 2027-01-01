@@ -36,6 +36,14 @@
   translation: 할인
 - id: updated_on
   translation: '{{ . }} 업데이트'
+- id: deal_expired
+  translation: 종료된 특가
+- id: deal_expired_note
+  translation: '{{ . }}에 종료된 특가입니다. 아래 가격은 더 이상 적용되지 않습니다. 지금 진행 중인 특가는 특가 목록에서 확인하세요.'
+- id: deal_price_checked
+  translation: 가격 확인 {{ . }}
+- id: deal_back_to_list
+  translation: 특가 목록으로
 - id: home
   translation: 홈
 - id: close

@@ -1,0 +1,8 @@
+{{- /*
+  已过期促销页的 SEO 处理：告诉搜索引擎这张页面还在、可以继续跟链接，但别再收录进结果里。
+  为什么需要：促销价格一旦失效还留在搜索结果里，既误导读者，也不符合联盟推广的合规要求。
+  只在 deals 分区、且 expires 早于今天时输出。
+*/ -}}
+{{- if and (eq .Section "deals") (partial "functions/deal-expired.html" .) -}}
+<meta name="robots" content="noindex,follow">
+{{- end -}}

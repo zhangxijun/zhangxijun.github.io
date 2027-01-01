@@ -36,3 +36,11 @@
   translation: Deal
 - id: updated_on
   translation: Updated {{ . }}
+- id: deal_expired
+  translation: Deal ended
+- id: deal_expired_note
+  translation: This deal ended on {{ . }} and the prices below no longer apply. Browse the deal list for what is live now.
+- id: deal_price_checked
+  translation: Prices checked {{ . }}
+- id: deal_back_to_list
+  translation: Back to all deals

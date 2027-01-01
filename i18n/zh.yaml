@@ -36,6 +36,14 @@
   translation: 促销
 - id: updated_on
   translation: 更新于 {{ . }}
+- id: deal_expired
+  translation: 优惠已结束
+- id: deal_expired_note
+  translation: 这个促销已于 {{ . }} 结束，页面价格不再有效。想看当前在售的好价，去促销列表看看。
+- id: deal_price_checked
+  translation: 价格核对于 {{ . }}
+- id: deal_back_to_list
+  translation: 返回促销列表
 - id: home
   translation: 首页
 - id: close

@@ -6,9 +6,31 @@ description: Write short store-promotion posts for the iBetterLife /deals/ secti
 # CPS Deal Workflow
 
 A **deal post** covers **one retailer promotion** — e.g. "Up to 30% Off iHerb Brands". It is not a
-review and not a multi-store roundup. The shape is: a short, friendly intro (Xiaohongshu tone,
-a few emoji), one promo card with the code and a shop button, then a grid of 6 recommended
-products. For 8-10 product comparisons use the `cps-article` skill instead.
+review and not a multi-store roundup. The shape is: a short intro in US deal-blog voice, one promo
+card with the code and a shop button, then a grid of 6 recommended products. For 8-10 product
+comparisons use the `cps-article` skill instead.
+
+**Voice: US deal-blog, never a translated Xiaohongshu post.** The readers are American shoppers, and
+the two styles do not carry the same trust signals. Write the way Hip2Save, The Krazy Coupon Lady
+and Slickdeals comments write: short sentences, the number first, one fact doing the work of ten
+adjectives, at most one emoji in the opening paragraph. Copy the moves, not a literal translation.
+
+| Do not write | Write instead |
+| --- | --- |
+| "Girls! / Family!" (姐妹们、家人们) | "Heads up:" or address the reader as `you` |
+| `ONLY $22.39!!!` repeated exclamation marks, ALL CAPS | `$22.39`, then the usual price right after it |
+| "Don't miss it!!!" with no evidence | Quote the store's own flag: "Amazon tags it Deal selling fast" |
+| 4+ emoji stacked in one line | One emoji at the start of the intro, no more |
+| "Stock up before it's gone!" | "The price can flip back any day" — a fact, not a scare |
+
+The livelier the topic, the more this matters: supplements are YMYL content, and the more a page
+sounds like an ad, the less Google and readers trust it.
+
+**Single-product flash deals are the one exception.** When one specific item is the deal (a
+lightning deal the user spotted, or a price that will be gone in hours), write one card, no picks
+grid, 300-350 words: what the price buys, whether the discount is real, who should skip it, what to
+check at checkout. Never pad the grid to six by inventing prices for products nobody verified —
+one honest card beats five numbers you could not check.
 
 ## Site facts
 
@@ -85,13 +107,33 @@ list made only of pill bottles stops reading like a person curating it.
    powershell -ExecutionPolicy Bypass -File .trae/skills/cps-deal/assets/find-deals.ps1 -Max 40
    ```
 
-   It pulls the Slickdeals and DealNews front pages, tags each item `Supplement` or `Everyday`
-   against a keyword whitelist, drops anything already reported in the last 14 days (memory lives
-   in `doc/deal-candidates/seen.json`), and writes `doc/deal-candidates/deals-<date>.csv`. `doc/`
-   is git-ignored, so nothing leaks into the repo.
+   It reads five public feeds, tags each item `Supplement` or `Everyday` against a keyword
+   whitelist, drops anything already reported in the last 14 days (memory lives in
+   `doc/deal-candidates/seen.json`), and writes `doc/deal-candidates/deals-<date>.csv`. `doc/` is
+   git-ignored, so nothing leaks into the repo.
+
+   | Feed | What it is good for |
+   | --- | --- |
+   | MoneySavingMom | Densely covers single supplement products ("$13 magnesium, 90 ct") |
+   | Hip2Save | Same, second voice, catches what the first misses |
+   | DealNews Creator Picks | Curated, catches retailer-wide vitamin events (Target BOGO) |
+   | Slickdeals front page | Loud everyday bestsellers, almost never supplements |
+   | DealNews hotness | Broad backstop, 40-50 items a day |
+
+   Reality check, measured on one day: the two general deal sites produced 2 supplement hits and
+   both were retailer-wide sale pages, while the two coupon blogs produced 7 real single products.
+   That is why the blogs sit at the top of the list. The `Hit` column says whether the keyword came
+   from the `Title` or the `Desc`; treat `Desc` hits as suspect, they are usually a big sale that
+   merely mentions vitamins somewhere in the copy.
+
+   `-IgnoreHistory` re-shows everything already reported, handy when you just want to see the raw
+   shortlist. `-IncludeOther` keeps items that match no keyword at all.
 
 2. Check iHerb by hand, there is no usable feed: `https://www.iherb.com/deals`,
-   `https://www.iherb.com/info/sales`, plus the banner on each brand page.
+   `https://www.iherb.com/info/sales`, plus the banner on each brand page. iHerb also picks a
+   storefront from the visitor's IP and readily answers with the Singapore store priced in SGD, so
+   never copy a price straight off that page into a US-facing post — read the USD price on the
+   product page itself.
 
 3. Open a candidate on camelcamelcamel (the CSV has a ready link) and only trust it when the price
    is at or near its 90-day low and the seller is the store itself, not a marketplace reseller.
@@ -160,8 +202,14 @@ without BOM.
 
 ## 2. Verify the promotion (do not invent numbers)
 
-- **iHerb** blocks plain requests (403). Fetch `https://r.jina.ai/<iherb-url>` and read the
-  banner copy, e.g. "Up to 30% Off iHerb Brands" plus the code `NOV26HB`.
+- **iHerb** answers a plain `Invoke-WebRequest` with 403 unless it carries a normal browser
+  `User-Agent` plus `Accept-Language: en-US`. `https://r.jina.ai/<iherb-url>` is no longer a
+  fallback — it now returns 401/403 without an API key.
+- Two traps on that page: it picks a storefront from the visitor's IP (from this machine it serves
+  the Singapore store, `CURRENCY_CODE = "SGD"`), and product tiles hide the real numbers in
+  `data-ga-discount-price` attributes. Read the USD price on the product page itself, never from a
+  regional listing.
+- Read the banner copy, e.g. "Up to 30% Off iHerb Brands" plus the code `NOV26HB`.
 - Product cards on that page carry lines like `30% off code: NOV26HB` and
   `<s>25% off</s>$11.41`. Copy those exactly; a bottle at 20% must not be described as 30%.
 - Product images: check `static/images/brands/<brand-slug>/` first — earlier brand pages and reviews
@@ -241,8 +289,9 @@ ends: 2026-11-30T23:59:59Z  # keep this countdown string in sync with expires
 Body, in order — keep it short, 200-350 words:
 
 1. No inline FTC disclosure line — `/affiliate-disclosure/` stays in the nav, not in the body.
-2. Two or three chatty lines with a few emoji (🛒 👇 🧾 ⚠️): what is on sale, which brands are
-   included, and the code in bold. Emoji are expected here; do not overdo it (max ~6).
+2. Two or three short lines in deal-blog voice, one emoji at most in the intro (🛒 👇 🧾 ⚠️ are
+   all fine as section markers): what is on sale, which brands are included, and the code in bold.
+   Never stack emoji, never shout in caps, never end a sentence with three exclamation marks.
 3. `{{< deal-feed data="<key>" >}}` — the single promo card with the code chip and shop button.
 4. `## 6 bottles I'd grab first 👇` — one sentence of context, then
    `{{< deal-picks data="<key>-picks" >}}`. No per-product paragraphs; the grid is the content.
@@ -257,10 +306,23 @@ Rules:
 - Open with one line that sets the scope: these are the picks worth grabbing from this sale, not
   the whole catalog. It tells the reader you edited, and it is the difference between a blog post
   and a coupon dump.
-- Stamp the date next to the prices via `price_checked`. A deal post without a date reads as
-  evergreen, and the prices will be wrong within a week.
-- Always set `expires`. Without it the page never flips to "Deal ended", never gets `noindex`, and
-  readers keep landing on a price that expired a month ago.
+- **Two dates, always, without being asked.** Every deal post ships with `price_checked` and
+  `expires` filled in. Never publish a post leaving them empty, and never wait for the user to
+  remind you — the reader sees `price_checked` under the title, and `expires` is what makes the
+  page grey out and drop out of search on its own.
+  - `price_checked` → the day you actually opened the listing and read the prices. That is
+    normally today, so fill it yourself, in the `Mon D, YYYY` style the front matter uses.
+  - `expires` → the end date the retailer publishes. Read it off the sale page first; if the page
+    states no end date, ask the user for it in one short question instead of guessing. Take the
+    user's date verbatim when they give one.
+  - **Flash deals with no published end date: use publish date + 5 days.** That is the house rule.
+    It is a housekeeping date, not the retailer's deadline, so never surface it as a countdown
+    (`ends` stays empty) and never tell readers "this ends January 6" — write "prices can move any
+    day" instead. Five days is roughly how long the "Deal selling fast" flags actually last, and it
+    guarantees the page greys itself out before the price is stale.
+  - A promotion that ends early: move `expires` earlier to the day it actually stops.
+  - No published end date and the user has none either: leave `expires` empty, and say so in the
+    reply so nobody assumes the page is self-cleaning.
 - Use the store's own compare-at price for the struck-through figure. Never calculate an "original
   price" yourself, and never claim "lowest ever" without a price-history source.
 - Keep "up to X%" for the store-wide line only. On a single product, print the discount you
@@ -270,6 +332,13 @@ Rules:
 - In Chinese/Japanese text, never leave a punctuation mark on the inside edge of `**` when CJK
   characters follow immediately. Write `**优惠码**：NOV26HB` and `**クーポンコード**：NOV26HB`,
   not `**优惠码：**NOV26HB` or `**クーポンコード：**NOV26HB`. Otherwise Hugo prints the `**` literally.
+- **A paragraph with two or more dollar amounts must use `<strong>`, not `**`.** Hugo's passthrough
+  extension treats `$...$` as an inline formula, so in a sentence like "**$22.39**, down from
+  $27.99" the two dollar signs pair up, the emphasis breaks and the asterisks render as literal
+  text on the page. Write `<strong>$22.39</strong>, down from $27.99` instead. The same trap
+  applies to any other paired `$` in one paragraph — the fix is always the HTML tag.
+  Check after building: `Select-String -Path public/deals/<slug>/index.html -Pattern '\*\*'` must
+  return nothing.
 - Translated deal posts keep the English `data` key in the shortcode and add localized data files
   with a language suffix (`iherb-brands-zh.yaml`, `iherb-brands-ja.yaml`); the shortcode resolves
   the suffix automatically. Bundle images in translations use absolute paths (`/deals/<slug>/...`).

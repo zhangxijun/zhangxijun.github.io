@@ -42,7 +42,9 @@ param(
     [string]$OutDir = '',
     [string]$SeenFile = '',
     [int]$SeenDays = 14,
-    [switch]$IncludeOther
+    [switch]$IncludeOther,
+    # Ignore the history file for this run (useful when you just want to see the raw shortlist).
+    [switch]$IgnoreHistory
 )
 
 # Feeds use TLS 1.2+; Windows PowerShell 5.1 still defaults to older protocols.
@@ -60,11 +62,16 @@ if (-not $SeenFile) { $SeenFile = Join-Path $OutDir 'seen.json' }
 if (-not (Test-Path $OutDir)) { New-Item -ItemType Directory -Path $OutDir -Force | Out-Null }
 
 # ---------------------------------------------------------------- feeds ----
-# Public RSS only, no store pages are scraped. Both URLs were verified to return real XML.
-# Reddit's r/AmazonDeals feed was tested too but now answers with a login wall, so it is out.
+# Public RSS only, no store pages are scraped. Every URL below was verified to return real XML.
+# Reddit's r/AmazonDeals feed now answers with a login wall, so it is out.
+# The two coupon blogs are what actually surface single supplement products; the general deal
+# sites below them mostly return retailer-wide sales.
 $sources = @(
-    @{ Name = 'Slickdeals'; Url = 'https://feeds.feedburner.com/SlickdealsnetFP' },
-    @{ Name = 'DealNews';   Url = 'https://www.dealnews.com/?rss=1&sort=hotness' }
+    @{ Name = 'MoneySavingMom'; Url = 'https://www.moneysavingmom.com/feed/' },
+    @{ Name = 'Hip2Save';       Url = 'https://www.hip2save.com/feed/' },
+    @{ Name = 'DealNews Picks'; Url = 'https://www.dealnews.com/f1682/Creator-Pick/?rss=1' },
+    @{ Name = 'Slickdeals';     Url = 'https://feeds.feedburner.com/SlickdealsnetFP' },
+    @{ Name = 'DealNews';       Url = 'https://www.dealnews.com/?rss=1&sort=hotness' }
 )
 
 # -------------------------------------------------------------- keywords ----
@@ -182,11 +189,25 @@ function Get-Retailer {
 
 function Get-Bucket {
     # 1 = supplement (highest priority), 2 = mainstream bestseller, 0 = no match.
-    param([string]$Text)
-    $lower = $Text.ToLower()
-    foreach ($k in $supplementKeywords) { if ($lower.Contains($k)) { return 1 } }
-    foreach ($k in $otherKeywords) { if ($lower.Contains($k)) { return 2 } }
-    return 0
+    # The hit is also reported as Title or Desc, because a supplement word buried in a long
+    # description is often a false positive (an "Amazon Winter Sale" that happens to mention
+    # vitamins), while a hit in the title is almost always a real product.
+    param([string]$Title, [string]$Desc)
+    $titleLower = ''
+    $descLower = ''
+    if ($Title) { $titleLower = $Title.ToLower() }
+    if ($Desc) { $descLower = $Desc.ToLower() }
+
+    foreach ($k in $supplementKeywords) {
+        if ($titleLower.Contains($k)) { return [pscustomobject]@{ Bucket = 1; Hit = 'Title' } }
+    }
+    foreach ($k in $supplementKeywords) {
+        if ($descLower.Contains($k)) { return [pscustomobject]@{ Bucket = 1; Hit = 'Desc' } }
+    }
+    foreach ($k in $otherKeywords) {
+        if ($titleLower.Contains($k) -or $descLower.Contains($k)) { return [pscustomobject]@{ Bucket = 2; Hit = 'Other' } }
+    }
+    return [pscustomobject]@{ Bucket = 0; Hit = '' }
 }
 
 function Get-SeenKey {
@@ -224,7 +245,8 @@ $picked = @()
 $skippedSeen = 0
 foreach ($item in $raw) {
     $text = ('{0} {1}' -f $item.Title, $item.Desc)
-    $bucket = Get-Bucket $text
+    $cls = Get-Bucket -Title $item.Title -Desc $item.Desc
+    $bucket = $cls.Bucket
     if ($bucket -eq 0 -and -not $IncludeOther) { continue }
 
     $asin = Get-Asin $text
@@ -232,7 +254,7 @@ foreach ($item in $raw) {
     if (-not $key) { continue }
 
     # Already reported recently? Then it is not news any more.
-    if ($seen.ContainsKey($key)) {
+    if (-not $IgnoreHistory -and $seen.ContainsKey($key)) {
         $first = $null
         try { $first = [datetime]::Parse($seen[$key]) } catch { $first = $null }
         if ($first -and $first -gt $cutoff) { $skippedSeen++; continue }
@@ -244,6 +266,7 @@ foreach ($item in $raw) {
 
     $picked += [pscustomobject]@{
         Priority  = if ($bucket -eq 1) { 'Supplement' } else { 'Everyday' }
+        Hit       = $cls.Hit
         Source    = $item.Source
         Title     = $item.Title
         Price     = $price
@@ -264,7 +287,7 @@ if ($picked.Count -gt $Max) { $picked = $picked[0..($Max - 1)] }
 
 # ----------------------------------------------------------------- write ----
 $csvPath = Join-Path $OutDir ('deals-{0}.csv' -f $today)
-$rows = $picked | Select-Object Priority, Source, Title, Price, Retailer, ASIN, Link, CamelLink, KeepaLink, FirstSeen
+$rows = $picked | Select-Object Priority, Hit, Source, Title, Price, Retailer, ASIN, Link, CamelLink, KeepaLink, FirstSeen
 $csvLines = @($rows | ConvertTo-Csv -NoTypeInformation)
 # UTF-8 without BOM: Excel still opens it, and Hugo never chokes on it.
 [System.IO.File]::WriteAllLines($csvPath, $csvLines, (New-Object System.Text.UTF8Encoding($false)))
@@ -289,12 +312,14 @@ Write-Host ("Skipped     : {0} (already reported in the last {1} days)" -f $skip
 Write-Host ("CSV         : {0}" -f $csvPath)
 Write-Host ''
 Write-Host 'Shortlist (check each price at the store before writing):'
-$picked | Select-Object -First 15 Priority, Retailer, Price, Title | Format-Table -AutoSize -Wrap
+$picked | Select-Object -First 20 Priority, Hit, Retailer, Price, Title | Format-Table -AutoSize -Wrap
 
-# iHerb has no usable RSS, so these two pages are a manual two-minute check.
+# iHerb has no feed, and its storefront picks a region from the visitor's IP: from this machine it
+# answers with the Singapore store priced in SGD. Never copy those numbers into a US-facing page,
+# so iHerb stays a manual check.
 Write-Host ''
 Write-Host 'Manual checks (no feed available):'
-Write-Host '  iHerb deals   https://www.iherb.com/deals'
+Write-Host '  iHerb deals   https://www.iherb.com/deals   (check the currency flag, prices may be SGD)'
 Write-Host '  iHerb sales   https://www.iherb.com/info/sales'
 Write-Host '  Amazon deals  https://www.amazon.com/deals'
 Write-Host ''
